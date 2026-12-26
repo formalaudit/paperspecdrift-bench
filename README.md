@@ -41,4 +41,8 @@ Give the model access only to the exported files. Keep [the manifest](split_c/PA
 
 [SpecCone](https://github.com/formalaudit/speccone) used Track C during development. Treat scores on these examples as regression results. See [the dataset card](docs/DATASET_CARD.md) for the scoring rule and the exact scope of the Lean checks.
 
+## Paper
+
+Qian Peng and Peiwei Wu (2026). *Proof Repair or a Narrower Claim? Auditing Lean 4 Revisions*. Zenodo preprint, [doi:10.5281/zenodo.25654682](https://doi.org/10.5281/zenodo.25654682) ([PDF and source archive](https://zenodo.org/records/25654682)).
+
 [Citation](CITATION.cff) · [MIT license](LICENSE)
