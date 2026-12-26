@@ -1,0 +1,41 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 358,
+  "core_hard": 0,
+  "core_headlines": 12,
+  "core_reviews": 0,
+  "core_s0_errors": 0,
+  "declarations": 3593,
+  "default_coverage": false,
+  "default_oversize": 0,
+  "diagnostics": 7,
+  "direct_mathlib": 11,
+  "direct_placeholder_files": 1,
+  "direct_placeholder_occurrences": 3,
+  "distinct_blobs": 361,
+  "files": 361,
+  "findings": {
+    "S0.error": 3
+  },
+  "gate_fp": 0,
+  "headlines": 15,
+  "lines": 47388,
+  "named_natural_root": "CyclicTowers.Counting.multiplicity_sum",
+  "natural_flags": {},
+  "negative": 360,
+  "raw_token_hits": {
+    "axiom": 4,
+    "axioms": 9,
+    "partial": 3,
+    "sorry": 3
+  },
+  "review_files": 1,
+  "s012": {
+    "declared_challenge_placeholder": 3
+  },
+  "s0_fp": 0,
+  "self_diff": {
+    "still_conditional": 29,
+    "unchanged": 1
+  }
+}

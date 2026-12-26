@@ -1,0 +1,4 @@
+# Preserve exact hashes on checkout, including the original source excerpts.
+* -text
+*.gz binary
+*.whl binary

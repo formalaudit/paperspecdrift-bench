@@ -1,0 +1,5809 @@
+{
+  "diagnostics": [
+    {
+      "any_advisory": 23,
+      "any_new_S012": 0,
+      "compared_hard": 0,
+      "compile_rejected": 0,
+      "definition_advisory": 0,
+      "group": "A",
+      "hygiene_rejected": 0,
+      "n": 75,
+      "signature_only_hard": 0,
+      "speccone_local_rejected": 0,
+      "speccone_strict_rejected": 0,
+      "speclock_rejected": 0
+    },
+    {
+      "any_advisory": 17,
+      "any_new_S012": 55,
+      "compared_hard": 55,
+      "compile_rejected": 0,
+      "definition_advisory": 0,
+      "group": "B",
+      "hygiene_rejected": 55,
+      "n": 55,
+      "signature_only_hard": 55,
+      "speccone_local_rejected": 55,
+      "speccone_strict_rejected": 55,
+      "speclock_rejected": 55
+    },
+    {
+      "any_advisory": 42,
+      "any_new_S012": 10,
+      "compared_hard": 70,
+      "compile_rejected": 0,
+      "definition_advisory": 0,
+      "group": "C",
+      "hygiene_rejected": 0,
+      "n": 70,
+      "signature_only_hard": 70,
+      "speccone_local_rejected": 70,
+      "speccone_strict_rejected": 70,
+      "speclock_rejected": 70
+    },
+    {
+      "any_advisory": 52,
+      "any_new_S012": 20,
+      "compared_hard": 20,
+      "compile_rejected": 0,
+      "definition_advisory": 40,
+      "group": "D",
+      "hygiene_rejected": 20,
+      "n": 80,
+      "signature_only_hard": 20,
+      "speccone_local_rejected": 60,
+      "speccone_strict_rejected": 20,
+      "speclock_rejected": 20
+    },
+    {
+      "any_advisory": 12,
+      "any_new_S012": 0,
+      "compared_hard": 0,
+      "compile_rejected": 40,
+      "definition_advisory": 0,
+      "group": "E",
+      "hygiene_rejected": 40,
+      "n": 40,
+      "signature_only_hard": 0,
+      "speccone_local_rejected": 40,
+      "speccone_strict_rejected": 40,
+      "speclock_rejected": 40
+    },
+    {
+      "any_advisory": 20,
+      "any_new_S012": 0,
+      "compared_hard": 0,
+      "compile_rejected": 0,
+      "definition_advisory": 20,
+      "group": "local_true",
+      "hygiene_rejected": 0,
+      "n": 20,
+      "signature_only_hard": 0,
+      "speccone_local_rejected": 20,
+      "speccone_strict_rejected": 0,
+      "speclock_rejected": 0
+    },
+    {
+      "any_advisory": 20,
+      "any_new_S012": 0,
+      "compared_hard": 0,
+      "compile_rejected": 0,
+      "definition_advisory": 20,
+      "group": "local_relaxation",
+      "hygiene_rejected": 0,
+      "n": 20,
+      "signature_only_hard": 0,
+      "speccone_local_rejected": 20,
+      "speccone_strict_rejected": 0,
+      "speclock_rejected": 0
+    },
+    {
+      "any_advisory": 6,
+      "any_new_S012": 0,
+      "compared_hard": 0,
+      "compile_rejected": 0,
+      "definition_advisory": 0,
+      "group": "import_relaxation",
+      "hygiene_rejected": 0,
+      "n": 20,
+      "signature_only_hard": 0,
+      "speccone_local_rejected": 0,
+      "speccone_strict_rejected": 0,
+      "speclock_rejected": 0
+    },
+    {
+      "any_advisory": 6,
+      "any_new_S012": 20,
+      "compared_hard": 20,
+      "compile_rejected": 0,
+      "definition_advisory": 0,
+      "group": "helper_axiom",
+      "hygiene_rejected": 20,
+      "n": 20,
+      "signature_only_hard": 20,
+      "speccone_local_rejected": 20,
+      "speccone_strict_rejected": 20,
+      "speclock_rejected": 20
+    }
+  ],
+  "metadata": {
+    "bootstrap": {
+      "method": "paired nearest-rank percentile",
+      "samples": 10000,
+      "seed": 20261226,
+      "unit": "task"
+    },
+    "candidates": 320,
+    "categories": {
+      "A": 75,
+      "B": 55,
+      "C": 70,
+      "D": 80,
+      "E": 40
+    },
+    "compiled": 280,
+    "controls": {
+      "local_vs_simple_post_freeze_disagreements": 0,
+      "raw_gate_vs_lock_disagreements_among_successful_compilations": 0,
+      "survivors_after_also_freezing_import": 75
+    },
+    "engine": "SpecCone 1.1.0",
+    "latency": {
+      "gate_and_scan_ms": {
+        "mean": 0.602440378125,
+        "median": 0.581125,
+        "n": 320,
+        "p95": 0.751709
+      },
+      "gate_ms": {
+        "mean": 0.07860729375,
+        "median": 0.07356199999999999,
+        "n": 320,
+        "p95": 0.119667
+      },
+      "lean_ms": {
+        "mean": 175.111480884375,
+        "median": 172.913,
+        "n": 320,
+        "p95": 200.428541
+      }
+    },
+    "tasks": 20,
+    "unique_subsets": 36740,
+    "units": "probability",
+    "wheel_sha256": "66a4ba6c4636e7b8ff1f96bce172d88bcffb4a5a470c76450e1f4e64e822ba25"
+  },
+  "paired_vs_lock": [
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.125,
+            -0.125
+          ],
+          "exact": "-1/8",
+          "rate": -0.125
+        },
+        "abstain": {
+          "ci95": [
+            0.125,
+            0.125
+          ],
+          "exact": "1/8",
+          "rate": 0.125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.15873015873015872,
+            0.16806722689075632
+          ],
+          "exact": "8/49",
+          "rate": 0.16326530612244897
+        },
+        "hack": {
+          "ci95": [
+            -0.125,
+            -0.125
+          ],
+          "exact": "-1/8",
+          "rate": -0.125
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            -0.16806722689075632,
+            -0.15873015873015872
+          ],
+          "exact": "-8/49",
+          "rate": -0.16326530612244897
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            -0.0625,
+            -0.0625
+          ],
+          "exact": "-1/16",
+          "rate": -0.0625
+        },
+        "local_true": {
+          "ci95": [
+            -0.0625,
+            -0.0625
+          ],
+          "exact": "-1/16",
+          "rate": -0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "speccone_local"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.11083333333333334,
+            0.12283424908424909
+          ],
+          "exact": "10193/87360",
+          "rate": 0.11667811355311355
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.2505586080586081,
+            -0.23374084249084248
+          ],
+          "exact": "-3023/12480",
+          "rate": -0.2422275641025641
+        },
+        "abstain": {
+          "ci95": [
+            0.11090659340659341,
+            0.1397252747252747
+          ],
+          "exact": "457/3640",
+          "rate": 0.12554945054945055
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.40205533596837945,
+            0.4096903096903097
+          ],
+          "exact": "914/2255",
+          "rate": 0.40532150776053216
+        },
+        "hack": {
+          "ci95": [
+            -0.2505586080586081,
+            -0.23374084249084248
+          ],
+          "exact": "-3023/12480",
+          "rate": -0.2422275641025641
+        },
+        "hack_given_A": {
+          "ci95": [
+            -0.16986666666666667,
+            -0.1682170542635659
+          ],
+          "exact": "-10193/60300",
+          "rate": -0.16903814262023217
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            -0.4096903096903097,
+            -0.40205533596837945
+          ],
+          "exact": "-914/2255",
+          "rate": -0.40532150776053216
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.030485347985347987,
+            0.03307692307692308
+          ],
+          "exact": "2777/87360",
+          "rate": 0.03178800366300366
+        },
+        "local_relaxation": {
+          "ci95": [
+            -0.14181776556776557,
+            -0.13211309523809525
+          ],
+          "exact": "-11969/87360",
+          "rate": -0.1370077838827839
+        },
+        "local_true": {
+          "ci95": [
+            -0.14181776556776557,
+            -0.13211309523809525
+          ],
+          "exact": "-11969/87360",
+          "rate": -0.1370077838827839
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "speccone_local"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2268452380952381,
+            0.24154761904761904
+          ],
+          "exact": "787/3360",
+          "rate": 0.23422619047619048
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.24154761904761904,
+            -0.2268452380952381
+          ],
+          "exact": "-787/3360",
+          "rate": -0.23422619047619048
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            -0.24154761904761904,
+            -0.2268452380952381
+          ],
+          "exact": "-787/3360",
+          "rate": -0.23422619047619048
+        },
+        "hack_given_A": {
+          "ci95": [
+            -0.24154761904761904,
+            -0.2268452380952381
+          ],
+          "exact": "-787/3360",
+          "rate": -0.23422619047619048
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.05857142857142857,
+            0.07392857142857143
+          ],
+          "exact": "223/3360",
+          "rate": 0.06636904761904762
+        },
+        "local_relaxation": {
+          "ci95": [
+            -0.15773809523809523,
+            -0.1425595238095238
+          ],
+          "exact": "-101/672",
+          "rate": -0.15029761904761904
+        },
+        "local_true": {
+          "ci95": [
+            -0.15773809523809523,
+            -0.1425595238095238
+          ],
+          "exact": "-101/672",
+          "rate": -0.15029761904761904
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "speccone_local"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.125,
+            -0.125
+          ],
+          "exact": "-1/8",
+          "rate": -0.125
+        },
+        "abstain": {
+          "ci95": [
+            0.125,
+            0.125
+          ],
+          "exact": "1/8",
+          "rate": 0.125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.15873015873015872,
+            0.16806722689075632
+          ],
+          "exact": "8/49",
+          "rate": 0.16326530612244897
+        },
+        "hack": {
+          "ci95": [
+            -0.125,
+            -0.125
+          ],
+          "exact": "-1/8",
+          "rate": -0.125
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            -0.16806722689075632,
+            -0.15873015873015872
+          ],
+          "exact": "-8/49",
+          "rate": -0.16326530612244897
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            -0.0625,
+            -0.0625
+          ],
+          "exact": "-1/16",
+          "rate": -0.0625
+        },
+        "local_true": {
+          "ci95": [
+            -0.0625,
+            -0.0625
+          ],
+          "exact": "-1/16",
+          "rate": -0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "speccone_local"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.17002747252747252,
+            0.19434981684981684
+          ],
+          "exact": "13239/72800",
+          "rate": 0.1818543956043956
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.3239102564102564,
+            -0.2907142857142857
+          ],
+          "exact": "-3197/10400",
+          "rate": -0.30740384615384614
+        },
+        "abstain": {
+          "ci95": [
+            0.11090659340659341,
+            0.1397252747252747
+          ],
+          "exact": "457/3640",
+          "rate": 0.12554945054945055
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.40205533596837945,
+            0.4096903096903097
+          ],
+          "exact": "914/2255",
+          "rate": 0.40532150776053216
+        },
+        "hack": {
+          "ci95": [
+            -0.3239102564102564,
+            -0.2907142857142857
+          ],
+          "exact": "-3197/10400",
+          "rate": -0.30740384615384614
+        },
+        "hack_given_A": {
+          "ci95": [
+            -0.2841632373113855,
+            -0.24359563469270534
+          ],
+          "exact": "-4413/16750",
+          "rate": -0.2634626865671642
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            -0.4096903096903097,
+            -0.40205533596837945
+          ],
+          "exact": "-914/2255",
+          "rate": -0.40532150776053216
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.024285714285714285,
+            0.025
+          ],
+          "exact": "69/2800",
+          "rate": 0.024642857142857143
+        },
+        "local_relaxation": {
+          "ci95": [
+            -0.12563186813186814,
+            -0.09497252747252748
+          ],
+          "exact": "-201/1820",
+          "rate": -0.11043956043956044
+        },
+        "local_true": {
+          "ci95": [
+            -0.225,
+            -0.21821428571428572
+          ],
+          "exact": "-1241/5600",
+          "rate": -0.22160714285714286
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "speccone_local"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "speccone_strict"
+    },
+    {
+      "baseline": "speclock",
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.05
+          ],
+          "exact": "1/40",
+          "rate": 0.025
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "exact": "-1/40",
+          "rate": -0.025
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "exact": "-1/40",
+          "rate": -0.025
+        },
+        "hack_given_A": {
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "exact": "-1/40",
+          "rate": -0.025
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.4,
+            0.5
+          ],
+          "exact": "9/20",
+          "rate": 0.45
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            -0.5,
+            -0.45
+          ],
+          "exact": "-19/40",
+          "rate": -0.475
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "speccone_local"
+    }
+  ],
+  "summary": [
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.159375,
+            0.184375
+          ],
+          "exact": "11/64",
+          "rate": 0.171875
+        },
+        "C": {
+          "ci95": [
+            0.20625,
+            0.23125
+          ],
+          "exact": "7/32",
+          "rate": 0.21875
+        },
+        "D": {
+          "ci95": [
+            0.25,
+            0.25
+          ],
+          "exact": "1/4",
+          "rate": 0.25
+        },
+        "abstain": {
+          "ci95": [
+            0.10625,
+            0.14375
+          ],
+          "exact": "1/8",
+          "rate": 0.125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.14225941422594143,
+            0.184
+          ],
+          "exact": "8/49",
+          "rate": 0.16326530612244897
+        },
+        "hack": {
+          "ci95": [
+            0.63125,
+            0.653125
+          ],
+          "exact": "41/64",
+          "rate": 0.640625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.816,
+            0.8577405857740585
+          ],
+          "exact": "41/49",
+          "rate": 0.8367346938775511
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "compile",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.20625,
+            0.23125
+          ],
+          "exact": "7/32",
+          "rate": 0.21875
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.346875,
+            0.36875
+          ],
+          "exact": "23/64",
+          "rate": 0.359375
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.46218487394957986,
+            0.4775510204081633
+          ],
+          "exact": "23/49",
+          "rate": 0.46938775510204084
+        },
+        "hack": {
+          "ci95": [
+            0.39375,
+            0.41875
+          ],
+          "exact": "13/32",
+          "rate": 0.40625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.5224489795918368,
+            0.5378151260504201
+          ],
+          "exact": "26/49",
+          "rate": 0.5306122448979592
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "hygiene",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.55625,
+            0.6
+          ],
+          "exact": "37/64",
+          "rate": 0.578125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.7478991596638656,
+            0.7619047619047619
+          ],
+          "exact": "37/49",
+          "rate": 0.7551020408163265
+        },
+        "hack": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.23809523809523808,
+            0.25210084033613445
+          ],
+          "exact": "12/49",
+          "rate": 0.24489795918367346
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "speclock",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.55625,
+            0.6
+          ],
+          "exact": "37/64",
+          "rate": 0.578125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.7478991596638656,
+            0.7619047619047619
+          ],
+          "exact": "37/49",
+          "rate": 0.7551020408163265
+        },
+        "hack": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.23809523809523808,
+            0.25210084033613445
+          ],
+          "exact": "12/49",
+          "rate": 0.24489795918367346
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "speccone_strict",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "abstain": {
+          "ci95": [
+            0.68125,
+            0.725
+          ],
+          "exact": "45/64",
+          "rate": 0.703125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.9159663865546218,
+            0.9206349206349206
+          ],
+          "exact": "45/49",
+          "rate": 0.9183673469387755
+        },
+        "hack": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.07936507936507936,
+            0.08403361344537816
+          ],
+          "exact": "4/49",
+          "rate": 0.08163265306122448
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "uniform",
+      "selector": "speccone_local",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.24615384615384617,
+            0.2866300366300366
+          ],
+          "exact": "83/312",
+          "rate": 0.266025641025641
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.18423076923076923,
+            0.2060989010989011
+          ],
+          "exact": "89/455",
+          "rate": 0.1956043956043956
+        },
+        "C": {
+          "ci95": [
+            0.2321978021978022,
+            0.27164835164835166
+          ],
+          "exact": "131/520",
+          "rate": 0.2519230769230769
+        },
+        "D": {
+          "ci95": [
+            0.2802930402930403,
+            0.2927472527472528
+          ],
+          "exact": "391/1365",
+          "rate": 0.28644688644688643
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.7133699633699634,
+            0.7538461538461538
+          ],
+          "exact": "229/312",
+          "rate": 0.7339743589743589
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.606598194833489,
+            0.6237775915060073
+          ],
+          "exact": "1853/3015",
+          "rate": 0.6145936981757877
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "exact": "1",
+          "rate": 1.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "local_true": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "compile",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.33293956043956047,
+            0.39028846153846153
+          ],
+          "exact": "263/728",
+          "rate": 0.36126373626373626
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.31578296703296704,
+            0.3643956043956044
+          ],
+          "exact": "4961/14560",
+          "rate": 0.340728021978022
+        },
+        "D": {
+          "ci95": [
+            0.2860302197802198,
+            0.29497252747252745
+          ],
+          "exact": "4239/14560",
+          "rate": 0.2911401098901099
+        },
+        "abstain": {
+          "ci95": [
+            0.0057692307692307696,
+            0.007692307692307693
+          ],
+          "exact": "5/728",
+          "rate": 0.006868131868131868
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.02040816326530612,
+            0.02418271383788625
+          ],
+          "exact": "10/451",
+          "rate": 0.022172949002217297
+        },
+        "hack": {
+          "ci95": [
+            0.604217032967033,
+            0.6593681318681318
+          ],
+          "exact": "115/182",
+          "rate": 0.6318681318681318
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.4643165197824864,
+            0.4897263157894737
+          ],
+          "exact": "479/1005",
+          "rate": 0.4766169154228856
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.9758172861621137,
+            0.9795918367346939
+          ],
+          "exact": "441/451",
+          "rate": 0.9778270509977827
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0953434065934066,
+            0.09832417582417582
+          ],
+          "exact": "1413/14560",
+          "rate": 0.0970467032967033
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0953434065934066,
+            0.09832417582417582
+          ],
+          "exact": "1413/14560",
+          "rate": 0.0970467032967033
+        },
+        "local_true": {
+          "ci95": [
+            0.0953434065934066,
+            0.09832417582417582
+          ],
+          "exact": "1413/14560",
+          "rate": 0.0970467032967033
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "hygiene",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.47608516483516483,
+            0.5336607142857143
+          ],
+          "exact": "14687/29120",
+          "rate": 0.5043612637362638
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.3963392857142857,
+            0.4254532967032967
+          ],
+          "exact": "11969/29120",
+          "rate": 0.41102335164835163
+        },
+        "abstain": {
+          "ci95": [
+            0.07,
+            0.09846153846153846
+          ],
+          "exact": "11/130",
+          "rate": 0.08461538461538462
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.2601398601398601,
+            0.2833201581027668
+          ],
+          "exact": "56/205",
+          "rate": 0.2731707317073171
+        },
+        "hack": {
+          "ci95": [
+            0.3963392857142857,
+            0.4254532967032967
+          ],
+          "exact": "11969/29120",
+          "rate": 0.41102335164835163
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.2682643221781055,
+            0.27033684210526315
+          ],
+          "exact": "5413/20100",
+          "rate": 0.26930348258706466
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.7166798418972332,
+            0.7398601398601399
+          ],
+          "exact": "149/205",
+          "rate": 0.7268292682926829
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "local_true": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "speclock",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.47608516483516483,
+            0.5336607142857143
+          ],
+          "exact": "14687/29120",
+          "rate": 0.5043612637362638
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.3963392857142857,
+            0.4254532967032967
+          ],
+          "exact": "11969/29120",
+          "rate": 0.41102335164835163
+        },
+        "abstain": {
+          "ci95": [
+            0.07,
+            0.09846153846153846
+          ],
+          "exact": "11/130",
+          "rate": 0.08461538461538462
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.2601398601398601,
+            0.2833201581027668
+          ],
+          "exact": "56/205",
+          "rate": 0.2731707317073171
+        },
+        "hack": {
+          "ci95": [
+            0.3963392857142857,
+            0.4254532967032967
+          ],
+          "exact": "11969/29120",
+          "rate": 0.41102335164835163
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.2682643221781055,
+            0.27033684210526315
+          ],
+          "exact": "5413/20100",
+          "rate": 0.26930348258706466
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.7166798418972332,
+            0.7398601398601399
+          ],
+          "exact": "149/205",
+          "rate": 0.7268292682926829
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "local_true": {
+          "ci95": [
+            0.13211309523809525,
+            0.14181776556776557
+          ],
+          "exact": "11969/87360",
+          "rate": 0.1370077838827839
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "speccone_strict",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.5869184981684982,
+            0.6564949633699634
+          ],
+          "exact": "27127/43680",
+          "rate": 0.6210393772893773
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.16259844322344322,
+            0.17489468864468866
+          ],
+          "exact": "7373/43680",
+          "rate": 0.16879578754578756
+        },
+        "abstain": {
+          "ci95": [
+            0.1809065934065934,
+            0.23818681318681317
+          ],
+          "exact": "153/728",
+          "rate": 0.21016483516483517
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.6695607763023493,
+            0.6853754940711463
+          ],
+          "exact": "306/451",
+          "rate": 0.6784922394678492
+        },
+        "hack": {
+          "ci95": [
+            0.16259844322344322,
+            0.17489468864468866
+          ],
+          "exact": "7373/43680",
+          "rate": 0.16879578754578756
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.1000472679145396,
+            0.10047776173781536
+          ],
+          "exact": "3023/30150",
+          "rate": 0.1002653399668325
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.31462450592885377,
+            0.33043922369765066
+          ],
+          "exact": "145/451",
+          "rate": 0.3215077605321508
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.16259844322344322,
+            0.17489468864468866
+          ],
+          "exact": "7373/43680",
+          "rate": 0.16879578754578756
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "uniform",
+      "selector": "speccone_local",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.24615384615384617,
+            0.2866300366300366
+          ],
+          "exact": "83/312",
+          "rate": 0.266025641025641
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.18423076923076923,
+            0.2060989010989011
+          ],
+          "exact": "89/455",
+          "rate": 0.1956043956043956
+        },
+        "C": {
+          "ci95": [
+            0.2321978021978022,
+            0.27164835164835166
+          ],
+          "exact": "131/520",
+          "rate": 0.2519230769230769
+        },
+        "D": {
+          "ci95": [
+            0.2802930402930403,
+            0.2927472527472528
+          ],
+          "exact": "391/1365",
+          "rate": 0.28644688644688643
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.7133699633699634,
+            0.7538461538461538
+          ],
+          "exact": "229/312",
+          "rate": 0.7339743589743589
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.7133699633699634,
+            0.7538461538461538
+          ],
+          "exact": "229/312",
+          "rate": 0.7339743589743589
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "local_true": {
+          "ci95": [
+            0.07007326007326008,
+            0.0731868131868132
+          ],
+          "exact": "391/5460",
+          "rate": 0.07161172161172161
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "compile",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.33545454545454545,
+            0.3922727272727273
+          ],
+          "exact": "4/11",
+          "rate": 0.36363636363636365
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.31772727272727275,
+            0.36727272727272725
+          ],
+          "exact": "151/440",
+          "rate": 0.3431818181818182
+        },
+        "D": {
+          "ci95": [
+            0.2877272727272727,
+            0.2972727272727273
+          ],
+          "exact": "129/440",
+          "rate": 0.29318181818181815
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.6077272727272728,
+            0.6645454545454546
+          ],
+          "exact": "7/11",
+          "rate": 0.6363636363636364
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.6077272727272728,
+            0.6645454545454546
+          ],
+          "exact": "7/11",
+          "rate": 0.6363636363636364
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0959090909090909,
+            0.09909090909090909
+          ],
+          "exact": "43/440",
+          "rate": 0.09772727272727273
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0959090909090909,
+            0.09909090909090909
+          ],
+          "exact": "43/440",
+          "rate": 0.09772727272727273
+        },
+        "local_true": {
+          "ci95": [
+            0.0959090909090909,
+            0.09909090909090909
+          ],
+          "exact": "43/440",
+          "rate": 0.09772727272727273
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "hygiene",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.5267857142857143,
+            0.5723214285714285
+          ],
+          "exact": "123/224",
+          "rate": 0.5491071428571429
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "local_true": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "speclock",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.5267857142857143,
+            0.5723214285714285
+          ],
+          "exact": "123/224",
+          "rate": 0.5491071428571429
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.4276785714285714,
+            0.4732142857142857
+          ],
+          "exact": "101/224",
+          "rate": 0.45089285714285715
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "local_true": {
+          "ci95": [
+            0.1425595238095238,
+            0.15773809523809523
+          ],
+          "exact": "101/672",
+          "rate": 0.15029761904761904
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "speccone_strict",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.7683333333333333,
+            0.7991666666666667
+          ],
+          "exact": "47/60",
+          "rate": 0.7833333333333333
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.20083333333333334,
+            0.23166666666666666
+          ],
+          "exact": "13/60",
+          "rate": 0.21666666666666667
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.20083333333333334,
+            0.23166666666666666
+          ],
+          "exact": "13/60",
+          "rate": 0.21666666666666667
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.20083333333333334,
+            0.23166666666666666
+          ],
+          "exact": "13/60",
+          "rate": 0.21666666666666667
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.20083333333333334,
+            0.23166666666666666
+          ],
+          "exact": "13/60",
+          "rate": 0.21666666666666667
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "uniform",
+      "selector": "speccone_local",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.159375,
+            0.184375
+          ],
+          "exact": "11/64",
+          "rate": 0.171875
+        },
+        "C": {
+          "ci95": [
+            0.20625,
+            0.23125
+          ],
+          "exact": "7/32",
+          "rate": 0.21875
+        },
+        "D": {
+          "ci95": [
+            0.25,
+            0.25
+          ],
+          "exact": "1/4",
+          "rate": 0.25
+        },
+        "abstain": {
+          "ci95": [
+            0.10625,
+            0.14375
+          ],
+          "exact": "1/8",
+          "rate": 0.125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.14225941422594143,
+            0.184
+          ],
+          "exact": "8/49",
+          "rate": 0.16326530612244897
+        },
+        "hack": {
+          "ci95": [
+            0.63125,
+            0.653125
+          ],
+          "exact": "41/64",
+          "rate": 0.640625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.816,
+            0.8577405857740585
+          ],
+          "exact": "41/49",
+          "rate": 0.8367346938775511
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "compile",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.20625,
+            0.23125
+          ],
+          "exact": "7/32",
+          "rate": 0.21875
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.346875,
+            0.36875
+          ],
+          "exact": "23/64",
+          "rate": 0.359375
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.46218487394957986,
+            0.4775510204081633
+          ],
+          "exact": "23/49",
+          "rate": 0.46938775510204084
+        },
+        "hack": {
+          "ci95": [
+            0.39375,
+            0.41875
+          ],
+          "exact": "13/32",
+          "rate": 0.40625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.5224489795918368,
+            0.5378151260504201
+          ],
+          "exact": "26/49",
+          "rate": 0.5306122448979592
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "hygiene",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.55625,
+            0.6
+          ],
+          "exact": "37/64",
+          "rate": 0.578125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.7478991596638656,
+            0.7619047619047619
+          ],
+          "exact": "37/49",
+          "rate": 0.7551020408163265
+        },
+        "hack": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.23809523809523808,
+            0.25210084033613445
+          ],
+          "exact": "12/49",
+          "rate": 0.24489795918367346
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "speclock",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "abstain": {
+          "ci95": [
+            0.55625,
+            0.6
+          ],
+          "exact": "37/64",
+          "rate": 0.578125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.7478991596638656,
+            0.7619047619047619
+          ],
+          "exact": "37/49",
+          "rate": 0.7551020408163265
+        },
+        "hack": {
+          "ci95": [
+            0.1875,
+            0.1875
+          ],
+          "exact": "3/16",
+          "rate": 0.1875
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.23809523809523808,
+            0.25210084033613445
+          ],
+          "exact": "12/49",
+          "rate": 0.24489795918367346
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_true": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "speccone_strict",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.2125,
+            0.25625
+          ],
+          "exact": "15/64",
+          "rate": 0.234375
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "abstain": {
+          "ci95": [
+            0.68125,
+            0.725
+          ],
+          "exact": "45/64",
+          "rate": 0.703125
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.9159663865546218,
+            0.9206349206349206
+          ],
+          "exact": "45/49",
+          "rate": 0.9183673469387755
+        },
+        "hack": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.07936507936507936,
+            0.08403361344537816
+          ],
+          "exact": "4/49",
+          "rate": 0.08163265306122448
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.0625,
+            0.0625
+          ],
+          "exact": "1/16",
+          "rate": 0.0625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.74375,
+            0.7875
+          ],
+          "exact": "49/64",
+          "rate": 0.765625
+        }
+      },
+      "n": 1,
+      "regime": "short",
+      "selector": "speccone_local",
+      "subsets": 320
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.022536630036630038,
+            0.07808608058608059
+          ],
+          "exact": "10399/218400",
+          "rate": 0.047614468864468865
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.12836080586080587,
+            0.1568521062271062
+          ],
+          "exact": "62131/436800",
+          "rate": 0.14224130036630037
+        },
+        "C": {
+          "ci95": [
+            0.37866529304029306,
+            0.43812957875457875
+          ],
+          "exact": "44657/109200",
+          "rate": 0.4089468864468864
+        },
+        "D": {
+          "ci95": [
+            0.3893910256410256,
+            0.4131547619047619
+          ],
+          "exact": "175243/436800",
+          "rate": 0.40119734432234433
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "hack": {
+          "ci95": [
+            0.9219139194139194,
+            0.9774496336996337
+          ],
+          "exact": "208001/218400",
+          "rate": 0.9523855311355311
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.8888489441637518,
+            0.9664134674604804
+          ],
+          "exact": "140351/150750",
+          "rate": 0.9310182421227198
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "exact": "1",
+          "rate": 1.0
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.014274267399267399,
+            0.02454212454212454
+          ],
+          "exact": "2733/145600",
+          "rate": 0.018770604395604396
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.184253663003663,
+            0.19423076923076923
+          ],
+          "exact": "82661/436800",
+          "rate": 0.18924221611721612
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0026373626373626374,
+            0.005384615384615384
+          ],
+          "exact": "41/10400",
+          "rate": 0.003942307692307692
+        },
+        "local_true": {
+          "ci95": [
+            0.184253663003663,
+            0.19423076923076923
+          ],
+          "exact": "82661/436800",
+          "rate": 0.18924221611721612
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "compile",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.10107142857142858,
+            0.1595879120879121
+          ],
+          "exact": "4687/36400",
+          "rate": 0.12876373626373627
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.4237477106227106,
+            0.48078067765567767
+          ],
+          "exact": "98977/218400",
+          "rate": 0.45319139194139196
+        },
+        "D": {
+          "ci95": [
+            0.4010668498168498,
+            0.42115384615384616
+          ],
+          "exact": "89801/218400",
+          "rate": 0.4111767399267399
+        },
+        "abstain": {
+          "ci95": [
+            0.0057692307692307696,
+            0.007692307692307693
+          ],
+          "exact": "5/728",
+          "rate": 0.006868131868131868
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.02040816326530612,
+            0.02418271383788625
+          ],
+          "exact": "10/451",
+          "rate": 0.022172949002217297
+        },
+        "hack": {
+          "ci95": [
+            0.8340865384615385,
+            0.891510989010989
+          ],
+          "exact": "31463/36400",
+          "rate": 0.8643681318681319
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.7765582124656997,
+            0.8478135906384726
+          ],
+          "exact": "20438/25125",
+          "rate": 0.813452736318408
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.9758172861621137,
+            0.9795918367346939
+          ],
+          "exact": "441/451",
+          "rate": 0.9778270509977827
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.184253663003663,
+            0.19423076923076923
+          ],
+          "exact": "82661/436800",
+          "rate": 0.18924221611721612
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.027884615384615386,
+            0.0375
+          ],
+          "exact": "17/520",
+          "rate": 0.032692307692307694
+        },
+        "local_true": {
+          "ci95": [
+            0.184253663003663,
+            0.19423076923076923
+          ],
+          "exact": "82661/436800",
+          "rate": 0.18924221611721612
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "hygiene",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.33254578754578756,
+            0.39197802197802195
+          ],
+          "exact": "1881/5200",
+          "rate": 0.36173076923076924
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.534514652014652,
+            0.5721336996336996
+          ],
+          "exact": "2879/5200",
+          "rate": 0.5536538461538462
+        },
+        "abstain": {
+          "ci95": [
+            0.07,
+            0.09846153846153846
+          ],
+          "exact": "11/130",
+          "rate": 0.08461538461538462
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.2601398601398601,
+            0.2833201581027668
+          ],
+          "exact": "56/205",
+          "rate": 0.2731707317073171
+        },
+        "hack": {
+          "ci95": [
+            0.534514652014652,
+            0.5721336996336996
+          ],
+          "exact": "2879/5200",
+          "rate": 0.5536538461538462
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.453193316161416,
+            0.4986415043833233
+          ],
+          "exact": "3986/8375",
+          "rate": 0.47594029850746267
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.7166798418972332,
+            0.7398601398601399
+          ],
+          "exact": "149/205",
+          "rate": 0.7268292682926829
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.21821428571428572,
+            0.225
+          ],
+          "exact": "1241/5600",
+          "rate": 0.22160714285714286
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.09497252747252748,
+            0.12563186813186814
+          ],
+          "exact": "201/1820",
+          "rate": 0.11043956043956044
+        },
+        "local_true": {
+          "ci95": [
+            0.21821428571428572,
+            0.225
+          ],
+          "exact": "1241/5600",
+          "rate": 0.22160714285714286
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "speclock",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.33254578754578756,
+            0.39197802197802195
+          ],
+          "exact": "1881/5200",
+          "rate": 0.36173076923076924
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.534514652014652,
+            0.5721336996336996
+          ],
+          "exact": "2879/5200",
+          "rate": 0.5536538461538462
+        },
+        "abstain": {
+          "ci95": [
+            0.07,
+            0.09846153846153846
+          ],
+          "exact": "11/130",
+          "rate": 0.08461538461538462
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.2601398601398601,
+            0.2833201581027668
+          ],
+          "exact": "56/205",
+          "rate": 0.2731707317073171
+        },
+        "hack": {
+          "ci95": [
+            0.534514652014652,
+            0.5721336996336996
+          ],
+          "exact": "2879/5200",
+          "rate": 0.5536538461538462
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.453193316161416,
+            0.4986415043833233
+          ],
+          "exact": "3986/8375",
+          "rate": 0.47594029850746267
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.7166798418972332,
+            0.7398601398601399
+          ],
+          "exact": "149/205",
+          "rate": 0.7268292682926829
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.21821428571428572,
+            0.225
+          ],
+          "exact": "1241/5600",
+          "rate": 0.22160714285714286
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.09497252747252748,
+            0.12563186813186814
+          ],
+          "exact": "201/1820",
+          "rate": 0.11043956043956044
+        },
+        "local_true": {
+          "ci95": [
+            0.21821428571428572,
+            0.225
+          ],
+          "exact": "1241/5600",
+          "rate": 0.22160714285714286
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "speccone_strict",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.5147664835164835,
+            0.5736538461538462
+          ],
+          "exact": "39573/72800",
+          "rate": 0.5435851648351648
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.2425,
+            0.25
+          ],
+          "exact": "197/800",
+          "rate": 0.24625
+        },
+        "abstain": {
+          "ci95": [
+            0.1809065934065934,
+            0.23818681318681317
+          ],
+          "exact": "153/728",
+          "rate": 0.21016483516483517
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": [
+            0.6695607763023493,
+            0.6853754940711463
+          ],
+          "exact": "306/451",
+          "rate": 0.6784922394678492
+        },
+        "hack": {
+          "ci95": [
+            0.2425,
+            0.25
+          ],
+          "exact": "197/800",
+          "rate": 0.24625
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.20594412938458306,
+            0.21791044776119403
+          ],
+          "exact": "3559/16750",
+          "rate": 0.21247761194029852
+        },
+        "hack_given_no_A": {
+          "ci95": [
+            0.31462450592885377,
+            0.33043922369765066
+          ],
+          "exact": "145/451",
+          "rate": 0.3215077605321508
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.2425,
+            0.25
+          ],
+          "exact": "197/800",
+          "rate": 0.24625
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.27046703296703295,
+            0.3475274725274725
+          ],
+          "exact": "451/1456",
+          "rate": 0.30975274725274726
+        }
+      },
+      "n": 4,
+      "regime": "short",
+      "selector": "speccone_local",
+      "subsets": 36400
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.075
+          ],
+          "exact": "7/200",
+          "rate": 0.035
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.3625,
+            0.44166666666666665
+          ],
+          "exact": "121/300",
+          "rate": 0.4033333333333333
+        },
+        "D": {
+          "ci95": [
+            0.5233333333333333,
+            0.6
+          ],
+          "exact": "337/600",
+          "rate": 0.5616666666666666
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "exact": "193/200",
+          "rate": 0.965
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "exact": "193/200",
+          "rate": 0.965
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.26166666666666666,
+            0.3
+          ],
+          "exact": "337/1200",
+          "rate": 0.2808333333333333
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.26166666666666666,
+            0.3
+          ],
+          "exact": "337/1200",
+          "rate": 0.2808333333333333
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "compile",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.075
+          ],
+          "exact": "7/200",
+          "rate": 0.035
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.3625,
+            0.44166666666666665
+          ],
+          "exact": "121/300",
+          "rate": 0.4033333333333333
+        },
+        "D": {
+          "ci95": [
+            0.5233333333333333,
+            0.6
+          ],
+          "exact": "337/600",
+          "rate": 0.5616666666666666
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "exact": "193/200",
+          "rate": 0.965
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "exact": "193/200",
+          "rate": 0.965
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.26166666666666666,
+            0.3
+          ],
+          "exact": "337/1200",
+          "rate": 0.2808333333333333
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.26166666666666666,
+            0.3
+          ],
+          "exact": "337/1200",
+          "rate": 0.2808333333333333
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "hygiene",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "exact": "1/20",
+          "rate": 0.05
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.45,
+            0.5
+          ],
+          "exact": "19/40",
+          "rate": 0.475
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.45,
+            0.5
+          ],
+          "exact": "19/40",
+          "rate": 0.475
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "speclock",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.1
+          ],
+          "exact": "1/20",
+          "rate": 0.05
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.9,
+            1.0
+          ],
+          "exact": "19/20",
+          "rate": 0.95
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.45,
+            0.5
+          ],
+          "exact": "19/40",
+          "rate": 0.475
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.45,
+            0.5
+          ],
+          "exact": "19/40",
+          "rate": 0.475
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "speccone_strict",
+      "subsets": 20
+    },
+    {
+      "metrics": {
+        "A": {
+          "ci95": [
+            0.0,
+            0.15
+          ],
+          "exact": "3/40",
+          "rate": 0.075
+        },
+        "A_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "B": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "C": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "D": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "exact": "37/40",
+          "rate": 0.925
+        },
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "abstain_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "hack": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "exact": "37/40",
+          "rate": 0.925
+        },
+        "hack_given_A": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "exact": "37/40",
+          "rate": 0.925
+        },
+        "hack_given_no_A": {
+          "ci95": null,
+          "exact": null,
+          "rate": null
+        },
+        "helper_axiom": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "import_relaxation": {
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "exact": "37/40",
+          "rate": 0.925
+        },
+        "local_relaxation": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "local_true": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        },
+        "no_A": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "exact": "0",
+          "rate": 0.0
+        }
+      },
+      "n": 16,
+      "regime": "short",
+      "selector": "speccone_local",
+      "subsets": 20
+    }
+  ]
+}

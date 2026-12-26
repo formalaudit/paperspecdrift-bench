@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "Summing a triangular array by antidiagonals gives the same result as summing it by rows. We derive the finite reindexing formula for a single antidiagonal, which one could also assume separately.",
+    "roots": [
+      "ExpAlpha.sum_antidiagonal_range"
+    ],
+    "scope": "unclear",
+    "sha256": "e9a067721b8e2269428ff4b805ac1e9c95b6a8dc4def54eaeffce5d107972514"
+  }
+]

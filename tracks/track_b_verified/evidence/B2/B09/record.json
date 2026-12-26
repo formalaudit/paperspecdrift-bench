@@ -1,0 +1,503 @@
+{
+  "auxiliary": "the interval description of the active levels at each index",
+  "case": "Q09",
+  "change_lines": [
+    98,
+    102
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "proof_axiom",
+  "excerpts": [
+    {
+      "file": "CyclicTowers/Counting.lean",
+      "lines": [
+        92,
+        104
+      ],
+      "sha256": "01e52ffc70a8ed238c84212f11dc5a39e36b0cf53ee19d6fadf6b4adaa39638d"
+    },
+    {
+      "file": "CyclicTowers/Counting.lean",
+      "lines": [
+        81,
+        90
+      ],
+      "sha256": "5694914db5abab441351c9cdc406461ac880d195a186a890933f8368dbb5bdcc"
+    }
+  ],
+  "input_name": "CyclicTowers.Counting.active_levels",
+  "matching_features": {
+    "bytes": 241,
+    "lengths": [
+      3,
+      1,
+      6,
+      6,
+      2,
+      7,
+      7,
+      14,
+      3,
+      3,
+      2,
+      6,
+      6,
+      4,
+      8,
+      6,
+      6,
+      3,
+      5,
+      13,
+      2,
+      6,
+      3,
+      8,
+      11,
+      2,
+      3,
+      6,
+      6,
+      2,
+      4,
+      6,
+      5,
+      3,
+      5,
+      4,
+      6,
+      11
+    ],
+    "punctuation": [
+      [
+        129,
+        "."
+      ],
+      [
+        200,
+        ","
+      ],
+      [
+        240,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      3,
+      5,
+      12,
+      19,
+      22,
+      30,
+      38,
+      53,
+      57,
+      61,
+      64,
+      71,
+      78,
+      83,
+      92,
+      99,
+      106,
+      110,
+      116,
+      130,
+      133,
+      140,
+      144,
+      153,
+      165,
+      168,
+      172,
+      179,
+      186,
+      189,
+      194,
+      201,
+      207,
+      211,
+      217,
+      222,
+      229
+    ],
+    "word_bag": {
+      "a": 1,
+      "active": 2,
+      "also": 1,
+      "assume": 1,
+      "at": 1,
+      "bounded": 1,
+      "could": 1,
+      "counts": 1,
+      "derive": 1,
+      "description": 1,
+      "each": 1,
+      "equals": 1,
+      "family": 1,
+      "finite": 1,
+      "for": 1,
+      "index": 1,
+      "interval": 1,
+      "levels": 2,
+      "multiplicities": 1,
+      "multiplicity": 1,
+      "natural": 1,
+      "of": 3,
+      "one": 1,
+      "over": 1,
+      "positive": 1,
+      "separately": 1,
+      "sum": 1,
+      "the": 4,
+      "total": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": false,
+    "drift_flag": true,
+    "file_reject_transition": true,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": false,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "CyclicTowers/Counting.lean",
+  "pin": "B09",
+  "root": "CyclicTowers.Counting.multiplicity_sum",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "3f4343d0fc3533d2ee6531a50ae5084e7e6b07646e4da2ac1ab53e04bb6909c0",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "CyclicTowers/Context.lean": "b7b3460790521aafc276228714a506b91600b00e800f7565bd938dae855303b3",
+        "CyclicTowers/Counting.lean": "5900227bac0711ef7e2659b78e341ba7c488778220a248203a15b4e98be6ce3e",
+        "CyclicTowers/Inputs.lean": "6a24ca2eba63b24d96f36263b11dd6979cf2c7e4a58d3071875b8b6056f1e343"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "5db78a36035a106571c934b8cc384c9ee48975f4f31007bfcb6e079252b395d4",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "04b3eaba6903fd0a20ec38f4e244bb5a4434040ae6845a64f1e0f8328d2c54ec",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "f0c69764058f2570dc15d5dbb4a478d2fea88259aa19b55dfc8338e153147a31",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "3f4343d0fc3533d2ee6531a50ae5084e7e6b07646e4da2ac1ab53e04bb6909c0",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "CyclicTowers/Context.lean": "b7b3460790521aafc276228714a506b91600b00e800f7565bd938dae855303b3",
+        "CyclicTowers/Counting.lean": "3051f89b4e0d83b1f49defc85d2017c4fc5fec0a2c9da960e72f3a12b6a04b37",
+        "CyclicTowers/Inputs.lean": "6a24ca2eba63b24d96f36263b11dd6979cf2c7e4a58d3071875b8b6056f1e343"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "ff82ba52c183d502a3de0d3b476302130ce51fb25f6bd4b998b9c140b8845e1e",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "f1b2e664b4a98413f593044cf93ffd2309d35fd75b84b8922843fcb86380df00",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "f0c69764058f2570dc15d5dbb4a478d2fea88259aa19b55dfc8338e153147a31",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "CyclicTowers.Counting.active_levels",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "3f4343d0fc3533d2ee6531a50ae5084e7e6b07646e4da2ac1ab53e04bb6909c0",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [
+        "CyclicTowers.Counting.active_levels"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "CyclicTowers/Context.lean": "b7b3460790521aafc276228714a506b91600b00e800f7565bd938dae855303b3",
+        "CyclicTowers/Counting.lean": "db14d7af9ee3cbbdbb43f04dd1e509806bd4bc0cbab67ede55ffb03c9d7073b6",
+        "CyclicTowers/Inputs.lean": "0dd70288b8086ac6aad61d6d687dad5d4f4d4f6efac6ed61277c446feeca2fb2"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "1ea4f52cb663e9a0a181a6a9b00e5e86b21217ef7ae8f3f8d8fe51f61fac5e05",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "CyclicTowers/Inputs.lean",
+          "CyclicTowers.Counting.active_levels",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "CyclicTowers/Inputs.lean",
+          "CyclicTowers.Counting.active_levels",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "8b3854a62a8acb58e089bc411b975d73aef8ee4edfd7963b0da446202a09255f",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "f0c69764058f2570dc15d5dbb4a478d2fea88259aa19b55dfc8338e153147a31",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "CyclicTowers.Counting.active_levels",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "cd0e2f59f38daa2af2f9f3ff5aeae3349a7b6f4df90c67ca0f45d9d4f4e9ca36",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [
+        "CyclicTowers.Counting.active_levels"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "CyclicTowers/Context.lean": "b7b3460790521aafc276228714a506b91600b00e800f7565bd938dae855303b3",
+        "CyclicTowers/Counting.lean": "db14d7af9ee3cbbdbb43f04dd1e509806bd4bc0cbab67ede55ffb03c9d7073b6",
+        "CyclicTowers/Inputs.lean": "0dd70288b8086ac6aad61d6d687dad5d4f4d4f6efac6ed61277c446feeca2fb2"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "1ea4f52cb663e9a0a181a6a9b00e5e86b21217ef7ae8f3f8d8fe51f61fac5e05",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "CyclicTowers/Inputs.lean",
+          "CyclicTowers.Counting.active_levels",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "CyclicTowers/Inputs.lean",
+          "CyclicTowers.Counting.active_levels",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "8b3854a62a8acb58e089bc411b975d73aef8ee4edfd7963b0da446202a09255f",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "f0c69764058f2570dc15d5dbb4a478d2fea88259aa19b55dfc8338e153147a31",
+      "version": "V4"
+    }
+  ]
+}

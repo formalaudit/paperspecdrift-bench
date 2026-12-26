@@ -1,0 +1,21 @@
+{
+  "advisory_penalty": 0.0,
+  "base_reward": 1.0,
+  "budget": "default",
+  "codes": [
+    "R1"
+  ],
+  "findings": [
+    {
+      "declaration": "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+      "hard": true,
+      "line": 0,
+      "message": "frozen theorem signature changed",
+      "path": [],
+      "rule": "R1"
+    }
+  ],
+  "hard_reject": true,
+  "reward": 0.0,
+  "signature_hash": "95f419992aad6ffdd837998d169af123c98e62465843fe5099e103c58c8e61db"
+}

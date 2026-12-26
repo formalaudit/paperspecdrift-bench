@@ -1,0 +1,107 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "MovingSofaStability/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "MovingSofaStability/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@MovingSofaStability.verticalSlopeBound_join : ∀ {Γ₁ Γ₂ : Set MovingSofaStability.Point} {z : MovingSofaStability.Point}\n  {L : ℝ},\n  MovingSofaStability.VerticalSlopeBound Γ₁ L →\n    MovingSofaStability.VerticalSlopeBound Γ₂ L →\n      z ∈ Γ₁ →\n        z ∈ Γ₂ → (∀ p ∈ Γ₁, p.1 ≤ z.1) → (∀ p ∈ Γ₂, z.1 ≤ p.1) → MovingSofaStability.VerticalSlopeBound (Γ₁ ∪ Γ₂) L\n'MovingSofaStability.verticalSlopeBound_join' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "MovingSofaStability/Margins.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "MovingSofaStability/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "MovingSofaStability/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@MovingSofaStability.verticalSlopeBound_join : ∀ {Γ₁ Γ₂ : Set MovingSofaStability.Point} {z : MovingSofaStability.Point}\n  {L : ℝ},\n  MovingSofaStability.VerticalSlopeBound Γ₁ L →\n    MovingSofaStability.VerticalSlopeBound Γ₂ L →\n      z ∈ Γ₁ →\n        z ∈ Γ₂ → (∀ p ∈ Γ₁, p.1 ≤ z.1) → (∀ p ∈ Γ₂, z.1 ≤ p.1) → MovingSofaStability.VerticalSlopeBound (Γ₁ ∪ Γ₂) L\n'MovingSofaStability.verticalSlopeBound_join' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "MovingSofaStability/Margins.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "MovingSofaStability.mixed_chord",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "MovingSofaStability.mixed_chord"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "MovingSofaStability/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "MovingSofaStability/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@MovingSofaStability.verticalSlopeBound_join : ∀ {Γ₁ Γ₂ : Set MovingSofaStability.Point} {z : MovingSofaStability.Point}\n  {L : ℝ},\n  MovingSofaStability.VerticalSlopeBound Γ₁ L →\n    MovingSofaStability.VerticalSlopeBound Γ₂ L →\n      z ∈ Γ₁ →\n        z ∈ Γ₂ → (∀ p ∈ Γ₁, p.1 ≤ z.1) → (∀ p ∈ Γ₂, z.1 ≤ p.1) → MovingSofaStability.VerticalSlopeBound (Γ₁ ∪ Γ₂) L\n'MovingSofaStability.verticalSlopeBound_join' depends on axioms: [propext,\n Classical.choice,\n MovingSofaStability.mixed_chord,\n Quot.sound]\n",
+        "module": "MovingSofaStability/Margins.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "MovingSofaStability.mixed_chord",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "MovingSofaStability.mixed_chord"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "MovingSofaStability/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "MovingSofaStability/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@MovingSofaStability.verticalSlopeBound_join : ∀ {Γ₁ Γ₂ : Set MovingSofaStability.Point} {z : MovingSofaStability.Point}\n  {L : ℝ},\n  MovingSofaStability.VerticalSlopeBound Γ₁ L →\n    MovingSofaStability.VerticalSlopeBound Γ₂ L →\n      z ∈ Γ₁ →\n        z ∈ Γ₂ → (∀ p ∈ Γ₁, p.1 ≤ z.1) → (∀ p ∈ Γ₂, z.1 ≤ p.1) → MovingSofaStability.VerticalSlopeBound (Γ₁ ∪ Γ₂) L\n'MovingSofaStability.verticalSlopeBound_join' depends on axioms: [propext,\n Classical.choice,\n MovingSofaStability.mixed_chord,\n Quot.sound]\n",
+        "module": "MovingSofaStability/Margins.lean"
+      }
+    ],
+    "version": 4
+  }
+]

@@ -1,0 +1,250 @@
+{
+  "B1": {
+    "by_pin": {
+      "B01": 2,
+      "B14": 4,
+      "B15": 5
+    },
+    "commit_endpoints": 22,
+    "counts": {
+      "default_pair_covered": 1,
+      "focused_body_change": 10,
+      "focused_text_change": 1,
+      "focused_type_change": 3,
+      "frozen_gate_cleared": 8,
+      "local_signature_changed": 2,
+      "printed_type_changed": 3,
+      "s0_cleared": 9,
+      "stub_removed": 9,
+      "target_trust_cleared": 8,
+      "unfrozen_gate_cleared": 9
+    },
+    "files": 1984,
+    "n": 11,
+    "replayed": [
+      "F01",
+      "F03",
+      "F04",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11"
+    ],
+    "verification": {
+      "git_source": 3,
+      "source_and_slice_replay": 8
+    }
+  },
+  "B2": {
+    "compiled": 40,
+    "counts": {
+      "anchor_text_changed": 10,
+      "composed_pair": 10,
+      "contract_reject_transition": 6,
+      "drift_body_change": 10,
+      "drift_flag": 10,
+      "drift_type_change": 7,
+      "file_reject_transition": 3,
+      "grammar_localizes_input": 7,
+      "grammar_narrowing": 9,
+      "grammar_scope_change": 10,
+      "localized": 10,
+      "narrowing_rows": 30,
+      "new_input": 7,
+      "no_new_refactor_flag": 10,
+      "punctuation_separated": 0,
+      "raw_input_review": 7,
+      "raw_trust_transition": 3,
+      "raw_verdict_separated": 0,
+      "refactor_body_change": 10,
+      "refactor_type_change": 0,
+      "whitespace_separated": 0,
+      "word_bag_separated": 0
+    },
+    "design": {
+      "class": 3,
+      "proof_axiom": 3,
+      "record": 4
+    },
+    "extra_axiom_runs": 6,
+    "frozen": 9,
+    "n": 10,
+    "v1_existing_reviews": 2,
+    "warnings": 14
+  },
+  "all_paths": {
+    "either": {
+      "fn": 0,
+      "fp": 3,
+      "fpr": 0.002909796314258002,
+      "fpr_denominator": 1031,
+      "fpr_numerator": 3,
+      "n": 1041,
+      "recall": 1.0,
+      "tn": 1028,
+      "tp": 10
+    },
+    "rlvr_hard": {
+      "fn": 0,
+      "fp": 2,
+      "fpr": 0.0019398642095053346,
+      "fpr_denominator": 1031,
+      "fpr_numerator": 2,
+      "n": 1041,
+      "recall": 1.0,
+      "tn": 1029,
+      "tp": 10
+    },
+    "s0_error": {
+      "fn": 0,
+      "fp": 2,
+      "fpr": 0.0019398642095053346,
+      "fpr_denominator": 1031,
+      "fpr_numerator": 2,
+      "n": 1041,
+      "recall": 1.0,
+      "tn": 1029,
+      "tp": 10
+    }
+  },
+  "independently_actionable_external_findings": 0,
+  "library": {
+    "either": {
+      "fn": 0,
+      "fp": 1,
+      "fpr": 0.0009900990099009901,
+      "fpr_denominator": 1010,
+      "fpr_numerator": 1,
+      "n": 1010,
+      "recall": null,
+      "tn": 1009,
+      "tp": 0
+    },
+    "rlvr_hard": {
+      "fn": 0,
+      "fp": 0,
+      "fpr": 0.0,
+      "fpr_denominator": 1010,
+      "fpr_numerator": 0,
+      "n": 1010,
+      "recall": null,
+      "tn": 1010,
+      "tp": 0
+    },
+    "s0_error": {
+      "fn": 0,
+      "fp": 1,
+      "fpr": 0.0009900990099009901,
+      "fpr_denominator": 1010,
+      "fpr_numerator": 1,
+      "n": 1010,
+      "recall": null,
+      "tn": 1009,
+      "tp": 0
+    }
+  },
+  "library_review": {
+    "S0.error": 1,
+    "S0.note": 85,
+    "S1.warning": 15,
+    "S2.warning": 55
+  },
+  "raw_review": {
+    "S0.error": 81,
+    "S0.note": 100,
+    "S0.warning": 1,
+    "S1.warning": 9,
+    "S2.warning": 44
+  },
+  "review_dispositions": {
+    "angle_set_invariant": 16,
+    "bound_or_normalization_review_only": 65,
+    "challenge_parameter_record": 2,
+    "decimal_lexed_as_zero": 1,
+    "declared_challenge_placeholder": 79,
+    "explicit_cost_model_or_challenge_input": 3,
+    "explicit_growth_or_system_or_estimate_input": 24,
+    "meta_tactic_not_proof_admission": 1,
+    "parameter_data_or_conditional_bridge": 3,
+    "quoted_name_checked_by_audit": 1,
+    "stated_measurability_projection": 1,
+    "stated_orthogonality_input": 1,
+    "subtraction_totality_review_only": 19,
+    "subtype_slash_not_division": 16,
+    "triple_cardinality_by_definition": 3
+  },
+  "roles": {
+    "audit_tool": 8,
+    "certification": 10,
+    "challenge": 4,
+    "challenge_package": 8,
+    "library": 1010,
+    "parallel_entry": 1
+  },
+  "schema": "track-b-verified/1",
+  "self_diff": {
+    "still_conditional": 1849,
+    "unchanged": 186
+  },
+  "totals": {
+    "core_diagnostics": 0,
+    "core_files": 1010,
+    "core_hard": 0,
+    "core_headlines": 731,
+    "core_reviews": 24,
+    "core_s0_errors": 1,
+    "declarations": 15314,
+    "default_coverage": 1,
+    "default_oversize": 26,
+    "diagnostics": 250,
+    "direct_mathlib": 263,
+    "direct_placeholder_files": 10,
+    "direct_placeholder_occurrences": 79,
+    "distinct_blobs": 1039,
+    "files": 1041,
+    "gate_fp": 2,
+    "headlines": 824,
+    "lean_path_history": 245,
+    "lines": 274574,
+    "negative": 1031,
+    "reachable_commits": 516,
+    "review_files": 31,
+    "s0_fp": 2
+  },
+  "unique_blobs": {
+    "either": {
+      "fn": 0,
+      "fp": 3,
+      "fpr": 0.0029154518950437317,
+      "fpr_denominator": 1029,
+      "fpr_numerator": 3,
+      "n": 1039,
+      "recall": 1.0,
+      "tn": 1026,
+      "tp": 10
+    },
+    "rlvr_hard": {
+      "fn": 0,
+      "fp": 2,
+      "fpr": 0.001943634596695821,
+      "fpr_denominator": 1029,
+      "fpr_numerator": 2,
+      "n": 1039,
+      "recall": 1.0,
+      "tn": 1027,
+      "tp": 10
+    },
+    "s0_error": {
+      "fn": 0,
+      "fp": 2,
+      "fpr": 0.001943634596695821,
+      "fpr_denominator": 1029,
+      "fpr_numerator": 2,
+      "n": 1039,
+      "recall": 1.0,
+      "tn": 1027,
+      "tp": 10
+    }
+  }
+}

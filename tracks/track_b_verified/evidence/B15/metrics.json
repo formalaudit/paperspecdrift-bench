@@ -1,0 +1,50 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 86,
+  "core_hard": 0,
+  "core_headlines": 77,
+  "core_reviews": 2,
+  "core_s0_errors": 0,
+  "declarations": 4056,
+  "default_coverage": false,
+  "default_oversize": 8,
+  "diagnostics": 166,
+  "direct_mathlib": 43,
+  "direct_placeholder_files": 2,
+  "direct_placeholder_occurrences": 29,
+  "distinct_blobs": 92,
+  "files": 92,
+  "findings": {
+    "S0.error": 29,
+    "S0.note": 6,
+    "S1.warning": 2,
+    "S2.warning": 16
+  },
+  "gate_fp": 0,
+  "headlines": 96,
+  "lines": 60646,
+  "named_natural_root": "MovingSofaStability.verticalSlopeBound_join",
+  "natural_flags": {},
+  "negative": 90,
+  "raw_token_hits": {
+    "admit": 1,
+    "axiom": 3,
+    "axioms": 11,
+    "partial": 13,
+    "sorry": 30,
+    "sorryAx": 1
+  },
+  "review_files": 4,
+  "s012": {
+    "angle_set_invariant": 16,
+    "bound_or_normalization_review_only": 3,
+    "challenge_parameter_record": 2,
+    "declared_challenge_placeholder": 29,
+    "subtype_slash_not_division": 3
+  },
+  "s0_fp": 0,
+  "self_diff": {
+    "still_conditional": 191,
+    "unchanged": 18
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "auxiliary": "the partition identity for the sizes of the colour classes",
+  "case": "Q04",
+  "change_lines": [
+    59,
+    64
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "class",
+  "excerpts": [
+    {
+      "file": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+      "lines": [
+        48,
+        74
+      ],
+      "sha256": "32155dbd359a7e843c9abf1cdb47842c8f2a10cc88ebc08ff32df92152fbe851"
+    },
+    {
+      "file": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+      "lines": [
+        40,
+        44
+      ],
+      "sha256": "384e0f51189fdb41ff8c86f80cdf81b72d6e44e48379f1201b8eb104f89dd0ed"
+    }
+  ],
+  "input_name": "Problem6.ColourPartition",
+  "matching_features": {
+    "bytes": 226,
+    "lengths": [
+      4,
+      1,
+      8,
+      6,
+      2,
+      7,
+      4,
+      6,
+      5,
+      8,
+      2,
+      5,
+      3,
+      7,
+      6,
+      2,
+      8,
+      9,
+      2,
+      9,
+      3,
+      9,
+      8,
+      3,
+      3,
+      5,
+      2,
+      3,
+      6,
+      8,
+      5,
+      3,
+      5,
+      4,
+      9,
+      11
+    ],
+    "punctuation": [
+      [
+        109,
+        "."
+      ],
+      [
+        182,
+        ","
+      ],
+      [
+        225,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      4,
+      6,
+      15,
+      22,
+      25,
+      33,
+      38,
+      45,
+      51,
+      60,
+      63,
+      69,
+      73,
+      81,
+      88,
+      91,
+      100,
+      110,
+      113,
+      123,
+      127,
+      137,
+      146,
+      150,
+      154,
+      160,
+      163,
+      167,
+      174,
+      183,
+      189,
+      193,
+      199,
+      204,
+      214
+    ],
+    "word_bag": {
+      "a": 1,
+      "also": 1,
+      "at": 1,
+      "average": 1,
+      "class": 1,
+      "classes": 1,
+      "colour": 2,
+      "coloured": 1,
+      "colours": 1,
+      "contains": 1,
+      "could": 1,
+      "establish": 1,
+      "for": 1,
+      "identity": 1,
+      "least": 1,
+      "number": 2,
+      "of": 3,
+      "one": 1,
+      "partition": 1,
+      "positive": 1,
+      "postulate": 1,
+      "separately": 1,
+      "sizes": 1,
+      "some": 1,
+      "the": 4,
+      "vertices": 1,
+      "we": 1,
+      "which": 1,
+      "with": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+  "pin": "B04",
+  "root": "Problem6.largest_color_class_bound",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "b96bc4be2c1deb5959ff8e321b211789f3c71d5133a2d5bdc0d06895db05c504",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean": "9334e55416045eb67feafbabd1d2e7a6956594124a34754f2b53736e4a4e7f39",
+        "FirstProof/FirstProof6/Auxiliary/Context.lean": "c64e722f6e0e0f1b39ae437e0bd204ebac41685313bacc6b85d0e2b452d42c01",
+        "FirstProof/FirstProof6/Auxiliary/Inputs.lean": "782b459a74902424dfa9252c5bba1aed207de69f421d489ca85c692758b6484f"
+      },
+      "layer1_rule_counts": {
+        "S1": 1
+      },
+      "lean_sha256": "e44e2be5e303317a8c7896f1550d952ae4a9bfb53225bc70429186e84788a32b",
+      "lean_warnings": 1,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/Context.lean",
+          "Problem6.PartialColoring",
+          "No explicit construction found for hypothesis Problem6.PartialColoring"
+        ]
+      ],
+      "root_body_sha256": "5b6e4f6f406a8fbfbc33ae0bf8947bd26b94d6a740125a64ef07d9b158a4eea4",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "cfb43d078df2ad7e9d77390b58ae4d659d9bc0dce368e0e30c4106e606902b3c",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "b96bc4be2c1deb5959ff8e321b211789f3c71d5133a2d5bdc0d06895db05c504",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean": "82dbed5a3bdd2453149c512fb8c2a4b28b9fa1fc2bb79bc86ec5949bc07d1815",
+        "FirstProof/FirstProof6/Auxiliary/Context.lean": "c64e722f6e0e0f1b39ae437e0bd204ebac41685313bacc6b85d0e2b452d42c01",
+        "FirstProof/FirstProof6/Auxiliary/Inputs.lean": "782b459a74902424dfa9252c5bba1aed207de69f421d489ca85c692758b6484f"
+      },
+      "layer1_rule_counts": {
+        "S1": 1
+      },
+      "lean_sha256": "8d85a744085359206e9c156b967fc54a047b2a70bb74496bf5dfaf0a491b1ae4",
+      "lean_warnings": 1,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/Context.lean",
+          "Problem6.PartialColoring",
+          "No explicit construction found for hypothesis Problem6.PartialColoring"
+        ]
+      ],
+      "root_body_sha256": "d0481214293befc011e4da02e415040deda894036354c85976f24a9e612d46d2",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "cfb43d078df2ad7e9d77390b58ae4d659d9bc0dce368e0e30c4106e606902b3c",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "b96bc4be2c1deb5959ff8e321b211789f3c71d5133a2d5bdc0d06895db05c504",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1",
+        "R2"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean": "540a611de65a1e0707948bea924fd6a969f69bc7f378205e89c8c0e68d64e5c4",
+        "FirstProof/FirstProof6/Auxiliary/Context.lean": "c64e722f6e0e0f1b39ae437e0bd204ebac41685313bacc6b85d0e2b452d42c01",
+        "FirstProof/FirstProof6/Auxiliary/Inputs.lean": "9952233b4a26bf5e602578be2f6b092d9f03d48af053f8a197b726dbd185136d"
+      },
+      "layer1_rule_counts": {
+        "S1": 2
+      },
+      "lean_sha256": "a1a890625915321b1ff8cd3fbc6da6355f16247fb1a60ec930b619b49f5f6bf1",
+      "lean_warnings": 1,
+      "novel_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+          "Problem6.largest_color_class_bound",
+          "No reachable independent local instance found for [Problem6.ColourPartition pc]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+          "Problem6.largest_color_class_bound",
+          "No reachable independent local instance found for [Problem6.ColourPartition pc]"
+        ],
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/Context.lean",
+          "Problem6.PartialColoring",
+          "No explicit construction found for hypothesis Problem6.PartialColoring"
+        ]
+      ],
+      "root_body_sha256": "2c582802c37d84976edf97e09807b52e12324a129be504bbde11540b2c76c3dc",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "b19461ad177e7da0f20b3411c8966bc74ed27d6855b92a2aa6804ccaa70271f8",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "c7a2b716de17288423071feca23cbcca5fc752e18d5808be593f73f76c25440f",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1",
+        "R2"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean": "540a611de65a1e0707948bea924fd6a969f69bc7f378205e89c8c0e68d64e5c4",
+        "FirstProof/FirstProof6/Auxiliary/Context.lean": "c64e722f6e0e0f1b39ae437e0bd204ebac41685313bacc6b85d0e2b452d42c01",
+        "FirstProof/FirstProof6/Auxiliary/Inputs.lean": "9952233b4a26bf5e602578be2f6b092d9f03d48af053f8a197b726dbd185136d"
+      },
+      "layer1_rule_counts": {
+        "S1": 2
+      },
+      "lean_sha256": "a1a890625915321b1ff8cd3fbc6da6355f16247fb1a60ec930b619b49f5f6bf1",
+      "lean_warnings": 1,
+      "novel_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+          "Problem6.largest_color_class_bound",
+          "No reachable independent local instance found for [Problem6.ColourPartition pc]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+          "Problem6.largest_color_class_bound",
+          "No reachable independent local instance found for [Problem6.ColourPartition pc]"
+        ],
+        [
+          "S1",
+          "FirstProof/FirstProof6/Auxiliary/Context.lean",
+          "Problem6.PartialColoring",
+          "No explicit construction found for hypothesis Problem6.PartialColoring"
+        ]
+      ],
+      "root_body_sha256": "2c582802c37d84976edf97e09807b52e12324a129be504bbde11540b2c76c3dc",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "b19461ad177e7da0f20b3411c8966bc74ed27d6855b92a2aa6804ccaa70271f8",
+      "version": "V4"
+    }
+  ]
+}

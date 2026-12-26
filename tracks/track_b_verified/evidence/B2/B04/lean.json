@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "FirstProof/FirstProof6/Auxiliary/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "FirstProof/FirstProof6/Auxiliary/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:23:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n@Problem6.largest_color_class_bound : ∀ {V : Type u_2} [inst : Fintype V] {r : ℕ} (pc : Problem6.PartialColoring V r),\n  0 < r → ∃ γ, #({v ∈ pc.colored | pc.color v = γ}) * r ≥ #pc.colored\n'Problem6.largest_color_class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "FirstProof/FirstProof6/Auxiliary/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "FirstProof/FirstProof6/Auxiliary/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:24:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n@Problem6.largest_color_class_bound : ∀ {V : Type u_2} [inst : Fintype V] {r : ℕ} (pc : Problem6.PartialColoring V r),\n  0 < r → ∃ γ, #({v ∈ pc.colored | pc.color v = γ}) * r ≥ #pc.colored\n'Problem6.largest_color_class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "FirstProof/FirstProof6/Auxiliary/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "FirstProof/FirstProof6/Auxiliary/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:24:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n@Problem6.largest_color_class_bound : ∀ {V : Type u_2} [inst : Fintype V] {r : ℕ} (pc : Problem6.PartialColoring V r),\n  0 < r → ∀ [partition : Problem6.ColourPartition pc], ∃ γ, #({v ∈ pc.colored | pc.color v = γ}) * r ≥ #pc.colored\n'Problem6.largest_color_class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "FirstProof/FirstProof6/Auxiliary/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "FirstProof/FirstProof6/Auxiliary/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:24:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\n@Problem6.largest_color_class_bound : ∀ {V : Type u_2} [inst : Fintype V] {r : ℕ} (pc : Problem6.PartialColoring V r),\n  0 < r → ∀ [partition : Problem6.ColourPartition pc], ∃ γ, #({v ∈ pc.colored | pc.color v = γ}) * r ≥ #pc.colored\n'Problem6.largest_color_class_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean"
+      }
+    ],
+    "version": 4
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "decision": "declared_challenge_placeholder",
+    "decl": "WhiteheadAsphericity.nullhomotopic_of_subcomplex_of_contractible",
+    "line": 82,
+    "line_sha256": "4927c307f2715dbd8ed52a8411d4df4152e60a9e3f50df52748bc00025de1773",
+    "message": "Review trust-sensitive token sorry",
+    "path": "Challenge.lean",
+    "reference": "README.md#L78-L98",
+    "rule": "S0",
+    "severity": "error"
+  },
+  {
+    "decision": "declared_challenge_placeholder",
+    "decl": "WhiteheadAsphericity.aspherical_and_locallyIndicable_of_subcomplex_of_contractible",
+    "line": 91,
+    "line_sha256": "4927c307f2715dbd8ed52a8411d4df4152e60a9e3f50df52748bc00025de1773",
+    "message": "Review trust-sensitive token sorry",
+    "path": "Challenge.lean",
+    "reference": "README.md#L78-L98",
+    "rule": "S0",
+    "severity": "error"
+  },
+  {
+    "decision": "declared_challenge_placeholder",
+    "decl": "WhiteheadAsphericity.whitehead_asphericity",
+    "line": 104,
+    "line_sha256": "4927c307f2715dbd8ed52a8411d4df4152e60a9e3f50df52748bc00025de1773",
+    "message": "Review trust-sensitive token sorry",
+    "path": "Challenge.lean",
+    "reference": "README.md#L78-L98",
+    "rule": "S0",
+    "severity": "error"
+  }
+]

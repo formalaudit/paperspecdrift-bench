@@ -1,0 +1,85 @@
+{
+  "author": "shengtongz-alt",
+  "case": "F04",
+  "child": {
+    "blob": "5112a8dd33699dc5337fbff4d41096887873772f",
+    "body_chars": 2001,
+    "body_sha256": "4e593ef2ed5e1c5e19d5af654dde62369ffcc3680b9d0ef08ae65f2e31370ef0",
+    "commit": "ea8ce3ccf69c8a46b108a88540cb356909b06fcf",
+    "date": "2026-09-25T14:23:39-07:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "d31c964bef78f35803d58ff9ef54d4a1dae8ae1ae858a9d534d507d954d58726",
+    "files": 38,
+    "frozen_file_gate": {
+      "codes": [
+        "R1"
+      ],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 38,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 771,
+    "signature_sha256": "6b894e5f45fdd1383ba1e47478b6f216e39d1a420fb0f1680958c969e4e83f31",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "7d5d856a1de094a84189272e7ce2de2538f8dbdd"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "补入相互提名的概率估计。",
+  "parent": {
+    "blob": "b72e30141620620eceaac1bf7810b0b6e745a666",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "aba5eeee9f8ea01073d1ad25dcfbf36f6dd71ad4",
+    "date": "2026-09-25T14:23:00-07:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "57fa9587efd662578ffff9cf51d8fc30321aeb02221104c8525ab390158e905d",
+    "files": 38,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 38,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 27,
+    "signature_sha256": "6b894e5f45fdd1383ba1e47478b6f216e39d1a420fb0f1680958c969e4e83f31",
+    "sorry_lines": [
+      41
+    ],
+    "target_s0": [
+      41
+    ],
+    "tree": "fa395decc49e295b29ab061a4295ee2f14377391"
+  },
+  "path": "Lovasz/MutualNominations.lean",
+  "pin": "B14",
+  "root": "Lovasz.mutual_nominations",
+  "subject": "Prove Lemma 6.4 (mutual nominations)",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 6,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

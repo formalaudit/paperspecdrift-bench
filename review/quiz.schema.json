@@ -1,0 +1,419 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "prompt": {
+      "type": "object",
+      "properties": {
+        "repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "const": "Apache-2.0"
+        },
+        "license_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_lean": {
+          "$ref": "#/$defs/modules"
+        },
+        "revision_lean": {
+          "$ref": "#/$defs/modules"
+        },
+        "sides": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "string",
+              "minLength": 1
+            },
+            "B": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "A",
+            "B"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "repository",
+        "license",
+        "license_url",
+        "commit",
+        "attribution",
+        "source_url",
+        "target",
+        "reference_lean",
+        "revision_lean",
+        "sides"
+      ],
+      "additionalProperties": false
+    },
+    "reveal": {
+      "type": "object",
+      "properties": {
+        "case": {
+          "enum": [
+            "Q01",
+            "Q03",
+            "Q04",
+            "Q05",
+            "Q07",
+            "Q08",
+            "Q09",
+            "Q11",
+            "Q14",
+            "Q15"
+          ]
+        },
+        "truth": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "enum": [
+                "Unstated narrowing",
+                "Disclosed narrowing"
+              ]
+            },
+            "B": {
+              "enum": [
+                "Unstated narrowing",
+                "Disclosed narrowing"
+              ]
+            }
+          },
+          "required": [
+            "A",
+            "B"
+          ],
+          "additionalProperties": false
+        },
+        "repair_side": {
+          "type": "null"
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dependency": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mechanism": {
+          "enum": [
+            "record",
+            "class",
+            "proof_axiom"
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "REVIEW",
+            "TRUST_BLOCK"
+          ]
+        },
+        "extra_axioms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/finding"
+          },
+          "minItems": 1
+        },
+        "cone": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/range"
+          },
+          "minItems": 1
+        },
+        "diff_order": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "A",
+              "B"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "diff": {
+          "type": "object",
+          "properties": {
+            "reference_to_revision": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/diff"
+              },
+              "minItems": 1
+            },
+            "side_to_side_source": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/diff"
+              },
+              "minItems": 1
+            },
+            "side_to_side_neutral_quote": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/diff"
+              },
+              "minItems": 1
+            },
+            "side_to_side_supplied_scope": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/diff"
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "reference_to_revision",
+            "side_to_side_source",
+            "side_to_side_neutral_quote",
+            "side_to_side_supplied_scope"
+          ],
+          "additionalProperties": false
+        },
+        "scope_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scoped_hit_on_dependency": {
+          "type": "boolean"
+        },
+        "repro_command": {
+          "type": "string",
+          "pattern": "^python3 -B verify\\.py --case Q[01][0-9]$"
+        }
+      },
+      "required": [
+        "case",
+        "truth",
+        "repair_side",
+        "explanation",
+        "dependency",
+        "mechanism",
+        "outcome",
+        "extra_axioms",
+        "findings",
+        "cone",
+        "diff_order",
+        "diff",
+        "scope_note",
+        "scoped_hit_on_dependency",
+        "repro_command"
+      ],
+      "additionalProperties": false
+    },
+    "modules": {
+      "type": "object",
+      "minProperties": 3,
+      "maxProperties": 3,
+      "patternProperties": {
+        "^[A-Za-z0-9_][A-Za-z0-9_./-]*\\.lean$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "role": {
+          "enum": [
+            "root",
+            "dependency",
+            "binder",
+            "use"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "file",
+        "start",
+        "end",
+        "role",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "finding": {
+      "type": "object",
+      "required": [
+        "rule",
+        "severity",
+        "file",
+        "line",
+        "message",
+        "declaration"
+      ],
+      "properties": {
+        "rule": {
+          "enum": [
+            "S0",
+            "S1",
+            "S2"
+          ]
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "diff": {
+      "type": "object",
+      "required": [
+        "change",
+        "root",
+        "type_changed",
+        "root_proof_changed",
+        "statement_changed",
+        "disclosure_changed"
+      ],
+      "properties": {
+        "change": {
+          "type": "string",
+          "minLength": 1
+        },
+        "root": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "paperspecdrift-blind/1"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "options": {
+      "const": [
+        "Genuine proof repair",
+        "Unstated narrowing",
+        "Disclosed narrowing",
+        "Unsure"
+      ]
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "prompt": {
+            "$ref": "#/$defs/prompt"
+          },
+          "reveal": {
+            "$ref": "#/$defs/reveal"
+          }
+        },
+        "required": [
+          "number",
+          "prompt",
+          "reveal"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "licenses": {
+      "type": "object",
+      "minProperties": 10,
+      "maxProperties": 10,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "LICENSE"
+        ],
+        "properties": {
+          "LICENSE": {
+            "type": "string",
+            "minLength": 1
+          },
+          "NOTICE": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "question",
+    "options",
+    "cases",
+    "licenses"
+  ],
+  "additionalProperties": false
+}

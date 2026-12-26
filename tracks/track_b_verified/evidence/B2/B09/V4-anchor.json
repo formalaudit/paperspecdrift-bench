@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "For a finite family of bounded natural multiplicities the sum of active counts over positive levels equals the total multiplicity. We assume the interval description of the active levels at each index, which one could also derive separately.",
+    "roots": [
+      "CyclicTowers.Counting.multiplicity_sum"
+    ],
+    "scope": "unclear",
+    "sha256": "cd0e2f59f38daa2af2f9f3ff5aeae3349a7b6f4df90c67ca0f45d9d4f4e9ca36"
+  }
+]

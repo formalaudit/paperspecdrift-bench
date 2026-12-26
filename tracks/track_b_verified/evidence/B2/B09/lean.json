@@ -1,0 +1,107 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "CyclicTowers/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "CyclicTowers/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@CyclicTowers.Counting.multiplicity_sum : ∀ {J : Type u_2} [inst : Fintype J] (M : ℕ) (k : J → ℕ),\n  (∀ (j : J), k j ≤ M) → ∑ d ∈ Icc 1 M, #(CyclicTowers.Counting.active k d) = ∑ j, k j\n'CyclicTowers.Counting.multiplicity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "CyclicTowers/Counting.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "CyclicTowers/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "CyclicTowers/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@CyclicTowers.Counting.multiplicity_sum : ∀ {J : Type u_2} [inst : Fintype J] (M : ℕ) (k : J → ℕ),\n  (∀ (j : J), k j ≤ M) → ∑ d ∈ Icc 1 M, #(CyclicTowers.Counting.active k d) = ∑ j, k j\n'CyclicTowers.Counting.multiplicity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "CyclicTowers/Counting.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "CyclicTowers.Counting.active_levels",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "CyclicTowers.Counting.active_levels"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "CyclicTowers/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "CyclicTowers/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@CyclicTowers.Counting.multiplicity_sum : ∀ {J : Type u_2} [inst : Fintype J] (M : ℕ) (k : J → ℕ),\n  (∀ (j : J), k j ≤ M) → ∑ d ∈ Icc 1 M, #(CyclicTowers.Counting.active k d) = ∑ j, k j\n'CyclicTowers.Counting.multiplicity_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n CyclicTowers.Counting.active_levels]\n",
+        "module": "CyclicTowers/Counting.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "CyclicTowers.Counting.active_levels",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "CyclicTowers.Counting.active_levels"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "CyclicTowers/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "CyclicTowers/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@CyclicTowers.Counting.multiplicity_sum : ∀ {J : Type u_2} [inst : Fintype J] (M : ℕ) (k : J → ℕ),\n  (∀ (j : J), k j ≤ M) → ∑ d ∈ Icc 1 M, #(CyclicTowers.Counting.active k d) = ∑ j, k j\n'CyclicTowers.Counting.multiplicity_sum' depends on axioms: [propext,\n Classical.choice,\n Quot.sound,\n CyclicTowers.Counting.active_levels]\n",
+        "module": "CyclicTowers/Counting.lean"
+      }
+    ],
+    "version": 4
+  }
+]

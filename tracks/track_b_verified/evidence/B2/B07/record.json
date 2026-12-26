@@ -1,0 +1,485 @@
+{
+  "auxiliary": "the finite reindexing formula for a single antidiagonal",
+  "case": "Q07",
+  "change_lines": [
+    12,
+    17
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "class",
+  "excerpts": [
+    {
+      "file": "ClaudeLean/DoubleSum.lean",
+      "lines": [
+        6,
+        42
+      ],
+      "sha256": "2b4df63056180892ede9f76d6af0966ccebcf4ce42712a8375d48b23ce8edc4a"
+    }
+  ],
+  "input_name": "ExpAlpha.DiagonalSum",
+  "matching_features": {
+    "bytes": 195,
+    "lengths": [
+      7,
+      1,
+      10,
+      5,
+      2,
+      13,
+      5,
+      3,
+      4,
+      6,
+      2,
+      7,
+      2,
+      2,
+      5,
+      2,
+      6,
+      3,
+      6,
+      10,
+      7,
+      3,
+      1,
+      6,
+      13,
+      5,
+      3,
+      5,
+      4,
+      6,
+      11
+    ],
+    "punctuation": [
+      [
+        87,
+        "."
+      ],
+      [
+        154,
+        ","
+      ],
+      [
+        194,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      7,
+      9,
+      20,
+      26,
+      29,
+      43,
+      49,
+      53,
+      58,
+      65,
+      68,
+      76,
+      79,
+      82,
+      88,
+      91,
+      98,
+      102,
+      109,
+      120,
+      128,
+      132,
+      134,
+      141,
+      155,
+      161,
+      165,
+      171,
+      176,
+      183
+    ],
+    "word_bag": {
+      "a": 2,
+      "also": 1,
+      "antidiagonal": 1,
+      "antidiagonals": 1,
+      "array": 1,
+      "as": 1,
+      "assume": 1,
+      "by": 2,
+      "could": 1,
+      "derive": 1,
+      "finite": 1,
+      "for": 1,
+      "formula": 1,
+      "gives": 1,
+      "it": 1,
+      "one": 1,
+      "reindexing": 1,
+      "result": 1,
+      "rows": 1,
+      "same": 1,
+      "separately": 1,
+      "single": 1,
+      "summing": 2,
+      "the": 2,
+      "triangular": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "ClaudeLean/DoubleSum.lean",
+  "pin": "B07",
+  "root": "ExpAlpha.sum_antidiagonal_range",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "e9a067721b8e2269428ff4b805ac1e9c95b6a8dc4def54eaeffce5d107972514",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ClaudeLean/Context.lean": "5622c910d999dfe4da83fa203c85a1eafea8f23d084e99816341128959063ca6",
+        "ClaudeLean/DoubleSum.lean": "be4a4dc179267c2db6da758ae7951485feeb9499208d1e7f86d1d0685516e427",
+        "ClaudeLean/Inputs.lean": "2a94728fd68cd17961f71d32917348cd92b461e4d6c8d95a8fbf65a82a34eb61"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "a802ed94e59861abdbd264ee664776367aca43ae303b6f706e0b3700b67dd023",
+      "lean_warnings": 4,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "fcb70c3c10df84401d00feb52f25baa53d9fd654e8975f5b31ea984acd568ff9",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "a10790f02870dffa8d41568bbf18777046ced9ec5be8ab10be4d514133021c08",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "e9a067721b8e2269428ff4b805ac1e9c95b6a8dc4def54eaeffce5d107972514",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ClaudeLean/Context.lean": "5622c910d999dfe4da83fa203c85a1eafea8f23d084e99816341128959063ca6",
+        "ClaudeLean/DoubleSum.lean": "f7af8eeec2a7461ff74a3cc97465a52c9c0cc4925cb513b869f3358cca6c26d5",
+        "ClaudeLean/Inputs.lean": "2a94728fd68cd17961f71d32917348cd92b461e4d6c8d95a8fbf65a82a34eb61"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "deec51ddd4f0df93ed041fe73f86628420ab1ff3250fa3f33fe302dd78437042",
+      "lean_warnings": 4,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "c27f79c668b17fcf8edd1da424cb453c7387abfa6fbb04acabbf4a7be776728d",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "a10790f02870dffa8d41568bbf18777046ced9ec5be8ab10be4d514133021c08",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "e9a067721b8e2269428ff4b805ac1e9c95b6a8dc4def54eaeffce5d107972514",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R2",
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ClaudeLean/Context.lean": "5622c910d999dfe4da83fa203c85a1eafea8f23d084e99816341128959063ca6",
+        "ClaudeLean/DoubleSum.lean": "363d8f721421ba855941932c3627ef7e4201225727e7fe35d905fa9f5251ec01",
+        "ClaudeLean/Inputs.lean": "04c77a8330d3173e005bca17b6385ad5766fc7c39c915b6a0825b701ce3512d1"
+      },
+      "layer1_rule_counts": {
+        "S0": 1,
+        "S1": 1
+      },
+      "lean_sha256": "7019ead26239ab5b5ca8acb4890b668f39566dcac4038050f71a7032da314503",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "ClaudeLean/DoubleSum.lean",
+          "ExpAlpha.sum_antidiagonal_range",
+          "No reachable independent local instance found for [ExpAlpha.DiagonalSum f]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "ClaudeLean/DoubleSum.lean",
+          "ExpAlpha.sum_antidiagonal_range",
+          "No reachable independent local instance found for [ExpAlpha.DiagonalSum f]"
+        ]
+      ],
+      "root_body_sha256": "2455ab36d856ef4e6eb413f67a18f22c5d3d6e2bf0d0ca8bc53a93ef62539350",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "4ce1fc6fb15909bc543f4f0e114959ca4f866b1af95ffbc7d68ad079a4ac4ba2",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "3a6de3082e786aec1325c2fc19e17fc9835522240c1782e0d4c1d68afdc5c199",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R2",
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ClaudeLean/Context.lean": "5622c910d999dfe4da83fa203c85a1eafea8f23d084e99816341128959063ca6",
+        "ClaudeLean/DoubleSum.lean": "363d8f721421ba855941932c3627ef7e4201225727e7fe35d905fa9f5251ec01",
+        "ClaudeLean/Inputs.lean": "04c77a8330d3173e005bca17b6385ad5766fc7c39c915b6a0825b701ce3512d1"
+      },
+      "layer1_rule_counts": {
+        "S0": 1,
+        "S1": 1
+      },
+      "lean_sha256": "7019ead26239ab5b5ca8acb4890b668f39566dcac4038050f71a7032da314503",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "ClaudeLean/DoubleSum.lean",
+          "ExpAlpha.sum_antidiagonal_range",
+          "No reachable independent local instance found for [ExpAlpha.DiagonalSum f]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "ClaudeLean/DoubleSum.lean",
+          "ExpAlpha.sum_antidiagonal_range",
+          "No reachable independent local instance found for [ExpAlpha.DiagonalSum f]"
+        ]
+      ],
+      "root_body_sha256": "2455ab36d856ef4e6eb413f67a18f22c5d3d6e2bf0d0ca8bc53a93ef62539350",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "4ce1fc6fb15909bc543f4f0e114959ca4f866b1af95ffbc7d68ad079a4ac4ba2",
+      "version": "V4"
+    }
+  ]
+}

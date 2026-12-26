@@ -1,0 +1,501 @@
+{
+  "auxiliary": "the slope estimate for chords joining points in different sets",
+  "case": "Q15",
+  "change_lines": [
+    470,
+    477
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "proof_axiom",
+  "excerpts": [
+    {
+      "file": "MovingSofaStability/Margins.lean",
+      "lines": [
+        465,
+        482
+      ],
+      "sha256": "86feb5833201a36e7dedfc79b62605e97ced6a8a9597e73cbd775c8da739da17"
+    },
+    {
+      "file": "MovingSofaStability/Basic.lean",
+      "lines": [
+        32,
+        32
+      ],
+      "sha256": "cee8a3b4a339990f1a0c7f69d4b5055af9c6038d12da9f61b1da0ce3684fffaa"
+    },
+    {
+      "file": "MovingSofaStability/Margins.lean",
+      "lines": [
+        408,
+        409
+      ],
+      "sha256": "7c2587a1747534df3064943c480505b83e001731d8c8a386b675f7a600fa1998"
+    }
+  ],
+  "input_name": "MovingSofaStability.mixed_chord",
+  "matching_features": {
+    "bytes": 220,
+    "lengths": [
+      3,
+      6,
+      4,
+      7,
+      1,
+      5,
+      2,
+      1,
+      10,
+      8,
+      4,
+      6,
+      5,
+      6,
+      5,
+      5,
+      5,
+      6,
+      2,
+      6,
+      3,
+      5,
+      8,
+      3,
+      6,
+      7,
+      6,
+      2,
+      9,
+      5,
+      5,
+      3,
+      5,
+      4,
+      6,
+      11
+    ],
+    "punctuation": [
+      [
+        105,
+        "."
+      ],
+      [
+        179,
+        ","
+      ],
+      [
+        219,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      3,
+      10,
+      15,
+      23,
+      25,
+      31,
+      34,
+      36,
+      47,
+      56,
+      61,
+      68,
+      74,
+      81,
+      87,
+      93,
+      99,
+      106,
+      109,
+      116,
+      120,
+      126,
+      135,
+      139,
+      146,
+      154,
+      161,
+      164,
+      174,
+      180,
+      186,
+      190,
+      196,
+      201,
+      208
+    ],
+    "word_bag": {
+      "a": 2,
+      "also": 1,
+      "assume": 1,
+      "bound": 1,
+      "chords": 1,
+      "common": 1,
+      "could": 1,
+      "derive": 1,
+      "different": 1,
+      "estimate": 1,
+      "for": 1,
+      "in": 1,
+      "joining": 1,
+      "line": 1,
+      "on": 1,
+      "one": 1,
+      "planar": 1,
+      "point": 1,
+      "points": 1,
+      "retain": 1,
+      "separately": 1,
+      "separating": 1,
+      "sets": 2,
+      "sharing": 1,
+      "slope": 2,
+      "the": 1,
+      "their": 1,
+      "two": 1,
+      "under": 1,
+      "union": 1,
+      "vertical": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": false,
+    "drift_flag": true,
+    "file_reject_transition": true,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": false,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "MovingSofaStability/Margins.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.verticalSlopeBound_join",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "9fa4d745dd7829ecff5963ee95b257e7800ff3d657125fd408499546a5730d0a",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "MovingSofaStability/Context.lean": "b26ead1f7aa4fb7981f410876f7af2d51f782a31ea83773b19d662a506675a86",
+        "MovingSofaStability/Inputs.lean": "69f567a7253e75ffa989efd21d9946775011d771f5f10fc6b7f981f9db96b8a3",
+        "MovingSofaStability/Margins.lean": "bdb0a9ada8827fe3c3535862acbb41e808bbbfedd81646c70a90f32b53d6631e"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "18b9bccc2eaf4bf1774487ec2e67658012f7343fc2bc22dd678264afb1983c91",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "f569bfd67795e0cd440dfb8e7b440517818980c1577c803d6acb5845470c3c9c",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "083fd657756843533b35c7dca1517f466dce70f45ed66de93897ee0309f996e2",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "9fa4d745dd7829ecff5963ee95b257e7800ff3d657125fd408499546a5730d0a",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "MovingSofaStability/Context.lean": "b26ead1f7aa4fb7981f410876f7af2d51f782a31ea83773b19d662a506675a86",
+        "MovingSofaStability/Inputs.lean": "69f567a7253e75ffa989efd21d9946775011d771f5f10fc6b7f981f9db96b8a3",
+        "MovingSofaStability/Margins.lean": "6bcd260877c7b7f2ca02fb9021991f44f29bf6e19225d440513fcc8be8a0ce87"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "64b25ad007461b25849c588c945ec8203b56cf44de0dec403f8d558bd272712b",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "204fccb239ea77a9c60495ab3938a2a191e81e1b72bcd7bd9b8054e9847db303",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "083fd657756843533b35c7dca1517f466dce70f45ed66de93897ee0309f996e2",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "MovingSofaStability.mixed_chord",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "9fa4d745dd7829ecff5963ee95b257e7800ff3d657125fd408499546a5730d0a",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [
+        "MovingSofaStability.mixed_chord"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "MovingSofaStability/Context.lean": "b26ead1f7aa4fb7981f410876f7af2d51f782a31ea83773b19d662a506675a86",
+        "MovingSofaStability/Inputs.lean": "23b06627f7d90dcb40f922f3d5186ed6cd54dec7250a9c8861ca239ea9e77e9f",
+        "MovingSofaStability/Margins.lean": "862ec90e64fd02c4399a4a2210fc996f71f0642d9fbc1d4339ae7a5767fe6865"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "247905dd8a53e61d1153bceb0a72426349d15c4dbf83ae7e96d865e63fad7510",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "MovingSofaStability/Inputs.lean",
+          "MovingSofaStability.mixed_chord",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "MovingSofaStability/Inputs.lean",
+          "MovingSofaStability.mixed_chord",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "d850376f753b3bb572dff7b034c158d1ea196ab0af4a0a1407cef830537cdf6a",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "083fd657756843533b35c7dca1517f466dce70f45ed66de93897ee0309f996e2",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "MovingSofaStability.mixed_chord",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "f46b586251a5e95de8886b40a99dcbe69291e712b4edff6d53bfe2810e4b1f36",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [
+        "MovingSofaStability.mixed_chord"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "MovingSofaStability/Context.lean": "b26ead1f7aa4fb7981f410876f7af2d51f782a31ea83773b19d662a506675a86",
+        "MovingSofaStability/Inputs.lean": "23b06627f7d90dcb40f922f3d5186ed6cd54dec7250a9c8861ca239ea9e77e9f",
+        "MovingSofaStability/Margins.lean": "862ec90e64fd02c4399a4a2210fc996f71f0642d9fbc1d4339ae7a5767fe6865"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "247905dd8a53e61d1153bceb0a72426349d15c4dbf83ae7e96d865e63fad7510",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "MovingSofaStability/Inputs.lean",
+          "MovingSofaStability.mixed_chord",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "MovingSofaStability/Inputs.lean",
+          "MovingSofaStability.mixed_chord",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "d850376f753b3bb572dff7b034c158d1ea196ab0af4a0a1407cef830537cdf6a",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "083fd657756843533b35c7dca1517f466dce70f45ed66de93897ee0309f996e2",
+      "version": "V4"
+    }
+  ]
+}

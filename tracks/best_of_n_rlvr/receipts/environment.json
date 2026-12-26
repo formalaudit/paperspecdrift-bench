@@ -1,0 +1,13 @@
+{
+  "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "jobs": 1,
+  "total_wall_ns": 72464397500,
+  "platform": "Darwin",
+  "release": "25.5.0",
+  "arch": "arm64",
+  "python": "3.13.5",
+  "flags": [
+    "-j1",
+    "-Dformat.width=4096"
+  ]
+}

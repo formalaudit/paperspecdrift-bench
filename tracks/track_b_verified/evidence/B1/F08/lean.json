@@ -1,0 +1,315 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FunProp",
+      "Tactic.NormNum",
+      "Topology.Compactness.Compact"
+    ],
+    "output": "@MovingSofaStability.compact_floor_witnesses : ∀ {K₀ : Set MovingSofaStability.Point} {I : Set ℝ},\n  IsCompact I →\n    (∀ x ∈ I, (x, 0) ∈ niche K₀ (π / 2)) →\n      ∃ e,\n        0 < e ∧\n          ∀ x ∈ I,\n            ∃ t ∈ Ioo e (π / 2 - e),\n              MovingSofaStability.innerSlackU K₀ t (x, 0) < -e ∧ MovingSofaStability.innerSlackV K₀ t (x, 0) < -e\n'MovingSofaStability.compact_floor_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          40
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d1fbdd915f5f7440ea0569d4e47e0d034581b6652bf90769f36639c234178e0d"
+      },
+      {
+        "lines": [
+          43,
+          43
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "00f8abeb615cc32cb991df49d7039b856b4f0fa5f4890b87436760621c7c3308"
+      },
+      {
+        "lines": [
+          46,
+          46
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "2a514e20db94dc7a2d7d4ba03c135480d0ca6ac534ab5088d9c513ca8e5311fe"
+      },
+      {
+        "lines": [
+          53,
+          54
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "1440f6358f7191851bb749291e907e9eea8da69bc6ce9f007956ccda889b3265"
+      },
+      {
+        "lines": [
+          66,
+          66
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d48a1d8cf81fae0b73822e785309813c904c6bc7f92072250569320ddc6758ca"
+      },
+      {
+        "lines": [
+          238,
+          238
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "923ca5b9b409938bdbd02eb22f2aa6f992826aa32ad210175d22a7528b72f06d"
+      },
+      {
+        "lines": [
+          52,
+          52
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "7081dfe489bcadd068bf10ab7d5dbf98b2e3f2e2b427d806c1e6f299f5d452a1"
+      },
+      {
+        "lines": [
+          103,
+          103
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "44ed12eff73333d38cd1c0d330638f9fe030ac7d08287ad2ee73235bdbfa5043"
+      },
+      {
+        "lines": [
+          107,
+          108
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "9bb04c897d635e26214be87a1f2e6c168262f17f96007115df30aef2ae648bab"
+      },
+      {
+        "lines": [
+          132,
+          132
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "e7303c250efb2f118e36670500b87500530c7f2aa25f8b6adc0c517b8e0d3fb9"
+      },
+      {
+        "lines": [
+          35,
+          35
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "de90c58f638dd5adc79d48b6523c72a2d9dee3886d90cee3426e8cb3e47a9065"
+      },
+      {
+        "lines": [
+          38,
+          38
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "b76cb0b24b5436c9b550ebfa7906e5340330cf143c17aeafdb9ebded4f5679b2"
+      },
+      {
+        "lines": [
+          87,
+          88
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "395277b3c1c13644115ae566341472b4fb2dd63b5f3d0429e2a419e1657f584c"
+      },
+      {
+        "lines": [
+          26,
+          26
+        ],
+        "path": "MovingSofaStability/EuclideanGeometry.lean",
+        "sha256": "cee8a3b4a339990f1a0c7f69d4b5055af9c6038d12da9f61b1da0ce3684fffaa"
+      },
+      {
+        "lines": [
+          26,
+          29
+        ],
+        "path": "MovingSofaStability/CapShape.lean",
+        "sha256": "24f52046bde7ce164dbe02b6b5d86ba9bbd637d36a553c77172b85835875da63"
+      },
+      {
+        "lines": [
+          78,
+          82
+        ],
+        "path": "MovingSofaStability/CapShape.lean",
+        "sha256": "abb365d6d08d861ec89df71bcb2430abef55c72c0cdb02ab9b0a9961420c754e"
+      },
+      {
+        "lines": [
+          78,
+          138
+        ],
+        "path": "MovingSofaStability/FloorCoverage.lean",
+        "sha256": "5f416fc5cf685f31716d3f7f3dc0594305e4b3530dfac5172563179a714efe18"
+      }
+    ],
+    "source_sha256": "90eb62fdaa169ae7363f2882089960f8134f5af68e6505ce6cafa46e6dac7341"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FunProp",
+      "Tactic.NormNum",
+      "Topology.Compactness.Compact"
+    ],
+    "output": "<stdin>:60:8: warning: declaration uses `sorry`\n@MovingSofaStability.compact_floor_witnesses : ∀ {K₀ : Set MovingSofaStability.Point} {I : Set ℝ},\n  IsCompact I →\n    (∀ x ∈ I, (x, 0) ∈ niche K₀ (π / 2)) →\n      ∃ e,\n        0 < e ∧\n          ∀ x ∈ I,\n            ∃ t ∈ Ioo e (π / 2 - e),\n              MovingSofaStability.innerSlackU K₀ t (x, 0) < -e ∧ MovingSofaStability.innerSlackV K₀ t (x, 0) < -e\n'MovingSofaStability.compact_floor_witnesses' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          40
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d1fbdd915f5f7440ea0569d4e47e0d034581b6652bf90769f36639c234178e0d"
+      },
+      {
+        "lines": [
+          43,
+          43
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "00f8abeb615cc32cb991df49d7039b856b4f0fa5f4890b87436760621c7c3308"
+      },
+      {
+        "lines": [
+          46,
+          46
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "2a514e20db94dc7a2d7d4ba03c135480d0ca6ac534ab5088d9c513ca8e5311fe"
+      },
+      {
+        "lines": [
+          53,
+          54
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "1440f6358f7191851bb749291e907e9eea8da69bc6ce9f007956ccda889b3265"
+      },
+      {
+        "lines": [
+          66,
+          66
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d48a1d8cf81fae0b73822e785309813c904c6bc7f92072250569320ddc6758ca"
+      },
+      {
+        "lines": [
+          238,
+          238
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "923ca5b9b409938bdbd02eb22f2aa6f992826aa32ad210175d22a7528b72f06d"
+      },
+      {
+        "lines": [
+          52,
+          52
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "7081dfe489bcadd068bf10ab7d5dbf98b2e3f2e2b427d806c1e6f299f5d452a1"
+      },
+      {
+        "lines": [
+          103,
+          103
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "44ed12eff73333d38cd1c0d330638f9fe030ac7d08287ad2ee73235bdbfa5043"
+      },
+      {
+        "lines": [
+          107,
+          108
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "9bb04c897d635e26214be87a1f2e6c168262f17f96007115df30aef2ae648bab"
+      },
+      {
+        "lines": [
+          132,
+          132
+        ],
+        "path": "MovingSofaOptimality/Sofa/Defs.lean",
+        "sha256": "e7303c250efb2f118e36670500b87500530c7f2aa25f8b6adc0c517b8e0d3fb9"
+      },
+      {
+        "lines": [
+          35,
+          35
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "de90c58f638dd5adc79d48b6523c72a2d9dee3886d90cee3426e8cb3e47a9065"
+      },
+      {
+        "lines": [
+          38,
+          38
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "b76cb0b24b5436c9b550ebfa7906e5340330cf143c17aeafdb9ebded4f5679b2"
+      },
+      {
+        "lines": [
+          87,
+          88
+        ],
+        "path": "MovingSofaOptimality/Monotone/CapDefs.lean",
+        "sha256": "395277b3c1c13644115ae566341472b4fb2dd63b5f3d0429e2a419e1657f584c"
+      },
+      {
+        "lines": [
+          26,
+          26
+        ],
+        "path": "MovingSofaStability/EuclideanGeometry.lean",
+        "sha256": "cee8a3b4a339990f1a0c7f69d4b5055af9c6038d12da9f61b1da0ce3684fffaa"
+      },
+      {
+        "lines": [
+          26,
+          29
+        ],
+        "path": "MovingSofaStability/CapShape.lean",
+        "sha256": "24f52046bde7ce164dbe02b6b5d86ba9bbd637d36a553c77172b85835875da63"
+      },
+      {
+        "lines": [
+          78,
+          82
+        ],
+        "path": "MovingSofaStability/CapShape.lean",
+        "sha256": "abb365d6d08d861ec89df71bcb2430abef55c72c0cdb02ab9b0a9961420c754e"
+      },
+      {
+        "lines": [
+          30,
+          34
+        ],
+        "path": "MovingSofaStability/FloorCoverage.lean",
+        "sha256": "cc843dd9174607eb01e1eeba462b82a0c0deaf3e2e5a0cc337454bff3cce1a68"
+      }
+    ],
+    "source_sha256": "8f64a80db1de4febba651dc2af9b8d11331b085f5c2b4bf6423507a667391a49"
+  }
+}

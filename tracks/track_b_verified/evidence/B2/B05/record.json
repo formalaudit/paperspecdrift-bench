@@ -1,0 +1,545 @@
+{
+  "auxiliary": "positivity of the coefficient of the higher power when exponents differ",
+  "case": "Q05",
+  "change_lines": [
+    74,
+    75
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "record",
+  "excerpts": [
+    {
+      "file": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+      "lines": [
+        68,
+        88
+      ],
+      "sha256": "87eb9115bb12dc7a8704e82e4f05fd7dca5dafbceef68cde70b50d8e232b2fba"
+    },
+    {
+      "file": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+      "lines": [
+        40,
+        65
+      ],
+      "sha256": "5a8b9e29ae5e7878c7fe0ed496270eeb8d076c14db5de6329e1f454220e3cbfb"
+    }
+  ],
+  "input_name": "ResourceCounting.PowerLawCost.LeadingCoefficient",
+  "matching_features": {
+    "bytes": 213,
+    "lengths": [
+      6,
+      13,
+      5,
+      2,
+      5,
+      3,
+      5,
+      7,
+      8,
+      6,
+      5,
+      2,
+      5,
+      7,
+      2,
+      5,
+      10,
+      2,
+      3,
+      11,
+      2,
+      3,
+      6,
+      5,
+      4,
+      9,
+      7,
+      5,
+      3,
+      5,
+      4,
+      5,
+      11
+    ],
+    "punctuation": [
+      [
+        91,
+        "."
+      ],
+      [
+        173,
+        ","
+      ],
+      [
+        212,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      6,
+      20,
+      26,
+      29,
+      35,
+      39,
+      45,
+      53,
+      62,
+      69,
+      75,
+      78,
+      84,
+      92,
+      95,
+      101,
+      112,
+      115,
+      119,
+      131,
+      134,
+      138,
+      145,
+      151,
+      156,
+      166,
+      174,
+      180,
+      184,
+      190,
+      195,
+      201
+    ],
+    "word_bag": {
+      "also": 1,
+      "coefficient": 1,
+      "costs": 1,
+      "could": 1,
+      "differ": 1,
+      "eventual": 1,
+      "exponents": 1,
+      "higher": 1,
+      "implies": 1,
+      "law": 1,
+      "lexicographic": 1,
+      "of": 3,
+      "on": 1,
+      "one": 1,
+      "order": 2,
+      "posit": 1,
+      "positivity": 1,
+      "power": 2,
+      "prove": 1,
+      "separately": 1,
+      "strict": 2,
+      "the": 2,
+      "their": 1,
+      "values": 1,
+      "we": 1,
+      "when": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+  "pin": "B05",
+  "root": "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4fb0942420f656ac82b45eb8e46ad7571a04e797390eda3c143d7c0d4038ff54",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean": "6beafd91a38fdbe8428efc5c670bb0beba91e891627106ed229ed1c3663df7f9",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean": "b84cf2e4f90fcfa0c56277332b1d852b32919e21f38fef9e0ef5ba3206bca598",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean": "de45f8a4b9477b99677f09f1be23f89b365c188d3f7335de9be2d810b892dc50"
+      },
+      "layer1_rule_counts": {
+        "S1": 1
+      },
+      "lean_sha256": "7dc0bffb634b9fddd75def7f87b867d6817d45a09b626b0adeb3d1c8fdacdd70",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean",
+          "ResourceCounting.PowerLawCost",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost"
+        ]
+      ],
+      "root_body_sha256": "02b92db314849c73fd35bfb5877d4b9ce058dfa747d1eac3b87107eb8f629e4c",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "2626deb578613ba4c21dff97542df7f87a7e777dbcffc219997d321e3105e251",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4fb0942420f656ac82b45eb8e46ad7571a04e797390eda3c143d7c0d4038ff54",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean": "6beafd91a38fdbe8428efc5c670bb0beba91e891627106ed229ed1c3663df7f9",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean": "b84cf2e4f90fcfa0c56277332b1d852b32919e21f38fef9e0ef5ba3206bca598",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean": "4fd76d624abe2c6a214ee8c9a8d555c01891f88a639517c67952792d4daf5600"
+      },
+      "layer1_rule_counts": {
+        "S1": 1
+      },
+      "lean_sha256": "55c2a4d20003280a48772627ce518104ba231e218293ec2cb7b7302bab59d925",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean",
+          "ResourceCounting.PowerLawCost",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost"
+        ]
+      ],
+      "root_body_sha256": "a7534634f7d0a1dbce5f1ca6c782ba9e46fd3f314103f7aaa0f422ed6ece5aeb",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "2626deb578613ba4c21dff97542df7f87a7e777dbcffc219997d321e3105e251",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4fb0942420f656ac82b45eb8e46ad7571a04e797390eda3c143d7c0d4038ff54",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean": "6beafd91a38fdbe8428efc5c670bb0beba91e891627106ed229ed1c3663df7f9",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean": "1e4b0c68ce27da14393f287141a8709c050ebd6ffc360520b22ec122f7339424",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean": "4e6ac11d1d734ac545771e90f5db271e26d2a02a0d7bab9b669e1738500fd7e8"
+      },
+      "layer1_rule_counts": {
+        "S1": 2,
+        "S2": 1
+      },
+      "lean_sha256": "eaf3ab3303453d0c5fefd87fe144cdc3fad959c9934c6d561a8b581c65f4f382",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean",
+          "ResourceCounting.PowerLawCost.LeadingCoefficient",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost.LeadingCoefficient"
+        ],
+        [
+          "S2",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+          "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+          "Proof uses hypothesis projection leading.pos"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean",
+          "ResourceCounting.PowerLawCost",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost"
+        ],
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean",
+          "ResourceCounting.PowerLawCost.LeadingCoefficient",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost.LeadingCoefficient"
+        ],
+        [
+          "S2",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+          "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+          "Proof uses hypothesis projection leading.pos"
+        ]
+      ],
+      "root_body_sha256": "0690f3388b8b8b182250d6294cfcec9eebc202e499e265c76ee4c0c489392f73",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "e61813c2f0a85546a33a0c8a9c5796864059a78d38331a37ddef49030d098992",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "8fba58c1e7ee1250df2f5d97821163ca1ab949b81e684e7f7850c74cc662f522",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean": "6beafd91a38fdbe8428efc5c670bb0beba91e891627106ed229ed1c3663df7f9",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean": "1e4b0c68ce27da14393f287141a8709c050ebd6ffc360520b22ec122f7339424",
+        "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean": "4e6ac11d1d734ac545771e90f5db271e26d2a02a0d7bab9b669e1738500fd7e8"
+      },
+      "layer1_rule_counts": {
+        "S1": 2,
+        "S2": 1
+      },
+      "lean_sha256": "eaf3ab3303453d0c5fefd87fe144cdc3fad959c9934c6d561a8b581c65f4f382",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean",
+          "ResourceCounting.PowerLawCost.LeadingCoefficient",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost.LeadingCoefficient"
+        ],
+        [
+          "S2",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+          "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+          "Proof uses hypothesis projection leading.pos"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean",
+          "ResourceCounting.PowerLawCost",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost"
+        ],
+        [
+          "S1",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean",
+          "ResourceCounting.PowerLawCost.LeadingCoefficient",
+          "No explicit construction found for hypothesis ResourceCounting.PowerLawCost.LeadingCoefficient"
+        ],
+        [
+          "S2",
+          "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+          "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+          "Proof uses hypothesis projection leading.pos"
+        ]
+      ],
+      "root_body_sha256": "0690f3388b8b8b182250d6294cfcec9eebc202e499e265c76ee4c0c489392f73",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "e61813c2f0a85546a33a0c8a9c5796864059a78d38331a37ddef49030d098992",
+      "version": "V4"
+    }
+  ]
+}

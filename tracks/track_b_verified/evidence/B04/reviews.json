@@ -1,0 +1,112 @@
+[
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Problem4.boxPlusCoeff",
+    "line": 53,
+    "line_sha256": "6e68198983b400649c856658a7005a157244fd0ebedf127f23338da6a0369e1e",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "Problem4.boxPlusCoeff",
+    "line": 53,
+    "line_sha256": "6e68198983b400649c856658a7005a157244fd0ebedf127f23338da6a0369e1e",
+    "message": "natural subtraction may truncate at - i",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "Problem4.boxPlusCoeff",
+    "line": 54,
+    "line_sha256": "ebe24b4826bb4b5bda5a59fdf9e21faba844dce3b2a05a75323cf3c95949df9a",
+    "message": "natural subtraction may truncate at - i",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "Problem4.boxPlusCoeff",
+    "line": 54,
+    "line_sha256": "ebe24b4826bb4b5bda5a59fdf9e21faba844dce3b2a05a75323cf3c95949df9a",
+    "message": "natural subtraction may truncate at - k",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "Problem4.polyToCoeffs",
+    "line": 65,
+    "line_sha256": "ee6cae9d8b49db87aa8053639c1d02560f40dd533b6be83453e1373b6064a3d3",
+    "message": "natural subtraction may truncate at - k",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "Problem4.coeffsToPoly",
+    "line": 69,
+    "line_sha256": "be7d1b4cca0c34b598750692d13e2125218025f2cd6a452330dca1f634996e8e",
+    "message": "natural subtraction may truncate at - k",
+    "path": "FirstProof/FirstProof4/Auxiliary/Defs.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Problem4.invPhiN_poly",
+    "line": 153,
+    "line_sha256": "286b8e1f49020e5d52147584d439b49984ab21ef464ced34214c7c597cb4f323",
+    "message": "denominator may be zero at / PhiN",
+    "path": "FirstProof/FirstProof4/Auxiliary/InvPhiN.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Problem4.PhiN",
+    "line": 45,
+    "line_sha256": "60a106e7622aafcba9adbc973bc2c9a37956ab47af7ae1f95b4b31439184df46",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "FirstProof/FirstProof4/Auxiliary/PhiN.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Problem6.coloring_iterate",
+    "line": 227,
+    "line_sha256": "6ef34f018e6289e1b875f34ec07093dc53e44f53eaef4f41efad39b23e81b849",
+    "message": "denominator may be zero at / (n : ℝ)",
+    "path": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Problem6.coloring_iterate",
+    "line": 229,
+    "line_sha256": "865115a19cc1ae79c79f941d10801c7f16f11e970e69a7f3797f3afc1f5f7592",
+    "message": "denominator may be zero at / (n : ℝ)",
+    "path": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

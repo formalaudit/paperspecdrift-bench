@@ -1,0 +1,89 @@
+{
+  "author": "shengtongz-alt",
+  "case": "F03",
+  "child": {
+    "blob": "4ce420c94117e4f78dba568b9387b6457282807d",
+    "body_chars": 168,
+    "body_sha256": "2f34e84bd60d6834471fd9fa804606c6232460cb98ceab0e3dbe13011527736e",
+    "commit": "02c60e2697451ed35b3ea3788915625ba8f57719",
+    "date": "2026-09-25T13:55:55-07:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "dd18ca9d6bcd046e782b9dcb488add981511eb995547ddd31c7303d62d0a22ba",
+    "files": 38,
+    "frozen_file_gate": {
+      "codes": [
+        "R1"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R1"
+      ]
+    },
+    "gate_files": 38,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 394,
+    "signature_sha256": "b80350fc9b35435c71f7834362b7e66c22db65c5e24782794caab26cb222497d",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "ee5292a82cb5b674d491db9dcfa4d4cdf6da31ad"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_and_generalization",
+  "observation_zh": "匹配构造替换占位，Fintype 与两项 DecidableEq 改为 Finite，证明内选取枚举。",
+  "parent": {
+    "blob": "ac967c1f5fb7f58b1678588081a8c05830774b3d",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "0defe37d343618ad609e802c951281f3857838f1",
+    "date": "2026-09-25T13:55:24-07:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "0241bf91f0d7fff967e4dfaa0f2941b3233743773a99c29c62a49025f81fcd95",
+    "files": 38,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 38,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 23,
+    "signature_sha256": "a56c5d1621955268074a6275e3011cd142bf895123e2e4a595d01eeb19294661",
+    "sorry_lines": [
+      28
+    ],
+    "target_s0": [
+      28
+    ],
+    "tree": "24e4294e1d57a93fa77efd3501c5cc239b1f4703"
+  },
+  "path": "Lovasz/Haxell.lean",
+  "pin": "B14",
+  "root": "Lovasz.haxell",
+  "subject": "Prove Haxell's hypergraph matching theorem",
+  "target_diff": {
+    "changes": [
+      "new_input",
+      "removed_unresolved",
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 7,
+    "statement_changed": false,
+    "type_changed": true
+  },
+  "track": "B1"
+}

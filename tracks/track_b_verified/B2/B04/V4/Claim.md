@@ -1,0 +1,1 @@
+With a positive number of colours some colour class contains at least the average number of coloured vertices. We postulate the partition identity for the sizes of the colour classes, which one could also establish separately.

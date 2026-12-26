@@ -1,0 +1,83 @@
+{
+  "author": "The-Anh Vu-Le",
+  "case": "F08",
+  "child": {
+    "blob": "bd976b2b7fbb97de4e0231c42f02be0760b72a85",
+    "body_chars": 2485,
+    "body_sha256": "6ea94807eb6ef95c4ad5ef3bb31ca35c2835f00a07f7944cb3f5cfb3f39c8cba",
+    "commit": "7a3a966cfd4981caa28ad42b0e8ef70596f1fbc8",
+    "date": "2026-10-05T22:40:01-05:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "3819e82bacc7c625e3b51846273f07ff4d0778f22a4e74ca13ba0e88069a9b94",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 78,
+    "signature_sha256": "d5b1cb71bc0b69d143774d9bb99c1bab470386816839cb406517d6d2edaf3232",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "c5f84328e4f0e14d48f341f8dd9700fdfceee170"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "用有向覆盖与紧性得到统一的正裕量。",
+  "parent": {
+    "blob": "ff66712e3cab0f145b99e8727719d6884ad9732c",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "82a7cbf05f0c48bddf7f8eb0d7670f2d5e0587c4",
+    "date": "2026-10-05T22:39:50-05:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "a91dbe75cecd65a7a0abb1785557c513689188aa6c9723da39706f503bdf2b2f",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 30,
+    "signature_sha256": "d5b1cb71bc0b69d143774d9bb99c1bab470386816839cb406517d6d2edaf3232",
+    "sorry_lines": [
+      34
+    ],
+    "target_s0": [
+      34
+    ],
+    "tree": "1e951d5e466656e99bd45937c65559ebfb3bb4aa"
+  },
+  "path": "MovingSofaStability/FloorCoverage.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.compact_floor_witnesses",
+  "subject": "Prove the floor coverage and the terminal-angle comparison",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 1,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

@@ -1,0 +1,54 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 58,
+  "core_hard": 0,
+  "core_headlines": 368,
+  "core_reviews": 2,
+  "core_s0_errors": 1,
+  "declarations": 1301,
+  "default_coverage": false,
+  "default_oversize": 1,
+  "diagnostics": 0,
+  "direct_mathlib": 22,
+  "direct_placeholder_files": 6,
+  "direct_placeholder_occurrences": 46,
+  "distinct_blobs": 67,
+  "files": 67,
+  "findings": {
+    "S0.error": 47,
+    "S0.note": 31,
+    "S0.warning": 1,
+    "S1.warning": 3,
+    "S3.note": 77,
+    "S3.warning": 18,
+    "S4.warning": 8
+  },
+  "gate_fp": 1,
+  "headlines": 387,
+  "lines": 15303,
+  "named_natural_root": "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt",
+  "natural_flags": {
+    "S1.warning": 1
+  },
+  "negative": 61,
+  "raw_token_hits": {
+    "axioms": 4,
+    "partial": 17,
+    "sorry": 53
+  },
+  "review_files": 8,
+  "s012": {
+    "bound_or_normalization_review_only": 22,
+    "decimal_lexed_as_zero": 1,
+    "declared_challenge_placeholder": 46,
+    "explicit_cost_model_or_challenge_input": 3,
+    "meta_tactic_not_proof_admission": 1,
+    "subtraction_totality_review_only": 3,
+    "subtype_slash_not_division": 6
+  },
+  "s0_fp": 1,
+  "self_diff": {
+    "still_conditional": 563,
+    "unchanged": 107
+  }
+}

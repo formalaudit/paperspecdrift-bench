@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Vlasov/Vlasov/OT/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Vlasov/Vlasov/OT/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Vlasov.wassersteinCost_comm : ∀ {α : Type u_1} [inst : MeasurableSpace α] (c : α → α → ℝ) (μ ν : Measure α),\n  Vlasov.wassersteinCost c μ ν = Vlasov.wassersteinCost c ν μ\n'Vlasov.wassersteinCost_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Vlasov/Vlasov/OT/Wasserstein.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Vlasov/Vlasov/OT/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "Vlasov/Vlasov/OT/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Vlasov.wassersteinCost_comm : ∀ {α : Type u_1} [inst : MeasurableSpace α] (c : α → α → ℝ) (μ ν : Measure α),\n  Vlasov.wassersteinCost c μ ν = Vlasov.wassersteinCost c ν μ\n'Vlasov.wassersteinCost_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Vlasov/Vlasov/OT/Wasserstein.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Vlasov/Vlasov/OT/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Vlasov/Vlasov/OT/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Vlasov.wassersteinCost_comm : ∀ {α : Type u_1} [inst : MeasurableSpace α] (c : α → α → ℝ) (μ ν : Measure α),\n  Vlasov.OscillationClosure c → Vlasov.wassersteinCost c μ ν = Vlasov.wassersteinCost c ν μ\n'Vlasov.wassersteinCost_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Vlasov/Vlasov/OT/Wasserstein.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Vlasov/Vlasov/OT/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "Vlasov/Vlasov/OT/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Vlasov.wassersteinCost_comm : ∀ {α : Type u_1} [inst : MeasurableSpace α] (c : α → α → ℝ) (μ ν : Measure α),\n  Vlasov.OscillationClosure c → Vlasov.wassersteinCost c μ ν = Vlasov.wassersteinCost c ν μ\n'Vlasov.wassersteinCost_comm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Vlasov/Vlasov/OT/Wasserstein.lean"
+      }
+    ],
+    "version": 4
+  }
+]

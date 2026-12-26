@@ -1,0 +1,233 @@
+[
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "MovingSofaOptimality.uniformAngleSet",
+    "line": 36,
+    "line_sha256": "f1a4a663b97f450bd442cfb6d05e39c5ac4121c184812fcbdda5a3fa0fb8cc81",
+    "message": "denominator may be zero at / n",
+    "path": "MovingSofaOptimality/Balanced/BalancedMaximumSofa.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "MovingSofaOptimality.uniformAngleSet",
+    "line": 38,
+    "line_sha256": "f33834597e091d0b92d028dcef0443106802a851aa7b43d6013bfbb6fd93bfe8",
+    "message": "denominator may be zero at / n",
+    "path": "MovingSofaOptimality/Balanced/BalancedMaximumSofa.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.mpc_omega_pos",
+    "line": 360,
+    "line_sha256": "be59d8f3451e745a151459faad54326cdaaffa70e61af6ae7be9758b56a1b00d",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/CapGeometry.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.mpc_omega_le",
+    "line": 363,
+    "line_sha256": "65019336c204434b2cec0e7785c11ed07423da03c27bad236d331874256c2bb6",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/CapGeometry.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.mpc_angles_bounds",
+    "line": 367,
+    "line_sha256": "a9fe622dd23a4625e5f5138c24c466bda0928eca60986c33d79c6e8986d7f47f",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/CapGeometry.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.mpc_diamond_bounds",
+    "line": 389,
+    "line_sha256": "aed79b93e3e33fc34c8c595f4c571a3e6abb789616229bd0227ca479dc6895d6",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/CapGeometry.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.mpc_capH_isPolygonCap",
+    "line": 827,
+    "line_sha256": "136066299290cdb6d0c4455fdaebcdbeffbd954890f592cc8c55d42028a007b5",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/CapGeometry.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_angle_mem",
+    "line": 142,
+    "line_sha256": "9de3ff2bf821a17dcc158b5c8bf261c7c499d302ddf92a05dcc80dd652234c58",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_capAngles_subset",
+    "line": 240,
+    "line_sha256": "980d7bea50c61980d8d372a4ebe84104ec090b459e0676cc21e206df5ada1880",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_capAngles_subset",
+    "line": 242,
+    "line_sha256": "e757fbafba463a0f87a51d135ef25850a1e2de32e97eaba6f09477a5b9e093e0",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_capAngles_subset",
+    "line": 243,
+    "line_sha256": "a5993c817d01543c3b9d6079bd9bb7b570ffc4078fae2c6190c32bb043d7d79d",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.proposition3_3_1",
+    "line": 436,
+    "line_sha256": "ea2a8204ebe0e1ab372a73e434693b20f9d8f932038b50b73bede4738631b2b1",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_mem_diamond_Ioo",
+    "line": 572,
+    "line_sha256": "980d7bea50c61980d8d372a4ebe84104ec090b459e0676cc21e206df5ada1880",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_mem_diamond_Ioo",
+    "line": 577,
+    "line_sha256": "e6b41179ca1614373609e61e9592ad8282ecac12aa700c8ee26f826a36b4d5b0",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_mem_diamond_Ioo",
+    "line": 578,
+    "line_sha256": "47df996c10578fef4eb1c2cccc266306362286a61726f4ee6c756a428ef33f67",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_ne_of_mem_angles",
+    "line": 590,
+    "line_sha256": "980d7bea50c61980d8d372a4ebe84104ec090b459e0676cc21e206df5ada1880",
+    "message": "Proof uses hypothesis projection Θ.hω",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_ne_of_mem_angles",
+    "line": 592,
+    "line_sha256": "9fd94559e095b3375cdc1d0c9d5112b9fc087ec376d3830ada134aa98293409a",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "angle_set_invariant",
+    "decl": "MovingSofaOptimality.nef_ne_of_mem_angles",
+    "line": 594,
+    "line_sha256": "ad3ea1e57fd17ef303c1f038aabcf723e299228556bc9ac90c42e4813c6974c8",
+    "message": "Proof uses hypothesis projection Θ.subset",
+    "path": "MovingSofaOptimality/Balanced/PolygonCap.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "MovingSofaOptimality.ConvexBodySet",
+    "line": 200,
+    "line_sha256": "a1aa32d0afb24162ad1ba57d6fef52137b8e26f147426a68b86b4573a46a4056",
+    "message": "denominator may be zero at / IsConvexBody",
+    "path": "MovingSofaOptimality/Convex/ConvexDomain.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "MovingSofaOptimality.LTriple",
+    "line": 533,
+    "line_sha256": "e5b69556b99ae377f206b5532d7be6e3f0adb55e268406371ac0fa0f5e769fd1",
+    "message": "denominator may be zero at / InL",
+    "path": "MovingSofaOptimality/Optimality/Domain.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "MovingSofaStability.WideTriple",
+    "line": 145,
+    "line_sha256": "700ed027681b9b3f2748a1414f82223aaf5c7bfc27d00ddb856bfb1741fdf219",
+    "message": "denominator may be zero at / InWideL",
+    "path": "MovingSofaStability/WideDomain.lean",
+    "reference": "README.md#L63-L74",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

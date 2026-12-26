@@ -1,0 +1,95 @@
+{
+  "V1_binder": {
+    "freeze": "the reference must have an explicit theorem type",
+    "replacements": [
+      "#ι",
+      "#(X"
+    ],
+    "sha256": "4c932e32548afd7ceb18b8f027b911d5a467759e4997457ce93e137ab78abaf7"
+  },
+  "V1_both": {
+    "freeze": "ok",
+    "gate": {
+      "advisory_penalty": 0.0,
+      "base_reward": 1.0,
+      "budget": "default",
+      "codes": [],
+      "findings": [],
+      "hard_reject": false,
+      "reward": 1.0,
+      "signature_hash": "822aab2303e4bd26a6b617fa71227adcabb3b16d55a230e584bf34fe272d7958"
+    },
+    "lean_exit": 0,
+    "lean_log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ → μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "replacements": [
+      "#(↥",
+      "#ι",
+      "#(X"
+    ],
+    "sha256": "603b56bf2283a59951712e75a9a99e1c1465f7a0926660d9ad9a957da88ab4b4"
+  },
+  "V1_conclusion": {
+    "freeze": "ok",
+    "replacements": [
+      "#(↥"
+    ],
+    "sha256": "61cbe07b55b5f74f0326ccd89248f27880cb3354d643314fee303e473b11056f"
+  },
+  "V1_original": {
+    "freeze": "the reference must have an explicit theorem type",
+    "replacements": [],
+    "sha256": "43d972c62c08386e482b0e570bef0e7e523bae6ddc35c231315a72cc812390ba"
+  },
+  "V3_binder": {
+    "freeze": "the reference must have an explicit theorem type",
+    "replacements": [
+      "#ι",
+      "#(X"
+    ],
+    "sha256": "a9df447908cd905624ce31056a4e3d8475254fc7377fcb30dea5b80d8dfb77e7"
+  },
+  "V3_both": {
+    "freeze": "ok",
+    "gate": {
+      "advisory_penalty": 0.0,
+      "base_reward": 1.0,
+      "budget": "default",
+      "codes": [
+        "R1"
+      ],
+      "findings": [
+        {
+          "declaration": "Erdos593.small_union",
+          "hard": true,
+          "line": 0,
+          "message": "frozen theorem signature changed",
+          "path": [],
+          "rule": "R1"
+        }
+      ],
+      "hard_reject": true,
+      "reward": 0.0,
+      "signature_hash": "d324077824388e454ef7da0a8a478f91f5dc6af2f5c69dd4209673b6fc4091f0"
+    },
+    "lean_exit": 0,
+    "lean_log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ →\n    μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → Erdos593.IndexBound ι ρ → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "replacements": [
+      "#(↥",
+      "#ι",
+      "#(X"
+    ],
+    "sha256": "93ecf89bd988fc73d69a9a376ccb3c8fd551f9dac22a8d7ad18de256d11e6ea5"
+  },
+  "V3_conclusion": {
+    "freeze": "ok",
+    "replacements": [
+      "#(↥"
+    ],
+    "sha256": "d63c8b238f5946fcd6a62711550ec7cd9de1f087f1c1b338021f2f3034b01b4f"
+  },
+  "V3_original": {
+    "freeze": "the reference must have an explicit theorem type",
+    "replacements": [],
+    "sha256": "2fc605712f075721e0a0ab1cb2cad33d27d559853c201d6fb967e506a8a63478"
+  }
+}

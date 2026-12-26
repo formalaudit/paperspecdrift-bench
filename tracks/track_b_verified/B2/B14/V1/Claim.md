@@ -1,0 +1,1 @@
+For a nonnegative argument below three the exponential remainder after the linear term satisfies the Bernstein bound. We establish the power series expansion of the exponential at this argument, which one could also postulate separately.

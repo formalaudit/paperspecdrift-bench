@@ -1,0 +1,83 @@
+{
+  "author": "The-Anh Vu-Le",
+  "case": "F11",
+  "child": {
+    "blob": "acba0ae441a79b9189cc9afd75be6b4c2187f8a0",
+    "body_chars": 180,
+    "body_sha256": "ebfa276a18ecd7a359cc99a88b8b0a4972d593b9a0f8f6d7cc01f318ba2f9e07",
+    "commit": "0594f7f202ae0dfe185a445acada84b536c0525f",
+    "date": "2026-10-05T22:43:59-05:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "232dc62f30528b3ac8643c90bcefafd9bd608cd44c8928c054da910fe3776843",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 66,
+    "signature_sha256": "331b44066a81a11554d4c9d4cf43d3dbd200ef61aad5bd42e522467d8516bef8",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "12a39fe5c3935a0093da8d34303c2eadc4622795"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "补入三角恒等式证明。F07 的目标文件在本对中逐字节不变，其传递依赖随之改变。",
+  "parent": {
+    "blob": "cc0846cb66368e5f91cc1a82a781cf3f7465f686",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "47b8e7bea074e9d62a4fc0c0c9615eb18bfb0188",
+    "date": "2026-10-05T22:42:28-05:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "61b92b25f2df31615243c1714f29349f633a152856e53ce04986bf64fbefd0ba",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 62,
+    "signature_sha256": "331b44066a81a11554d4c9d4cf43d3dbd200ef61aad5bd42e522467d8516bef8",
+    "sorry_lines": [
+      64
+    ],
+    "target_s0": [
+      64
+    ],
+    "tree": "6ecfdfa605448ef5c4e2fa787c606f60f7e70d13"
+  },
+  "path": "MovingSofaStability/Residuals.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.tangentResidual_translation",
+  "subject": "Prove the nonsmooth deficit certificate and the residual estimates",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 1,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

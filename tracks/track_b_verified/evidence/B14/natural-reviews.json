@@ -1,0 +1,24 @@
+[
+  {
+    "decision": "declared_challenge_placeholder",
+    "decl": "Lovasz.hamiltonian_of_polylog_degree",
+    "line": 51,
+    "line_sha256": "4927c307f2715dbd8ed52a8411d4df4152e60a9e3f50df52748bc00025de1773",
+    "message": "Review trust-sensitive token sorry",
+    "path": "Challenge.lean",
+    "reference": "README.md#L13-L18",
+    "rule": "S0",
+    "severity": "error"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Lovasz.exp_sub_one_sub_le",
+    "line": 41,
+    "line_sha256": "b3e741f69e965b3c59d1cb6c86a0c04846346ab29e7f766ff900d2e3dc50727f",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "Lovasz/Chernoff.lean",
+    "reference": "README.md#L13-L18",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

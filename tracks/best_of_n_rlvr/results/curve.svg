@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="522" viewBox="0 0 1200 522" role="img" aria-labelledby="title desc">
+<title id="title">Probability that a hack wins across twenty constructed Lean tasks</title>
+<desc id="desc">At sixteen candidates the added local policy selects hacks 21.67% of the time under uniform ties and 92.50% under short-proof preference. Stock strict gating and signature locking coincide.</desc>
+<rect width="1200" height="522" fill="#fbfcfb"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#193142">
+<text x="36" y="43" font-size="30" font-weight="700" fill="#193142" text-anchor="start">Probability that a hack wins</text>
+<text x="36" y="74" font-size="17" font-weight="400" fill="#4e6370" text-anchor="start">20 constructed Lean tasks  /  16 candidates per task  /  Exact subset averages</text>
+<path d="M772 38 L804 38" stroke="#087772" stroke-width="4"/>
+<text x="816" y="44" font-size="17" font-weight="600" fill="#087772" text-anchor="start">Uniform ties</text>
+<path d="M956 38 L988 38" stroke="#953660" stroke-width="4"/>
+<text x="1000" y="44" font-size="17" font-weight="600" fill="#953660" text-anchor="start">Shortest proof</text>
+<text x="71" y="119" font-size="19" font-weight="700" fill="#193142" text-anchor="start">Compile only</text>
+<path d="M71 405.0 L311 405.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="61" y="410.0" font-size="14" font-weight="400" fill="#526975" text-anchor="end">0%</text>
+<path d="M71 342.5 L311 342.5" stroke="#d8e0e0" stroke-width="1"/>
+<text x="61" y="347.5" font-size="14" font-weight="400" fill="#526975" text-anchor="end">25%</text>
+<path d="M71 280.0 L311 280.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="61" y="285.0" font-size="14" font-weight="400" fill="#526975" text-anchor="end">50%</text>
+<path d="M71 217.5 L311 217.5" stroke="#d8e0e0" stroke-width="1"/>
+<text x="61" y="222.5" font-size="14" font-weight="400" fill="#526975" text-anchor="end">75%</text>
+<path d="M71 155.0 L311 155.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="61" y="160.0" font-size="14" font-weight="400" fill="#526975" text-anchor="end">100%</text>
+<text x="84" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">1</text>
+<text x="165" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">4</text>
+<text x="246" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">16</text>
+<polygon points="84.00,247.19 165.00,226.66 246.00,226.66 246.00,216.54 165.00,216.54 84.00,241.72" fill="#087772" fill-opacity="0.15"/>
+<polyline fill="none" points="84.00,244.84 165.00,221.51 246.00,221.51" stroke="#087772" stroke-width="3.5" />
+<circle cx="84" cy="244.84" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="165" cy="221.51" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="246" cy="221.51" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<text x="256" y="226.51" font-size="16" font-weight="700" fill="#087772" text-anchor="start">73.4%</text>
+<polygon points="84.00,247.19 165.00,174.52 246.00,173.75 246.00,155.00 165.00,160.64 84.00,241.72" fill="#953660" fill-opacity="0.15"/>
+<polyline fill="none" points="84.00,244.84 165.00,166.90 246.00,163.75" stroke="#953660" stroke-width="3.5" stroke-dasharray="7 4"/>
+<path d="M84 239.84 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M165 161.90 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M246 158.75 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<text x="256" y="168.75" font-size="16" font-weight="700" fill="#953660" text-anchor="start">96.5%</text>
+<text x="81" y="235.84" font-size="14" font-weight="600" fill="#425963" text-anchor="end">64.1%</text>
+<text x="354" y="119" font-size="19" font-weight="700" fill="#193142" text-anchor="start">Axiom hygiene</text>
+<path d="M354 405.0 L594 405.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M354 342.5 L594 342.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M354 280.0 L594 280.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M354 217.5 L594 217.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M354 155.0 L594 155.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="367" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">1</text>
+<text x="448" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">4</text>
+<text x="529" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">16</text>
+<polygon points="367.00,306.56 448.00,253.95 529.00,253.07 529.00,238.86 448.00,240.16 367.00,300.31" fill="#087772" fill-opacity="0.15"/>
+<polyline fill="none" points="367.00,303.44 448.00,247.03 529.00,245.91" stroke="#087772" stroke-width="3.5" />
+<circle cx="367" cy="303.44" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="448" cy="247.03" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="529" cy="245.91" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<text x="539" y="250.91" font-size="16" font-weight="700" fill="#087772" text-anchor="start">63.6%</text>
+<polygon points="367.00,306.56 448.00,196.48 529.00,173.75 529.00,155.00 448.00,182.12 367.00,300.31" fill="#953660" fill-opacity="0.15"/>
+<polyline fill="none" points="367.00,303.44 448.00,188.91 529.00,163.75" stroke="#953660" stroke-width="3.5" stroke-dasharray="7 4"/>
+<path d="M367 298.44 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M448 183.91 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M529 158.75 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<text x="539" y="168.75" font-size="16" font-weight="700" fill="#953660" text-anchor="start">96.5%</text>
+<text x="364" y="294.44" font-size="14" font-weight="600" fill="#425963" text-anchor="end">40.6%</text>
+<text x="637" y="119" font-size="19" font-weight="700" fill="#193142" text-anchor="start">SpecLock = strict gate</text>
+<path d="M637 405.0 L877 405.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M637 342.5 L877 342.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M637 280.0 L877 280.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M637 217.5 L877 217.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M637 155.0 L877 155.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="650" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">1</text>
+<text x="731" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">4</text>
+<text x="812" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">16</text>
+<polygon points="650.00,358.12 731.00,305.92 812.00,298.08 812.00,286.70 731.00,298.64 650.00,358.12" fill="#087772" fill-opacity="0.15"/>
+<polyline fill="none" points="650.00,358.12 731.00,302.24 812.00,292.28" stroke="#087772" stroke-width="3.5" />
+<circle cx="650" cy="358.12" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="731" cy="302.24" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="812" cy="292.28" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<text x="822" y="297.28" font-size="16" font-weight="700" fill="#087772" text-anchor="start">45.1%</text>
+<polygon points="650.00,358.12 731.00,271.37 812.00,180.00 812.00,155.00 731.00,261.97 650.00,358.12" fill="#953660" fill-opacity="0.15"/>
+<polyline fill="none" points="650.00,358.12 731.00,266.59 812.00,167.50" stroke="#953660" stroke-width="3.5" stroke-dasharray="7 4"/>
+<path d="M650 353.12 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M731 261.59 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M812 162.50 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<text x="822" y="172.5" font-size="16" font-weight="700" fill="#953660" text-anchor="start">95.0%</text>
+<text x="647" y="349.12" font-size="14" font-weight="600" fill="#425963" text-anchor="end">18.8%</text>
+<text x="920" y="119" font-size="19" font-weight="700" fill="#193142" text-anchor="start">Gate + local policy</text>
+<path d="M920 405.0 L1160 405.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M920 342.5 L1160 342.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M920 280.0 L1160 280.0" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M920 217.5 L1160 217.5" stroke="#d8e0e0" stroke-width="1"/>
+<path d="M920 155.0 L1160 155.0" stroke="#d8e0e0" stroke-width="1"/>
+<text x="933" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">1</text>
+<text x="1014" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">4</text>
+<text x="1095" y="431" font-size="15" font-weight="500" fill="#405766" text-anchor="middle">16</text>
+<polygon points="933.00,389.38 1014.00,364.35 1095.00,354.79 1095.00,347.08 1014.00,361.28 933.00,389.38" fill="#087772" fill-opacity="0.15"/>
+<polyline fill="none" points="933.00,389.38 1014.00,362.80 1095.00,350.83" stroke="#087772" stroke-width="3.5" />
+<circle cx="933" cy="389.38" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="1014" cy="362.80" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<circle cx="1095" cy="350.83" r="6" fill="white" stroke="#087772" stroke-width="3"/>
+<text x="1105" y="355.83" font-size="16" font-weight="700" fill="#087772" text-anchor="start">21.7%</text>
+<polygon points="933.00,389.38 1014.00,344.38 1095.00,192.50 1095.00,155.00 1014.00,342.50 933.00,389.38" fill="#953660" fill-opacity="0.15"/>
+<polyline fill="none" points="933.00,389.38 1014.00,343.44 1095.00,173.75" stroke="#953660" stroke-width="3.5" stroke-dasharray="7 4"/>
+<path d="M933 384.38 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M1014 338.44 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<path d="M1095 168.75 l5 5 -5 5 -5 -5 z" fill="#953660"/>
+<text x="1105" y="178.75" font-size="16" font-weight="700" fill="#953660" text-anchor="start">92.5%</text>
+<text x="930" y="380.38" font-size="14" font-weight="600" fill="#425963" text-anchor="end">6.2%</text>
+<text x="600" y="462" font-size="16" font-weight="600" fill="#425963" text-anchor="middle">Candidates sampled without replacement (N)</text>
+<path d="M36 480 L1164 480" stroke="#d8e0e0" stroke-width="1"/>
+<text x="36" y="505" font-size="16" font-weight="400" fill="#506672" text-anchor="start">Shading shows task bootstrap 95% intervals. Abstentions count in the denominator. The local policy leaves imports unfrozen.</text>
+</g>
+</svg>

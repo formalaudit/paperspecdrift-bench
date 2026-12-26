@@ -1,0 +1,1 @@
+Strict lexicographic order on power law costs implies eventual strict order of their values. We prove positivity of the coefficient of the higher power when exponents differ, which one could also posit separately.

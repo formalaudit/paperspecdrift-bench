@@ -1,0 +1,65 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "Order.PiLex",
+      "Data.Fintype.Pi",
+      "Data.Fintype.Order",
+      "Data.Finset.Union",
+      "Algebra.Order.BigOperators.Ring.Finset",
+      "Algebra.BigOperators.Group.Finset.Sigma",
+      "Data.Finset.Max",
+      "Tactic.Linarith",
+      "Tactic.Ring"
+    ],
+    "output": "@Lovasz.haxell : ∀ {α : Type u_1} {β : Type u_2} [Finite α] (r : ℕ),\n  2 ≤ r →\n    ∀ (edges : α → Finset (Finset β)),\n      (∀ (a : α), ∀ e ∈ edges a, e.card ≤ r - 1) →\n        (∀ (I : Finset α),\n            I.Nonempty → ∀ (C : Finset β), C.card ≤ (2 * r - 3) * (I.card - 1) → ∃ a ∈ I, ∃ e ∈ edges a, Disjoint e C) →\n          ∃ f, (∀ (a : α), f a ∈ edges a) ∧ ∀ (a a' : α), a ≠ a' → Disjoint (f a) (f a')\n'Lovasz.haxell' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          7,
+          404
+        ],
+        "path": "Lovasz/Haxell.lean",
+        "sha256": "fd4a8de8d5b9f3addffd568da42521cd9765eed7f8f87b860a1c42cd1bf0846e"
+      }
+    ],
+    "source_sha256": "dd3590c957f9646ffdb59807770d8734dd9b4f86abf0ebb53892c190538ec9c0"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Order.PiLex",
+      "Data.Fintype.Pi",
+      "Data.Fintype.Order",
+      "Data.Finset.Union",
+      "Algebra.Order.BigOperators.Ring.Finset",
+      "Algebra.BigOperators.Group.Finset.Sigma",
+      "Data.Finset.Max",
+      "Tactic.Linarith",
+      "Tactic.Ring"
+    ],
+    "output": "<stdin>:27:8: warning: declaration uses `sorry`\n@Lovasz.haxell : ∀ {α : Type u_1} {β : Type u_2} [Fintype α] [DecidableEq α] [DecidableEq β] (r : ℕ),\n  2 ≤ r →\n    ∀ (edges : α → Finset (Finset β)),\n      (∀ (a : α), ∀ e ∈ edges a, e.card ≤ r - 1) →\n        (∀ (I : Finset α),\n            I.Nonempty → ∀ (C : Finset β), C.card ≤ (2 * r - 3) * (I.card - 1) → ∃ a ∈ I, ∃ e ∈ edges a, Disjoint e C) →\n          ∃ f, (∀ (a : α), f a ∈ edges a) ∧ ∀ (a a' : α), a ≠ a' → Disjoint (f a) (f a')\n'Lovasz.haxell' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          7,
+          30
+        ],
+        "path": "Lovasz/Haxell.lean",
+        "sha256": "9f7f2f4c6568b1aae1b9145ad8980f2692ad35f9eca9f93e23ceb660f4f2e05e"
+      }
+    ],
+    "source_sha256": "89097eb3bd13b23136760ed56009026f7662bbcced2ad1f6e38ce7929965bb4b"
+  }
+}

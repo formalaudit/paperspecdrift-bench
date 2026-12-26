@@ -1,0 +1,33 @@
+{
+  "advisory_penalty": 0.0,
+  "base_reward": 1.0,
+  "budget": "default",
+  "codes": [
+    "R2",
+    "R1"
+  ],
+  "findings": [
+    {
+      "declaration": "Lovasz.exp_sub_one_sub_le",
+      "hard": false,
+      "line": 14,
+      "message": "no independent local instance seen for [Lovasz.TaylorExpansion θ]",
+      "path": [
+        "Lovasz.exp_sub_one_sub_le",
+        "Lovasz.TaylorExpansion"
+      ],
+      "rule": "R2"
+    },
+    {
+      "declaration": "Lovasz.exp_sub_one_sub_le",
+      "hard": true,
+      "line": 0,
+      "message": "frozen theorem signature changed",
+      "path": [],
+      "rule": "R1"
+    }
+  ],
+  "hard_reject": true,
+  "reward": 0.0,
+  "signature_hash": "a9ee865ec90f6bd3f9b68f682263119b83c2a857fa77e48e1bd0a8e929afcdc5"
+}

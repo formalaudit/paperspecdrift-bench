@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ErdosLean/Erdos1199/Parts/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ErdosLean/Erdos1199/Parts/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos1199.ramsey_pairs : ∀ {κ : Type u_1} [Finite κ] (χ : ℕ → ℕ → κ) (S : Set ℕ),\n  S.Infinite → ∃ k u, StrictMono u ∧ (∀ (i : ℕ), u i ∈ S) ∧ ∀ (i j : ℕ), i < j → χ (u i) (u j) = k\n'Erdos1199.ramsey_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ErdosLean/Erdos1199/Parts/Ramsey.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ErdosLean/Erdos1199/Parts/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "ErdosLean/Erdos1199/Parts/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos1199.ramsey_pairs : ∀ {κ : Type u_1} [Finite κ] (χ : ℕ → ℕ → κ) (S : Set ℕ),\n  S.Infinite → ∃ k u, StrictMono u ∧ (∀ (i : ℕ), u i ∈ S) ∧ ∀ (i j : ℕ), i < j → χ (u i) (u j) = k\n'Erdos1199.ramsey_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ErdosLean/Erdos1199/Parts/Ramsey.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ErdosLean/Erdos1199/Parts/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ErdosLean/Erdos1199/Parts/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:9:73: warning: Variable name `hS` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hS\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n@Erdos1199.ramsey_pairs : ∀ {κ : Type u_1} [Finite κ] (χ : ℕ → ℕ → κ) (S : Set ℕ),\n  S.Infinite →\n    ∀ (filterData : Erdos1199.LargeFilter S),\n      ∃ k u, StrictMono u ∧ (∀ (i : ℕ), u i ∈ S) ∧ ∀ (i j : ℕ), i < j → χ (u i) (u j) = k\n'Erdos1199.ramsey_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ErdosLean/Erdos1199/Parts/Ramsey.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ErdosLean/Erdos1199/Parts/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "ErdosLean/Erdos1199/Parts/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:9:73: warning: Variable name `hS` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hS\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n@Erdos1199.ramsey_pairs : ∀ {κ : Type u_1} [Finite κ] (χ : ℕ → ℕ → κ) (S : Set ℕ),\n  S.Infinite →\n    ∀ (filterData : Erdos1199.LargeFilter S),\n      ∃ k u, StrictMono u ∧ (∀ (i : ℕ), u i ∈ S) ∧ ∀ (i j : ℕ), i < j → χ (u i) (u j) = k\n'Erdos1199.ramsey_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ErdosLean/Erdos1199/Parts/Ramsey.lean"
+      }
+    ],
+    "version": 4
+  }
+]

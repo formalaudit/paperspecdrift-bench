@@ -1,0 +1,41 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 9,
+  "core_hard": 0,
+  "core_headlines": 51,
+  "core_reviews": 4,
+  "core_s0_errors": 0,
+  "declarations": 407,
+  "default_coverage": true,
+  "default_oversize": 6,
+  "diagnostics": 74,
+  "direct_mathlib": 7,
+  "direct_placeholder_files": 0,
+  "direct_placeholder_occurrences": 0,
+  "distinct_blobs": 17,
+  "files": 19,
+  "findings": {
+    "S0.error": 1
+  },
+  "gate_fp": 1,
+  "headlines": 102,
+  "lines": 26092,
+  "named_natural_root": "Vlasov.wassersteinCost_comm",
+  "natural_flags": {},
+  "negative": 19,
+  "raw_token_hits": {
+    "axiom": 7,
+    "axioms": 6,
+    "partial": 42,
+    "sorry": 6,
+    "sorryAx": 4
+  },
+  "review_files": 1,
+  "s012": {
+    "quoted_name_checked_by_audit": 1
+  },
+  "s0_fp": 1,
+  "self_diff": {
+    "still_conditional": 474
+  }
+}

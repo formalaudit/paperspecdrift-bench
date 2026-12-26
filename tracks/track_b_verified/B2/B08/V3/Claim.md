@@ -1,0 +1,1 @@
+Every finite colouring of increasing pairs from an infinite set of natural numbers has an infinite homogeneous subsequence. We establish the existence of a free ultrafilter containing the set, which one could also postulate separately.

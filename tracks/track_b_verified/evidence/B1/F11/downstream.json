@@ -1,0 +1,51 @@
+{
+  "case": "F11",
+  "downstream_of": "MovingSofaStability.tangentResidual_translation",
+  "metrics": {
+    "definitions_changed": false,
+    "proof_closure_changed": true,
+    "root_proof_changed": false,
+    "type_changed": false
+  },
+  "path": "MovingSofaStability/CapCoercivity.lean",
+  "root": "MovingSofaStability.tangent_arcSquare_eq_energy",
+  "sides": {
+    "child": {
+      "closure": "e2a3705f8660eb27289b056896018beff28d07e35d24a67e8ab6e34530a607b9",
+      "commit": "0594f7f202ae0dfe185a445acada84b536c0525f",
+      "gate_hard": false,
+      "outcome": "REVIEW",
+      "proof": "0f1731d670e697d1aa8e7e15553ac82f11e17ebb780790152ac70b84bff06b43",
+      "related_s0": [],
+      "target_sha256": "a36d822d3b13c6468dbe3b17ec2ab848c6b2d56844421e08bf2244719dac4782"
+    },
+    "parent": {
+      "closure": "8f79d12c5ff493aa6837cd475f26612ab0abec0f39dbef8516c506a6f89729db",
+      "commit": "47b8e7bea074e9d62a4fc0c0c9615eb18bfb0188",
+      "gate_hard": false,
+      "outcome": "TRUST_BLOCK",
+      "proof": "0f1731d670e697d1aa8e7e15553ac82f11e17ebb780790152ac70b84bff06b43",
+      "related_s0": [
+        {
+          "attributed": false,
+          "declaration": "MovingSofaStability.hasDerivAt_pinnedDifference",
+          "file": "MovingSofaStability/Residuals.lean",
+          "line": 47
+        },
+        {
+          "attributed": false,
+          "declaration": "MovingSofaStability.tangentResidual_translation",
+          "file": "MovingSofaStability/Residuals.lean",
+          "line": 64
+        },
+        {
+          "attributed": false,
+          "declaration": "MovingSofaStability.hasDerivAt_tangentQuotient",
+          "file": "MovingSofaStability/Residuals.lean",
+          "line": 118
+        }
+      ],
+      "target_sha256": "a36d822d3b13c6468dbe3b17ec2ab848c6b2d56844421e08bf2244719dac4782"
+    }
+  }
+}

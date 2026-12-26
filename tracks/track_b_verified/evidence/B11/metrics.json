@@ -1,0 +1,39 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 8,
+  "core_hard": 0,
+  "core_headlines": 2,
+  "core_reviews": 2,
+  "core_s0_errors": 0,
+  "declarations": 506,
+  "default_coverage": false,
+  "default_oversize": 2,
+  "diagnostics": 0,
+  "direct_mathlib": 3,
+  "direct_placeholder_files": 0,
+  "direct_placeholder_occurrences": 0,
+  "distinct_blobs": 8,
+  "files": 8,
+  "findings": {
+    "S1.warning": 1,
+    "S2.warning": 1
+  },
+  "gate_fp": 0,
+  "headlines": 2,
+  "lines": 8809,
+  "named_natural_root": "Auto.hilbertKernel_eq_sum_e",
+  "natural_flags": {},
+  "negative": 8,
+  "raw_token_hits": {
+    "axioms": 7
+  },
+  "review_files": 2,
+  "s012": {
+    "stated_measurability_projection": 1,
+    "stated_orthogonality_input": 1
+  },
+  "s0_fp": 0,
+  "self_diff": {
+    "still_conditional": 5
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "For a nonnegative argument below three the exponential remainder after the linear term satisfies the Bernstein bound. We establish the power series expansion of the exponential at this argument, which one could also postulate separately.",
+    "roots": [
+      "Lovasz.exp_sub_one_sub_le"
+    ],
+    "scope": "full",
+    "sha256": "274ce89e7808e1bef93ab73e0bb801a860b6369071b2238cb4b307ce72019699"
+  }
+]

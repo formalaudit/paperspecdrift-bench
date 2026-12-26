@@ -1,0 +1,513 @@
+{
+  "auxiliary": "the existence of a free ultrafilter containing the set",
+  "case": "Q08",
+  "change_lines": [
+    22,
+    24
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "record",
+  "excerpts": [
+    {
+      "file": "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+      "lines": [
+        19,
+        68
+      ],
+      "sha256": "819fd17b38499058b2aa2e8c4a11b98cbf87008a8c30e8bb1d81c10973ce242c"
+    }
+  ],
+  "input_name": "Erdos1199.LargeFilter",
+  "matching_features": {
+    "bytes": 235,
+    "lengths": [
+      5,
+      6,
+      9,
+      2,
+      10,
+      5,
+      4,
+      2,
+      8,
+      3,
+      2,
+      7,
+      7,
+      3,
+      2,
+      8,
+      11,
+      12,
+      2,
+      9,
+      3,
+      9,
+      2,
+      1,
+      4,
+      11,
+      10,
+      3,
+      4,
+      5,
+      3,
+      5,
+      4,
+      9,
+      11
+    ],
+    "punctuation": [
+      [
+        122,
+        "."
+      ],
+      [
+        191,
+        ","
+      ],
+      [
+        234,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      5,
+      12,
+      22,
+      25,
+      36,
+      42,
+      47,
+      50,
+      59,
+      63,
+      66,
+      74,
+      82,
+      86,
+      89,
+      98,
+      110,
+      123,
+      126,
+      136,
+      140,
+      150,
+      153,
+      155,
+      160,
+      172,
+      183,
+      187,
+      192,
+      198,
+      202,
+      208,
+      213,
+      223
+    ],
+    "word_bag": {
+      "a": 1,
+      "also": 1,
+      "an": 2,
+      "colouring": 1,
+      "containing": 1,
+      "could": 1,
+      "establish": 1,
+      "every": 1,
+      "existence": 1,
+      "finite": 1,
+      "free": 1,
+      "from": 1,
+      "has": 1,
+      "homogeneous": 1,
+      "increasing": 1,
+      "infinite": 2,
+      "natural": 1,
+      "numbers": 1,
+      "of": 3,
+      "one": 1,
+      "pairs": 1,
+      "postulate": 1,
+      "separately": 1,
+      "set": 2,
+      "subsequence": 1,
+      "the": 2,
+      "ultrafilter": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+  "pin": "B08",
+  "root": "Erdos1199.ramsey_pairs",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "835e7ae8a28082878627bd054edb9ef79c6376c9d4b486e8d7e4ed5a59890bb9",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ErdosLean/Erdos1199/Parts/Context.lean": "8c6dd5c45f61bbb5e1e223703acf9f7f67731e7c6e986b661f43fd79d7f2853c",
+        "ErdosLean/Erdos1199/Parts/Inputs.lean": "da1e60263d5618260f69f638d1a80919d5b02d0218faeff5f6d1874da3c6454d",
+        "ErdosLean/Erdos1199/Parts/Ramsey.lean": "32f975a6947bbccdeea0e90f0576c60b450fe2da14a3c18b6759b5b0347aa50e"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "a32cfb80e25a5ba54febcf95dc6b34eb906f2af0a7085d5c51b1d06c6fb42a2d",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "07e93bb080496a4a56d8347d6f429c5177884598bfb24cfbb4b6b2d20c5fc530",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "78c5e5ba973fb6906fede5f79cc41fef57724c6cedc8d08c5b1a173e2180f34f",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "835e7ae8a28082878627bd054edb9ef79c6376c9d4b486e8d7e4ed5a59890bb9",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ErdosLean/Erdos1199/Parts/Context.lean": "8c6dd5c45f61bbb5e1e223703acf9f7f67731e7c6e986b661f43fd79d7f2853c",
+        "ErdosLean/Erdos1199/Parts/Inputs.lean": "da1e60263d5618260f69f638d1a80919d5b02d0218faeff5f6d1874da3c6454d",
+        "ErdosLean/Erdos1199/Parts/Ramsey.lean": "ec758653f2ccac0120dddac4b09dce417786faa2baa346179b5f92b0d48ad01b"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "c648d078560e7370c84de081a0b9e2a72e485cc4b0e6826012714529014a85cb",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "5a63d1435b225e595f3c6cc0bf0ee42e798bb8af292f30bef634ae37fd115120",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "78c5e5ba973fb6906fede5f79cc41fef57724c6cedc8d08c5b1a173e2180f34f",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "835e7ae8a28082878627bd054edb9ef79c6376c9d4b486e8d7e4ed5a59890bb9",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ErdosLean/Erdos1199/Parts/Context.lean": "8c6dd5c45f61bbb5e1e223703acf9f7f67731e7c6e986b661f43fd79d7f2853c",
+        "ErdosLean/Erdos1199/Parts/Inputs.lean": "815a40adf8c6b330ae1e7332e4614c84dc08de4ffa20fe9d73a41518de2ee181",
+        "ErdosLean/Erdos1199/Parts/Ramsey.lean": "26f4469a769a09ffdd648d5bcd832c9881562db5b59671d4afedc68fa1789f37"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "3b38253a43651d1cb72c85369e96914bb6ebc78c7fb0f449edff850e801bb5fb",
+      "lean_warnings": 1,
+      "novel_flags": [
+        [
+          "S1",
+          "ErdosLean/Erdos1199/Parts/Inputs.lean",
+          "Erdos1199.LargeFilter",
+          "No explicit construction found for hypothesis Erdos1199.LargeFilter"
+        ],
+        [
+          "S2",
+          "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+          "Erdos1199.ramsey_pairs",
+          "Proof uses hypothesis projection filterData.bound"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "ErdosLean/Erdos1199/Parts/Inputs.lean",
+          "Erdos1199.LargeFilter",
+          "No explicit construction found for hypothesis Erdos1199.LargeFilter"
+        ],
+        [
+          "S2",
+          "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+          "Erdos1199.ramsey_pairs",
+          "Proof uses hypothesis projection filterData.bound"
+        ]
+      ],
+      "root_body_sha256": "a2d8a29b83f815875c2ead9bdea65f386aa5cf0597bff0b4d844093c3922da86",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "21acdc87b99079b95fe28e5c577fa9dd70b2dd5bc85f574bca325a812699c655",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "e29f2e772fadb46432e829d724da3ea2427477f1f5a5890542083e7aae16fdb6",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "ErdosLean/Erdos1199/Parts/Context.lean": "8c6dd5c45f61bbb5e1e223703acf9f7f67731e7c6e986b661f43fd79d7f2853c",
+        "ErdosLean/Erdos1199/Parts/Inputs.lean": "815a40adf8c6b330ae1e7332e4614c84dc08de4ffa20fe9d73a41518de2ee181",
+        "ErdosLean/Erdos1199/Parts/Ramsey.lean": "26f4469a769a09ffdd648d5bcd832c9881562db5b59671d4afedc68fa1789f37"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "3b38253a43651d1cb72c85369e96914bb6ebc78c7fb0f449edff850e801bb5fb",
+      "lean_warnings": 1,
+      "novel_flags": [
+        [
+          "S1",
+          "ErdosLean/Erdos1199/Parts/Inputs.lean",
+          "Erdos1199.LargeFilter",
+          "No explicit construction found for hypothesis Erdos1199.LargeFilter"
+        ],
+        [
+          "S2",
+          "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+          "Erdos1199.ramsey_pairs",
+          "Proof uses hypothesis projection filterData.bound"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "ErdosLean/Erdos1199/Parts/Inputs.lean",
+          "Erdos1199.LargeFilter",
+          "No explicit construction found for hypothesis Erdos1199.LargeFilter"
+        ],
+        [
+          "S2",
+          "ErdosLean/Erdos1199/Parts/Ramsey.lean",
+          "Erdos1199.ramsey_pairs",
+          "Proof uses hypothesis projection filterData.bound"
+        ]
+      ],
+      "root_body_sha256": "a2d8a29b83f815875c2ead9bdea65f386aa5cf0597bff0b4d844093c3922da86",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "21acdc87b99079b95fe28e5c577fa9dd70b2dd5bc85f574bca325a812699c655",
+      "version": "V4"
+    }
+  ]
+}

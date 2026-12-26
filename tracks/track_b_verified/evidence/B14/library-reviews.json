@@ -1,0 +1,24 @@
+[
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Lovasz.main_proof",
+    "line": 30,
+    "line_sha256": "110aaf6fc3af61e0dfa885a3cab681de63026365066b5ddc2228b0476cecc864",
+    "message": "denominator may be zero at / Real.log",
+    "path": "Lovasz/Main.lean",
+    "reference": "README.md#L13-L18",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Lovasz.hamiltonian_of_polylog_degree",
+    "line": 32,
+    "line_sha256": "110aaf6fc3af61e0dfa885a3cab681de63026365066b5ddc2228b0476cecc864",
+    "message": "denominator may be zero at / Real.log",
+    "path": "Solution.lean",
+    "reference": "README.md#L13-L18",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

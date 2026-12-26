@@ -1,0 +1,103 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "MeasureTheory.Group.Prod",
+      "MeasureTheory.Measure.Lebesgue.EqHaar",
+      "MeasureTheory.Measure.Lebesgue.Basic",
+      "MeasureTheory.Measure.Haar.InnerProductSpace"
+    ],
+    "output": "MovingSofaStability.area_homotheticBody : ∀ (K : Set MovingSofaStability.Point) (z : MovingSofaStability.Point)\n  (lam : ℝ), area (MovingSofaStability.homotheticBody K z lam) = lam ^ 2 * area K\n'MovingSofaStability.area_homotheticBody' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          73,
+          73
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "372b1b00aed7c805471bfb674cd620a2aae7b20203d23002a3c9a87c530026f0"
+      },
+      {
+        "lines": [
+          26,
+          26
+        ],
+        "path": "MovingSofaStability/EuclideanGeometry.lean",
+        "sha256": "cee8a3b4a339990f1a0c7f69d4b5055af9c6038d12da9f61b1da0ce3684fffaa"
+      },
+      {
+        "lines": [
+          23,
+          24
+        ],
+        "path": "MovingSofaStability/ConvexParallelArea.lean",
+        "sha256": "830ed647337aed98ebe3b26a5ad27b7058c5805b861f3ffc335f863824336c21"
+      },
+      {
+        "lines": [
+          49,
+          57
+        ],
+        "path": "MovingSofaStability/ConvexParallelArea.lean",
+        "sha256": "a6dc499877ae717eaa49d59a0c385c324290d2e685146bb680f34639fdd1fba4"
+      }
+    ],
+    "source_sha256": "00b678e6d65a5a51cb4014a67c5df0a0b11c843666e818a9c9fc0f780b7089b7"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "MeasureTheory.Group.Prod",
+      "MeasureTheory.Measure.Lebesgue.EqHaar",
+      "MeasureTheory.Measure.Lebesgue.Basic",
+      "MeasureTheory.Measure.Haar.InnerProductSpace"
+    ],
+    "output": "<stdin>:17:8: warning: declaration uses `sorry`\nMovingSofaStability.area_homotheticBody : ∀ (K : Set MovingSofaStability.Point) (z : MovingSofaStability.Point)\n  (lam : ℝ), area (MovingSofaStability.homotheticBody K z lam) = lam ^ 2 * area K\n'MovingSofaStability.area_homotheticBody' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          73,
+          73
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "372b1b00aed7c805471bfb674cd620a2aae7b20203d23002a3c9a87c530026f0"
+      },
+      {
+        "lines": [
+          26,
+          26
+        ],
+        "path": "MovingSofaStability/EuclideanGeometry.lean",
+        "sha256": "cee8a3b4a339990f1a0c7f69d4b5055af9c6038d12da9f61b1da0ce3684fffaa"
+      },
+      {
+        "lines": [
+          23,
+          24
+        ],
+        "path": "MovingSofaStability/ConvexParallelArea.lean",
+        "sha256": "830ed647337aed98ebe3b26a5ad27b7058c5805b861f3ffc335f863824336c21"
+      },
+      {
+        "lines": [
+          44,
+          46
+        ],
+        "path": "MovingSofaStability/ConvexParallelArea.lean",
+        "sha256": "2cc2661387e3b93842a422817e888f1e77c1e39d0c2b445edaaf34a0eebaa8a7"
+      }
+    ],
+    "source_sha256": "cd2da07494a126ceb0d1b4a75e586d5f46e344dd5b7bf95ad2eed36a9bc1494a"
+  }
+}

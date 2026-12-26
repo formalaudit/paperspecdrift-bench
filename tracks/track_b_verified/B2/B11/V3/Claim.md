@@ -1,0 +1,1 @@
+The truncated Hilbert kernel equals the sum of the signed character differences multiplied by the imaginary unit. We prove the sine identity for each pair of opposite frequencies, which one could also posit separately.

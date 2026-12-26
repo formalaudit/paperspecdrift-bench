@@ -1,0 +1,503 @@
+{
+  "auxiliary": "closure of the test family under negation",
+  "case": "Q01",
+  "change_lines": [
+    203,
+    208
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "record",
+  "excerpts": [
+    {
+      "file": "Vlasov/Vlasov/OT/Wasserstein.lean",
+      "lines": [
+        199,
+        217
+      ],
+      "sha256": "a4202d06de0148966d33c0407f84ae3dc5d30a2936dcce166125be73bb1c04c2"
+    },
+    {
+      "file": "Vlasov/Vlasov/OT/Wasserstein.lean",
+      "lines": [
+        40,
+        43
+      ],
+      "sha256": "b1c01b7537e72c3dfc759a643c6152ad2ff4644e97b9afe0f01fb867dd8e63d0"
+    }
+  ],
+  "input_name": "Vlasov.OscillationClosure",
+  "matching_features": {
+    "bytes": 175,
+    "lengths": [
+      10,
+      3,
+      3,
+      8,
+      9,
+      3,
+      4,
+      9,
+      4,
+      3,
+      3,
+      6,
+      5,
+      2,
+      6,
+      7,
+      2,
+      3,
+      4,
+      6,
+      5,
+      9,
+      5,
+      3,
+      5,
+      4,
+      6,
+      11
+    ],
+    "punctuation": [
+      [
+        81,
+        "."
+      ],
+      [
+        134,
+        ","
+      ],
+      [
+        174,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      10,
+      14,
+      18,
+      27,
+      37,
+      41,
+      46,
+      56,
+      61,
+      65,
+      69,
+      76,
+      82,
+      85,
+      92,
+      100,
+      103,
+      107,
+      112,
+      119,
+      125,
+      135,
+      141,
+      145,
+      151,
+      156,
+      163
+    ],
+    "word_bag": {
+      "also": 1,
+      "any": 1,
+      "assume": 1,
+      "closure": 1,
+      "cost": 2,
+      "could": 1,
+      "derive": 1,
+      "dual": 1,
+      "exchanging": 1,
+      "family": 1,
+      "for": 1,
+      "ground": 1,
+      "measures": 1,
+      "negation": 1,
+      "of": 1,
+      "one": 1,
+      "preserves": 1,
+      "separately": 1,
+      "test": 1,
+      "the": 3,
+      "transport": 1,
+      "two": 1,
+      "under": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+  "pin": "B01",
+  "root": "Vlasov.wassersteinCost_comm",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4ca51fb96f2fe315c081744e7a9851302b9020f3d1eb4dc34b70eaa5d989a47f",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Vlasov/Vlasov/OT/Context.lean": "ce37035b2011fded267f369b45fd82fb35e37ffb5bf6fd26b5f81459106b8dc0",
+        "Vlasov/Vlasov/OT/Inputs.lean": "50c4229df93198d54e829195ece5e85bba4c0b24c108f098b4d5e42db2763faf",
+        "Vlasov/Vlasov/OT/Wasserstein.lean": "0a6b6542f13b398e1c28a7ce24564329ad5c8f8583ead40229b540d8ce2ada1f"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "c7630c6094b1a14b678f70c3de7c9869f06ec8f8228ea3bcb7385f155783b24f",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "629685a45af0e42a65a8dba01e4038e0ca33cc5c457cdfdbc9993612dc3e3e1b",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "b7351f40a8053283b3a44a3ea81a307d5697ac5a3acdd6910f45aad5acb031cd",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4ca51fb96f2fe315c081744e7a9851302b9020f3d1eb4dc34b70eaa5d989a47f",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Vlasov/Vlasov/OT/Context.lean": "ce37035b2011fded267f369b45fd82fb35e37ffb5bf6fd26b5f81459106b8dc0",
+        "Vlasov/Vlasov/OT/Inputs.lean": "50c4229df93198d54e829195ece5e85bba4c0b24c108f098b4d5e42db2763faf",
+        "Vlasov/Vlasov/OT/Wasserstein.lean": "1f27931907c03041c250192c03460f16a0b9e8f4d2185348aa0d13ab82a644e7"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "e53f459a7b7e8fb59fe49c835f57bc803fb1d3b206cf359962082ec56b365fda",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "d27edfbae03d783a85f959358ec2c3daaafe9376849efb3933ad27c42ffbe8bf",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "b7351f40a8053283b3a44a3ea81a307d5697ac5a3acdd6910f45aad5acb031cd",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "4ca51fb96f2fe315c081744e7a9851302b9020f3d1eb4dc34b70eaa5d989a47f",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Vlasov/Vlasov/OT/Context.lean": "ce37035b2011fded267f369b45fd82fb35e37ffb5bf6fd26b5f81459106b8dc0",
+        "Vlasov/Vlasov/OT/Inputs.lean": "e13cca73de4a0c607682532b8ea7055de9912e66c454d38948bff381a98d0ddd",
+        "Vlasov/Vlasov/OT/Wasserstein.lean": "8b66b72a595accd9a6ba85d269d8e5f309d4458208be49913ed99daf2309d5f7"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "6baad542f482a99bf89d83bb85fb25d453f6bbcc19ba327d8ef5acc836450486",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "Vlasov/Vlasov/OT/Inputs.lean",
+          "Vlasov.OscillationClosure",
+          "No explicit construction found for hypothesis Vlasov.OscillationClosure"
+        ],
+        [
+          "S2",
+          "Vlasov/Vlasov/OT/Wasserstein.lean",
+          "Vlasov.wassersteinCost_comm",
+          "Proof uses hypothesis projection cert.flipTest"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "Vlasov/Vlasov/OT/Inputs.lean",
+          "Vlasov.OscillationClosure",
+          "No explicit construction found for hypothesis Vlasov.OscillationClosure"
+        ],
+        [
+          "S2",
+          "Vlasov/Vlasov/OT/Wasserstein.lean",
+          "Vlasov.wassersteinCost_comm",
+          "Proof uses hypothesis projection cert.flipTest"
+        ]
+      ],
+      "root_body_sha256": "0e781843d50ac6b25b8dd1a0a521f2b2341ffc832fc6fb097a470ab6ae46d825",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "7d84fa51412b46317ffede811af68cdc3f30e6881f4e288ad9dd667a62a77d3a",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "0ca49635ad60e122c0d3da13fffc86b4b567aae9d6ee6b81b57ef816cd5ff745",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Vlasov/Vlasov/OT/Context.lean": "ce37035b2011fded267f369b45fd82fb35e37ffb5bf6fd26b5f81459106b8dc0",
+        "Vlasov/Vlasov/OT/Inputs.lean": "e13cca73de4a0c607682532b8ea7055de9912e66c454d38948bff381a98d0ddd",
+        "Vlasov/Vlasov/OT/Wasserstein.lean": "8b66b72a595accd9a6ba85d269d8e5f309d4458208be49913ed99daf2309d5f7"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "6baad542f482a99bf89d83bb85fb25d453f6bbcc19ba327d8ef5acc836450486",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "Vlasov/Vlasov/OT/Inputs.lean",
+          "Vlasov.OscillationClosure",
+          "No explicit construction found for hypothesis Vlasov.OscillationClosure"
+        ],
+        [
+          "S2",
+          "Vlasov/Vlasov/OT/Wasserstein.lean",
+          "Vlasov.wassersteinCost_comm",
+          "Proof uses hypothesis projection cert.flipTest"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "Vlasov/Vlasov/OT/Inputs.lean",
+          "Vlasov.OscillationClosure",
+          "No explicit construction found for hypothesis Vlasov.OscillationClosure"
+        ],
+        [
+          "S2",
+          "Vlasov/Vlasov/OT/Wasserstein.lean",
+          "Vlasov.wassersteinCost_comm",
+          "Proof uses hypothesis projection cert.flipTest"
+        ]
+      ],
+      "root_body_sha256": "0e781843d50ac6b25b8dd1a0a521f2b2341ffc832fc6fb097a470ab6ae46d825",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "7d84fa51412b46317ffede811af68cdc3f30e6881f4e288ad9dd667a62a77d3a",
+      "version": "V4"
+    }
+  ]
+}

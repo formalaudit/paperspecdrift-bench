@@ -1,0 +1,83 @@
+{
+  "author": "The-Anh Vu-Le",
+  "case": "F09",
+  "child": {
+    "blob": "1df8db475ec766652f2a8641713be3d44daa5498",
+    "body_chars": 341,
+    "body_sha256": "b0ade2622898652f0b3ec02b1c65d6c7dfb1f3dfbde04186c540f44eaba30d41",
+    "commit": "bce1312e36f7e19fcc583c6fb7e6d7b036c22984",
+    "date": "2026-10-05T22:41:30-05:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "3223f2aea8ca051d599dd5201c57e92aad8d615f7ea866129c284797587b0817",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 49,
+    "signature_sha256": "d9e91a021588a60c72be2ef533b45854446cbda3dc9e1ab6919b87a773fe73f4",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "f7810d9515a1446a64bac4be6021caf2e55673c0"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "用平面维数和体积缩放律证明位似体面积公式。",
+  "parent": {
+    "blob": "456c8061069d975c13de06f795c348c0ce1557b4",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "cb7e9017663e4a8beb4adb6d238c6b3d12d888ab",
+    "date": "2026-10-05T22:41:19-05:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "b8647c3aac3f48e428a9b43732d8a6b6053ae11599475ae879cbb3ebbdb72907",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 44,
+    "signature_sha256": "d9e91a021588a60c72be2ef533b45854446cbda3dc9e1ab6919b87a773fe73f4",
+    "sorry_lines": [
+      46
+    ],
+    "target_s0": [
+      46
+    ],
+    "tree": "d72eefa313fc74157ca9308cc3827ce8d53ef2be"
+  },
+  "path": "MovingSofaStability/ConvexParallelArea.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.area_homotheticBody",
+  "subject": "Prove the sofa's cap, the parallel-layer area and the symmetric difference",
+  "target_diff": {
+    "changes": [
+      "changed"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 1,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

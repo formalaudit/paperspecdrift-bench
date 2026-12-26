@@ -1,0 +1,13 @@
+[
+  {
+    "decision": "subtraction_totality_review_only",
+    "decl": "ExpAlpha.sum_antidiagonal_range",
+    "line": 8,
+    "line_sha256": "bbd1db42400bf5cde0d8734ed8d1d37b02f405fd9add46efff6e2a1d65426e1e",
+    "message": "natural subtraction may truncate at - k",
+    "path": "ClaudeLean/DoubleSum.lean",
+    "reference": "README.md#L43-L57",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

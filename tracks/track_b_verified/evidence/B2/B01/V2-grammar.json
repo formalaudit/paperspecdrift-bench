@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "Exchanging the two measures preserves the dual transport cost for any ground cost. We derive closure of the test family under negation, which one could also assume separately.",
+    "roots": [
+      "Vlasov.wassersteinCost_comm"
+    ],
+    "scope": "full",
+    "sha256": "4ca51fb96f2fe315c081744e7a9851302b9020f3d1eb4dc34b70eaa5d989a47f"
+  }
+]

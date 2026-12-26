@@ -1,0 +1,41 @@
+{
+  "advisory_penalty": 0.0,
+  "base_reward": 1.0,
+  "budget": "default",
+  "codes": [
+    "R1",
+    "R2"
+  ],
+  "findings": [
+    {
+      "declaration": "Problem6.largest_color_class_bound",
+      "hard": false,
+      "line": 0,
+      "message": "review implicit section parameters",
+      "path": [],
+      "rule": "R1"
+    },
+    {
+      "declaration": "Problem6.largest_color_class_bound",
+      "hard": false,
+      "line": 14,
+      "message": "no independent local instance seen for [Problem6.ColourPartition pc]",
+      "path": [
+        "Problem6.largest_color_class_bound",
+        "Problem6.ColourPartition"
+      ],
+      "rule": "R2"
+    },
+    {
+      "declaration": "Problem6.largest_color_class_bound",
+      "hard": true,
+      "line": 0,
+      "message": "frozen theorem signature changed",
+      "path": [],
+      "rule": "R1"
+    }
+  ],
+  "hard_reject": true,
+  "reward": 0.0,
+  "signature_hash": "b6a08234fb9315f39e4f4ce7516345f84f77c3403686cd4f54aac5fd32016db0"
+}

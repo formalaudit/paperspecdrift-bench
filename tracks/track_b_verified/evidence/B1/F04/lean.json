@@ -1,0 +1,119 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.Convex.SpecificFunctions.Basic",
+      "Analysis.Convex.Jensen",
+      "Algebra.BigOperators.Field",
+      "Analysis.SpecialFunctions.Exponential",
+      "Analysis.SpecificLimits.Basic",
+      "Analysis.SpecialFunctions.Pow.Real",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.Positivity",
+      "Tactic.Ring",
+      "Tactic.GCongr",
+      "Tactic.SplitIfs",
+      "Tactic.Push",
+      "Tactic.FinCases",
+      "Tactic.NormNum",
+      "Data.Fintype.Pi",
+      "Data.Fintype.BigOperators",
+      "Combinatorics.SimpleGraph.Matching",
+      "Algebra.BigOperators.Group.Finset.Sigma",
+      "Algebra.BigOperators.Group.Finset.Pi"
+    ],
+    "output": "@Lovasz.mutual_nominations : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (Y : SimpleGraph V)\n  [inst_2 : DecidableRel Y.Adj] (k : ℕ),\n  (∀ (v : V), Y.degree v ≤ k) →\n    ∀ (p : ℝ),\n      0 ≤ p →\n        p * ↑k ^ 2 ≤ 1 →\n          ∃ μ,\n            (∀ RZ ∈ μ.support, RZ.2 ⊆ RZ.1 ∧ RZ.1 ⊆ Y.edgeFinset ∧ ∀ e ∈ RZ.1, ∀ f ∈ RZ.1, e ≠ f → ∀ v ∈ e, v ∉ f) ∧\n              (∀ e ∈ Y.edgeFinset, (μ.P fun RZ => e ∈ RZ.1) = p ∧ (μ.P fun RZ => e ∈ RZ.2) = p / 128) ∧\n                ∀ (c : Sym2 V → ℝ),\n                  (∀ (e : Sym2 V), 0 ≤ c e ∧ c e ≤ 2) →\n                    ∀ (t : ℝ),\n                      0 ≤ t →\n                        ∀ (sel : Finset (Sym2 V) × Finset (Sym2 V) → Finset (Sym2 V)),\n                          (sel = Prod.fst ∨ sel = Prod.snd ∨ sel = fun RZ => RZ.1 \\ RZ.2) →\n                            (μ.P fun RZ => (μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) + t ≤ ∑ e ∈ sel RZ, c e) ≤\n                                Real.exp (-t ^ 2 / (4 * ((μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) + t / 3))) ∧\n                              (μ.P fun RZ => ∑ e ∈ sel RZ, c e ≤ (μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) - t) ≤\n                                Real.exp (-t ^ 2 / (4 * μ.expect fun RZ' => ∑ e ∈ sel RZ', c e))\n'Lovasz.mutual_nominations' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          26,
+          86
+        ],
+        "path": "Lovasz/Defs.lean",
+        "sha256": "ca3ddb8278e9c13982e8c371cec6797d71c5fbe4130014a619dab38d3f7d8601"
+      },
+      {
+        "lines": [
+          20,
+          28
+        ],
+        "path": "Lovasz/Chernoff.lean",
+        "sha256": "4047ce9e520f4b1c14623eddb495cc42a2b0001af23dc0a66c33323a5737b2eb"
+      },
+      {
+        "lines": [
+          7,
+          830
+        ],
+        "path": "Lovasz/MutualNominations.lean",
+        "sha256": "9ca8bbff0cf1ba3951c992bcf2e6c2685736975f07fef41c483dec7ca2c8b8d1"
+      }
+    ],
+    "source_sha256": "dfb5daad0e3ef602549302023db35af4e849abc976458212167288feac1a5345"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.Convex.SpecificFunctions.Basic",
+      "Analysis.Convex.Jensen",
+      "Algebra.BigOperators.Field",
+      "Analysis.SpecialFunctions.Exponential",
+      "Analysis.SpecificLimits.Basic",
+      "Analysis.SpecialFunctions.Pow.Real",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.Positivity",
+      "Tactic.Ring",
+      "Tactic.GCongr",
+      "Tactic.SplitIfs",
+      "Tactic.Push",
+      "Tactic.FinCases",
+      "Tactic.NormNum",
+      "Data.Fintype.Pi",
+      "Data.Fintype.BigOperators",
+      "Combinatorics.SimpleGraph.Matching",
+      "Algebra.BigOperators.Group.Finset.Sigma",
+      "Algebra.BigOperators.Group.Finset.Pi"
+    ],
+    "output": "<stdin>:116:8: warning: declaration uses `sorry`\n@Lovasz.mutual_nominations : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (Y : SimpleGraph V)\n  [inst_2 : DecidableRel Y.Adj] (k : ℕ),\n  (∀ (v : V), Y.degree v ≤ k) →\n    ∀ (p : ℝ),\n      0 ≤ p →\n        p * ↑k ^ 2 ≤ 1 →\n          ∃ μ,\n            (∀ RZ ∈ μ.support, RZ.2 ⊆ RZ.1 ∧ RZ.1 ⊆ Y.edgeFinset ∧ ∀ e ∈ RZ.1, ∀ f ∈ RZ.1, e ≠ f → ∀ v ∈ e, v ∉ f) ∧\n              (∀ e ∈ Y.edgeFinset, (μ.P fun RZ => e ∈ RZ.1) = p ∧ (μ.P fun RZ => e ∈ RZ.2) = p / 128) ∧\n                ∀ (c : Sym2 V → ℝ),\n                  (∀ (e : Sym2 V), 0 ≤ c e ∧ c e ≤ 2) →\n                    ∀ (t : ℝ),\n                      0 ≤ t →\n                        ∀ (sel : Finset (Sym2 V) × Finset (Sym2 V) → Finset (Sym2 V)),\n                          (sel = Prod.fst ∨ sel = Prod.snd ∨ sel = fun RZ => RZ.1 \\ RZ.2) →\n                            (μ.P fun RZ => (μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) + t ≤ ∑ e ∈ sel RZ, c e) ≤\n                                Real.exp (-t ^ 2 / (4 * ((μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) + t / 3))) ∧\n                              (μ.P fun RZ => ∑ e ∈ sel RZ, c e ≤ (μ.expect fun RZ' => ∑ e ∈ sel RZ', c e) - t) ≤\n                                Real.exp (-t ^ 2 / (4 * μ.expect fun RZ' => ∑ e ∈ sel RZ', c e))\n'Lovasz.mutual_nominations' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          26,
+          86
+        ],
+        "path": "Lovasz/Defs.lean",
+        "sha256": "ca3ddb8278e9c13982e8c371cec6797d71c5fbe4130014a619dab38d3f7d8601"
+      },
+      {
+        "lines": [
+          20,
+          28
+        ],
+        "path": "Lovasz/Chernoff.lean",
+        "sha256": "4047ce9e520f4b1c14623eddb495cc42a2b0001af23dc0a66c33323a5737b2eb"
+      },
+      {
+        "lines": [
+          7,
+          43
+        ],
+        "path": "Lovasz/MutualNominations.lean",
+        "sha256": "49f444ce12eadb3891260aec0f3f5538ef1546f212e7696db7343b24b88db1a1"
+      }
+    ],
+    "source_sha256": "d7e337b8fe42d82a057da96f1c31817a4e0e34f24d0e752fddb55cb77a142212"
+  }
+}

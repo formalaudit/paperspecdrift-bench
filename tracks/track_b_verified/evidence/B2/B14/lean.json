@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Lovasz/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Lovasz/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Lovasz.exp_sub_one_sub_le : ∀ {θ : ℝ}, 0 ≤ θ → θ < 3 → Real.exp θ - 1 - θ ≤ θ ^ 2 / (2 * (1 - θ / 3))\n'Lovasz.exp_sub_one_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Lovasz/Chernoff.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Lovasz/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "Lovasz/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Lovasz.exp_sub_one_sub_le : ∀ {θ : ℝ}, 0 ≤ θ → θ < 3 → Real.exp θ - 1 - θ ≤ θ ^ 2 / (2 * (1 - θ / 3))\n'Lovasz.exp_sub_one_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Lovasz/Chernoff.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Lovasz/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "Lovasz/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Lovasz.exp_sub_one_sub_le : ∀ {θ : ℝ},\n  0 ≤ θ → θ < 3 → ∀ [expansion : Lovasz.TaylorExpansion θ], Real.exp θ - 1 - θ ≤ θ ^ 2 / (2 * (1 - θ / 3))\n'Lovasz.exp_sub_one_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Lovasz/Chernoff.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "Lovasz/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "Lovasz/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Lovasz.exp_sub_one_sub_le : ∀ {θ : ℝ},\n  0 ≤ θ → θ < 3 → ∀ [expansion : Lovasz.TaylorExpansion θ], Real.exp θ - 1 - θ ≤ θ ^ 2 / (2 * (1 - θ / 3))\n'Lovasz.exp_sub_one_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "Lovasz/Chernoff.lean"
+      }
+    ],
+    "version": 4
+  }
+]

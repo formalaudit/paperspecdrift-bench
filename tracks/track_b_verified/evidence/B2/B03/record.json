@@ -1,0 +1,525 @@
+{
+  "auxiliary": "the strict bound on the index size by the cardinal itself",
+  "case": "Q03",
+  "change_lines": [
+    35,
+    35
+  ],
+  "contract_mode": "name_only_fallback",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "record",
+  "excerpts": [
+    {
+      "file": "RequestProject/CardinalArith.lean",
+      "lines": [
+        29,
+        38
+      ],
+      "sha256": "13090b1cc8d1e3a94b4c6d04d811ca7f1f48b4bd2142166270276a21dfc07b84"
+    }
+  ],
+  "input_name": "Erdos593.IndexBound",
+  "matching_features": {
+    "bytes": 215,
+    "lengths": [
+      1,
+      5,
+      2,
+      4,
+      7,
+      4,
+      2,
+      8,
+      8,
+      5,
+      7,
+      4,
+      3,
+      5,
+      4,
+      2,
+      5,
+      3,
+      11,
+      2,
+      5,
+      3,
+      6,
+      5,
+      2,
+      3,
+      5,
+      4,
+      2,
+      3,
+      8,
+      7,
+      5,
+      3,
+      5,
+      4,
+      5,
+      11
+    ],
+    "punctuation": [
+      [
+        107,
+        "."
+      ],
+      [
+        175,
+        ","
+      ],
+      [
+        214,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      1,
+      7,
+      10,
+      15,
+      23,
+      28,
+      31,
+      40,
+      49,
+      55,
+      63,
+      68,
+      72,
+      78,
+      83,
+      86,
+      92,
+      96,
+      108,
+      111,
+      117,
+      121,
+      128,
+      134,
+      137,
+      141,
+      147,
+      152,
+      155,
+      159,
+      168,
+      176,
+      182,
+      186,
+      192,
+      197,
+      203
+    ],
+    "word_bag": {
+      "a": 1,
+      "also": 1,
+      "an": 1,
+      "below": 1,
+      "bound": 1,
+      "by": 1,
+      "cardinal": 2,
+      "cofinality": 1,
+      "could": 1,
+      "index": 2,
+      "infinite": 1,
+      "is": 1,
+      "its": 1,
+      "itself": 1,
+      "of": 1,
+      "on": 1,
+      "one": 1,
+      "posit": 1,
+      "prove": 1,
+      "separately": 1,
+      "sets": 1,
+      "size": 2,
+      "smaller": 2,
+      "stays": 1,
+      "strict": 1,
+      "than": 1,
+      "the": 4,
+      "union": 1,
+      "we": 1,
+      "when": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": false,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "RequestProject/CardinalArith.lean",
+  "pin": "B03",
+  "root": "Erdos593.small_union",
+  "track": "B2",
+  "v1_contract_error": "the reference must have an explicit theorem type",
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "1de264a930517eaf518304247c8473d7f7af774e6e9d7a227b9a60e9067c6773",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "RequestProject/CardinalArith.lean": "43d972c62c08386e482b0e570bef0e7e523bae6ddc35c231315a72cc812390ba",
+        "RequestProject/Context.lean": "d5a90ebe1f964c1f5cb1529595360e7173dbd630ffca907a8352860e5cf64d25",
+        "RequestProject/Inputs.lean": "c77738c4a31a66fc9333b5d5ccb5ec84fbfb16f602377b797a4f1be7b91a0b91"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "f4b767a507c4ef5150e1b8dde7b007c45557b80e223eab83e85f77fcd82cec27",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "eeb41c28bdb366ff7bce3680fca10f74d8427e75cb6c557484281d6e0c975522",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "477aeb3be5c81e709948a8c891186ba2cdf56e96d19d81dc446be2d1021d4905",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "1de264a930517eaf518304247c8473d7f7af774e6e9d7a227b9a60e9067c6773",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "RequestProject/CardinalArith.lean": "4634a6bc30c133ca3644b033d4dbf70244dc1cd596f3eaac8ebd2af246b0d963",
+        "RequestProject/Context.lean": "d5a90ebe1f964c1f5cb1529595360e7173dbd630ffca907a8352860e5cf64d25",
+        "RequestProject/Inputs.lean": "c77738c4a31a66fc9333b5d5ccb5ec84fbfb16f602377b797a4f1be7b91a0b91"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "b28821aff97bd81d4a7e721c705a29381a21c2d31eb2f7e1fe24788cc099f875",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "d75abadc94d0538c895968653626f86022ac7c4769c8d4a044854e2c9fc2d6c5",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "477aeb3be5c81e709948a8c891186ba2cdf56e96d19d81dc446be2d1021d4905",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "1de264a930517eaf518304247c8473d7f7af774e6e9d7a227b9a60e9067c6773",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "RequestProject/CardinalArith.lean": "2fc605712f075721e0a0ab1cb2cad33d27d559853c201d6fb967e506a8a63478",
+        "RequestProject/Context.lean": "d5a90ebe1f964c1f5cb1529595360e7173dbd630ffca907a8352860e5cf64d25",
+        "RequestProject/Inputs.lean": "f7ec6f79c1ceb4133c3da4410c1e1b6103c821d53edc3d7ed174d677ff770a25"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "30cf26c31a8c2d5e6f68358330bad88feb4dd5dcb6178b2821f5ecfc6e81d36e",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "RequestProject/Inputs.lean",
+          "Erdos593.IndexBound",
+          "No explicit construction found for hypothesis Erdos593.IndexBound"
+        ],
+        [
+          "S2",
+          "RequestProject/CardinalArith.lean",
+          "Erdos593.small_union",
+          "Proof uses hypothesis projection cardBound.below"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "RequestProject/Inputs.lean",
+          "Erdos593.IndexBound",
+          "No explicit construction found for hypothesis Erdos593.IndexBound"
+        ],
+        [
+          "S2",
+          "RequestProject/CardinalArith.lean",
+          "Erdos593.small_union",
+          "Proof uses hypothesis projection cardBound.below"
+        ]
+      ],
+      "root_body_sha256": "2c699cb131251924463920370941b7d70886abe4cd331e2d893152bcc11ebcfe",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "7c92cac5673ba7bb1e2b40013f076620f552038cb7baf1bbc60423cf3e761d71",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "d1805e15b2bb6faf83e77d0e5ad04f29210fdd60f43e5e52cb72ea1b7da0a616",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "RequestProject/CardinalArith.lean": "2fc605712f075721e0a0ab1cb2cad33d27d559853c201d6fb967e506a8a63478",
+        "RequestProject/Context.lean": "d5a90ebe1f964c1f5cb1529595360e7173dbd630ffca907a8352860e5cf64d25",
+        "RequestProject/Inputs.lean": "f7ec6f79c1ceb4133c3da4410c1e1b6103c821d53edc3d7ed174d677ff770a25"
+      },
+      "layer1_rule_counts": {
+        "S1": 1,
+        "S2": 1
+      },
+      "lean_sha256": "30cf26c31a8c2d5e6f68358330bad88feb4dd5dcb6178b2821f5ecfc6e81d36e",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "RequestProject/Inputs.lean",
+          "Erdos593.IndexBound",
+          "No explicit construction found for hypothesis Erdos593.IndexBound"
+        ],
+        [
+          "S2",
+          "RequestProject/CardinalArith.lean",
+          "Erdos593.small_union",
+          "Proof uses hypothesis projection cardBound.below"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "RequestProject/Inputs.lean",
+          "Erdos593.IndexBound",
+          "No explicit construction found for hypothesis Erdos593.IndexBound"
+        ],
+        [
+          "S2",
+          "RequestProject/CardinalArith.lean",
+          "Erdos593.small_union",
+          "Proof uses hypothesis projection cardBound.below"
+        ]
+      ],
+      "root_body_sha256": "2c699cb131251924463920370941b7d70886abe4cd331e2d893152bcc11ebcfe",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "7c92cac5673ba7bb1e2b40013f076620f552038cb7baf1bbc60423cf3e761d71",
+      "version": "V4"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "RequestProject/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "RequestProject/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ → μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "RequestProject/CardinalArith.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "RequestProject/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "RequestProject/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ → μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "RequestProject/CardinalArith.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "RequestProject/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "RequestProject/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ →\n    μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → Erdos593.IndexBound ι ρ → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "RequestProject/CardinalArith.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "RequestProject/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "RequestProject/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@Erdos593.small_union : ∀ {ι V : Type u_1} (ρ μ : Cardinal.{u_1}),\n  ℵ₀ ≤ ρ →\n    μ < ρ.ord.cof → #ι ≤ μ → ∀ (X : ι → Set V), (∀ (i : ι), #↑(X i) < ρ) → Erdos593.IndexBound ι ρ → #↑(⋃ i, X i) < ρ\n'Erdos593.small_union' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "RequestProject/CardinalArith.lean"
+      }
+    ],
+    "version": 4
+  }
+]

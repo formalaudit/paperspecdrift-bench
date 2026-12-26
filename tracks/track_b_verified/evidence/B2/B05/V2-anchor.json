@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "Strict lexicographic order on power law costs implies eventual strict order of their values. We prove positivity of the coefficient of the higher power when exponents differ, which one could also posit separately.",
+    "roots": [
+      "ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt"
+    ],
+    "scope": "unclear",
+    "sha256": "4fb0942420f656ac82b45eb8e46ad7571a04e797390eda3c143d7c0d4038ff54"
+  }
+]

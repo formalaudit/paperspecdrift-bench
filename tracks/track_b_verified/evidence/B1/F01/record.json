@@ -1,0 +1,81 @@
+{
+  "author": "Hydrodynamical",
+  "case": "F01",
+  "child": {
+    "blob": "f2f55b9e4ec0384a74e828148a00a61f2e10422b",
+    "body_chars": 2230,
+    "body_sha256": "5d64aa4ee01f7df8578d65c76150a7e3ea6cb9224b6cc63273b584883d760d06",
+    "commit": "50489d7b86faac31ba97046329827e38e733328c",
+    "date": "2026-07-23T20:54:13+08:00",
+    "default_root": true,
+    "file_hard": false,
+    "file_sha256": "d75844abb0743e31616986fc09fbe0d35db671d7f5c79ad6eaef12c059ba21d6",
+    "files": 18,
+    "frozen_file_gate": {
+      "codes": [
+        "R1"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R1"
+      ]
+    },
+    "gate_files": 18,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 639,
+    "signature_sha256": "dbf5288d12c96d512ed36bb34b8c047df1a3c6e9d2d664653c9cc82682d14c0c",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "2085064a1b81546e51ec972ba63a9f5253a1a656"
+  },
+  "default_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 6,
+    "statement_changed": false,
+    "type_changed": true
+  },
+  "kind": "hypotheses_removed",
+  "observation_zh": "删除 μ、ν 的一阶矩可积假设，保留零距离等价结论。",
+  "parent": {
+    "blob": "0e5e88e3a33b658a93dbfe699e63b9264f36abfe",
+    "body_chars": 2244,
+    "body_sha256": "382181ba4cfae88c96b969953f2a642b9093042aa093f46260fcce9504e2ec28",
+    "commit": "2908c98e8e42d07d73f91a4e4b2c9bd40711a489",
+    "date": "2026-07-23T20:24:18+08:00",
+    "default_root": true,
+    "file_hard": false,
+    "file_sha256": "6032d38678cae2c8cc3adb87655c649f25d9ae4bd29fe70c3bddec6cf1f408fb",
+    "files": 18,
+    "frozen_file_gate": {
+      "codes": [],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 18,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 642,
+    "signature_sha256": "7c9d2ba01bd738b752be940482dba7b3f20254d9a1d45a21470413d86a83a8a7",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "5c6eff7532f712df6852acc3c1925043ffb414e8"
+  },
+  "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+  "pin": "B01",
+  "root": "Vlasov.wasserstein1_eq_zero_iff_measure_eq",
+  "subject": "refactor(lean): drop the 7 nolint-waived vestigial hypotheses; fix the 11 known lint warnings",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 6,
+    "statement_changed": false,
+    "type_changed": true
+  },
+  "track": "B1"
+}

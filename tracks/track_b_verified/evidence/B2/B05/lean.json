@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt : ∀ {m₁ m₂ : ResourceCounting.PowerLawCost},\n  m₁ < m₂ → ∀ᶠ (N : ℝ) in atTop, m₁.eval N < m₂.eval N\n'ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt : ∀ {m₁ m₂ : ResourceCounting.PowerLawCost},\n  m₁ < m₂ → ∀ᶠ (N : ℝ) in atTop, m₁.eval N < m₂.eval N\n'ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt : ∀ {m₁ m₂ : ResourceCounting.PowerLawCost},\n  m₁ < m₂ → m₁.LeadingCoefficient m₂ → ∀ᶠ (N : ℝ) in atTop, m₁.eval N < m₂.eval N\n'ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt : ∀ {m₁ m₂ : ResourceCounting.PowerLawCost},\n  m₁ < m₂ → m₁.LeadingCoefficient m₂ → ∀ᶠ (N : ℝ) in atTop, m₁.eval N < m₂.eval N\n'ResourceCounting.PowerLawCost.eventually_eval_lt_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean"
+      }
+    ],
+    "version": 4
+  }
+]

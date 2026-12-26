@@ -1,0 +1,83 @@
+{
+  "author": "The-Anh Vu-Le",
+  "case": "F07",
+  "child": {
+    "blob": "3b64d957f7fcefa7bd5d5cc0dbfeabe22ea9e9e0",
+    "body_chars": 807,
+    "body_sha256": "e48eb11ba9be7d982b51e38a136c924222c9621954461ad0837a1d280cb77b4a",
+    "commit": "70cf6a274f90fd9f7525a5493bfb724e9a0a2839",
+    "date": "2026-10-05T22:39:05-05:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "a36d822d3b13c6468dbe3b17ec2ab848c6b2d56844421e08bf2244719dac4782",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 57,
+    "signature_sha256": "aa2fb875f8aacc870e2723b13b41b2e77309d31164cd9dfc8c53fec1f256b4f8",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "9433571c3350311c22e71f1b66c5e899a5ca4cc8"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "目标证明替换直接占位，依赖中仍有当时尚未完成的平移引理。参见 F11。",
+  "parent": {
+    "blob": "6a5767dd46dba88e8fb4a5b58daedb38d3b17847",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "386721778731da99d8b7904182906d5797c84073",
+    "date": "2026-10-05T22:38:43-05:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "833e711480620df618a3033f004a30a0da8fd1ac014560396a42531fafefcb25",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 57,
+    "signature_sha256": "aa2fb875f8aacc870e2723b13b41b2e77309d31164cd9dfc8c53fec1f256b4f8",
+    "sorry_lines": [
+      62
+    ],
+    "target_s0": [
+      62
+    ],
+    "tree": "efbb66321c499efc20737c42d1bb46141102953b"
+  },
+  "path": "MovingSofaStability/CapCoercivity.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.tangent_arcSquare_eq_energy",
+  "subject": "Prove cap coercivity, cap distance and the interior balls",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 3,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

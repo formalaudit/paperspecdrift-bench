@@ -1,0 +1,1 @@
+For a finite family of bounded natural multiplicities the sum of active counts over positive levels equals the total multiplicity. We assume the interval description of the active levels at each index, which one could also derive separately.

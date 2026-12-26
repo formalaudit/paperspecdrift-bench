@@ -1,0 +1,469 @@
+{
+  "auxiliary": "the sine identity for each pair of opposite frequencies",
+  "case": "Q11",
+  "change_lines": [
+    110,
+    120
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "changed"
+        ],
+        "decisions": [],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "unchanged"
+        ],
+        "decisions": [],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "proof_axiom",
+  "excerpts": [
+    {
+      "file": "LeanSuperorthogonality/Auto/CDW.lean",
+      "lines": [
+        108,
+        128
+      ],
+      "sha256": "e7252f3b3af62be9919b1f14ccf0bc32c284454382f90f96ba3c0456bcdc3079"
+    },
+    {
+      "file": "LeanSuperorthogonality/Auto/CDW.lean",
+      "lines": [
+        41,
+        41
+      ],
+      "sha256": "853fb6177aa83212a1693d5482cb638241a6b2fd513f5804caa69250f60ddc39"
+    },
+    {
+      "file": "LeanSuperorthogonality/Auto/CDW.lean",
+      "lines": [
+        104,
+        105
+      ],
+      "sha256": "7d0e45ea2de1c162347b4a0a5e24645b70ed6d24154f1c29a92a6746b2e1709c"
+    }
+  ],
+  "input_name": "Auto.character_sine",
+  "matching_features": {
+    "bytes": 218,
+    "lengths": [
+      3,
+      9,
+      7,
+      6,
+      6,
+      3,
+      3,
+      2,
+      3,
+      6,
+      9,
+      11,
+      10,
+      2,
+      3,
+      9,
+      5,
+      2,
+      5,
+      3,
+      4,
+      8,
+      3,
+      4,
+      4,
+      2,
+      8,
+      12,
+      5,
+      3,
+      5,
+      4,
+      5,
+      11
+    ],
+    "punctuation": [
+      [
+        112,
+        "."
+      ],
+      [
+        178,
+        ","
+      ],
+      [
+        217,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      3,
+      13,
+      21,
+      28,
+      35,
+      39,
+      43,
+      46,
+      50,
+      57,
+      67,
+      79,
+      90,
+      93,
+      97,
+      107,
+      113,
+      116,
+      122,
+      126,
+      131,
+      140,
+      144,
+      149,
+      154,
+      157,
+      166,
+      179,
+      185,
+      189,
+      195,
+      200,
+      206
+    ],
+    "word_bag": {
+      "also": 1,
+      "by": 1,
+      "character": 1,
+      "could": 1,
+      "differences": 1,
+      "each": 1,
+      "equals": 1,
+      "for": 1,
+      "frequencies": 1,
+      "hilbert": 1,
+      "identity": 1,
+      "imaginary": 1,
+      "kernel": 1,
+      "multiplied": 1,
+      "of": 2,
+      "one": 1,
+      "opposite": 1,
+      "pair": 1,
+      "posit": 1,
+      "prove": 1,
+      "separately": 1,
+      "signed": 1,
+      "sine": 1,
+      "sum": 1,
+      "the": 5,
+      "truncated": 1,
+      "unit": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": false,
+    "drift_flag": true,
+    "file_reject_transition": true,
+    "grammar_narrowing": false,
+    "localized": true,
+    "new_input": false,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "LeanSuperorthogonality/Auto/CDW.lean",
+  "pin": "B11",
+  "root": "Auto.hilbertKernel_eq_sum_e",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "29f9c89950dffcd91d6f3636bd6d6c921f6eceaab4cb0873da44859cf423af33",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "LeanSuperorthogonality/Auto/CDW.lean": "de0349424f31b016a95cfdab23af49a10890692b30332456f9390aa8994d394a",
+        "LeanSuperorthogonality/Auto/Context.lean": "49f92a833fbbb120a358a4a0adc215acca51a2a094fedece30607763cbc0d48d",
+        "LeanSuperorthogonality/Auto/Inputs.lean": "7d077dcc80165f723e50c16fec3c4b63ff0da87a4d5daa95aa9a563ad39345c0"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "e9cab8562c2b981805ab57293f4f2819d5d01f7fc78e5d8ffbf9f61497d7d663",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "942ce5ee5c6145747125e4eb6018a1be3d6971efc946cd2d4d0c0ba21d3883e5",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "c47b1306cc9486e10245cba8eb3cfc7a56701e24ee735c66e65e02510b4bb19f",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "29f9c89950dffcd91d6f3636bd6d6c921f6eceaab4cb0873da44859cf423af33",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "LeanSuperorthogonality/Auto/CDW.lean": "dd04270f206f29dfd899b81b9608b3c2ce776853df2ae8a54ba1a3766981ef57",
+        "LeanSuperorthogonality/Auto/Context.lean": "49f92a833fbbb120a358a4a0adc215acca51a2a094fedece30607763cbc0d48d",
+        "LeanSuperorthogonality/Auto/Inputs.lean": "7d077dcc80165f723e50c16fec3c4b63ff0da87a4d5daa95aa9a563ad39345c0"
+      },
+      "layer1_rule_counts": {},
+      "lean_sha256": "f86eeeeb949df993bfc65f868552c56a76320353426609e53042106b28fb0375",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "59ddfcd78c4f25a1256e9c8fcc77b34ac4206a4901fe7740236bb3a109250ee0",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "c47b1306cc9486e10245cba8eb3cfc7a56701e24ee735c66e65e02510b4bb19f",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Auto.character_sine",
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "29f9c89950dffcd91d6f3636bd6d6c921f6eceaab4cb0873da44859cf423af33",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [
+        "Auto.character_sine"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "LeanSuperorthogonality/Auto/CDW.lean": "abc7c5ad75aae6501080c67c8f33d21b99f0a337bdbaf2b2241c17578d37c5f7",
+        "LeanSuperorthogonality/Auto/Context.lean": "49f92a833fbbb120a358a4a0adc215acca51a2a094fedece30607763cbc0d48d",
+        "LeanSuperorthogonality/Auto/Inputs.lean": "b2a46d7bde042e1aafa89b07a458d44b3619394281e1f1072022e391c3e82d96"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "51d48638390fcc54811e5d1d3d2d04dff72c4694efa975a34d75b9f8099b2ac6",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "LeanSuperorthogonality/Auto/Inputs.lean",
+          "Auto.character_sine",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "LeanSuperorthogonality/Auto/Inputs.lean",
+          "Auto.character_sine",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "201d3041aa1dd025eef4d2ecfe99b0f0ce63f55b3d1ef97d14fe71ff31a91de5",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "c47b1306cc9486e10245cba8eb3cfc7a56701e24ee735c66e65e02510b4bb19f",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Auto.character_sine",
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "db4d037003cfb99b2f971dbaff7ebdb3752e620079566e25bd1a0c45fa929437",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [
+        "Auto.character_sine"
+      ],
+      "file_gate_hard": true,
+      "files": {
+        "LeanSuperorthogonality/Auto/CDW.lean": "abc7c5ad75aae6501080c67c8f33d21b99f0a337bdbaf2b2241c17578d37c5f7",
+        "LeanSuperorthogonality/Auto/Context.lean": "49f92a833fbbb120a358a4a0adc215acca51a2a094fedece30607763cbc0d48d",
+        "LeanSuperorthogonality/Auto/Inputs.lean": "b2a46d7bde042e1aafa89b07a458d44b3619394281e1f1072022e391c3e82d96"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "51d48638390fcc54811e5d1d3d2d04dff72c4694efa975a34d75b9f8099b2ac6",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S0",
+          "LeanSuperorthogonality/Auto/Inputs.lean",
+          "Auto.character_sine",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "outcome": "TRUST_BLOCK",
+      "review_flags": [
+        [
+          "S0",
+          "LeanSuperorthogonality/Auto/Inputs.lean",
+          "Auto.character_sine",
+          "Review trust-sensitive token axiom"
+        ]
+      ],
+      "root_body_sha256": "201d3041aa1dd025eef4d2ecfe99b0f0ce63f55b3d1ef97d14fe71ff31a91de5",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "c47b1306cc9486e10245cba8eb3cfc7a56701e24ee735c66e65e02510b4bb19f",
+      "version": "V4"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "decision": "explicit_partial_coloring_data",
+    "decl": "Problem6.PartialColoring",
+    "line": 40,
+    "line_sha256": "aeb7d473b390d8e99a42b6dabd28a7af836376e21621131f5c7e43023d9282b3",
+    "message": "Only possibly degenerate constructions found for hypothesis Problem6.PartialColoring",
+    "path": "FirstProof/FirstProof6/Auxiliary/ColoringFramework.lean",
+    "reference": "README.md#L18-L38",
+    "rule": "S1",
+    "severity": "warning"
+  }
+]

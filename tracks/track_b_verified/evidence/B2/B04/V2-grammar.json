@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "With a positive number of colours some colour class contains at least the average number of coloured vertices. We establish the partition identity for the sizes of the colour classes, which one could also postulate separately.",
+    "roots": [
+      "Problem6.largest_color_class_bound"
+    ],
+    "scope": "full",
+    "sha256": "b96bc4be2c1deb5959ff8e321b211789f3c71d5133a2d5bdc0d06895db05c504"
+  }
+]

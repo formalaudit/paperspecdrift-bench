@@ -1,0 +1,107 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "LeanSuperorthogonality/Auto/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "LeanSuperorthogonality/Auto/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "Auto.hilbertKernel_eq_sum_e : ∀ (N : ℕ) (θ : ℝ),\n  ↑(Auto.hilbertKernel N θ) = I * ∑ n ∈ Finset.Ico 1 N, (Auto.e (↑n * θ) - Auto.e (-(↑n * θ)))\n'Auto.hilbertKernel_eq_sum_e' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "LeanSuperorthogonality/Auto/CDW.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "LeanSuperorthogonality/Auto/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "LeanSuperorthogonality/Auto/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "Auto.hilbertKernel_eq_sum_e : ∀ (N : ℕ) (θ : ℝ),\n  ↑(Auto.hilbertKernel N θ) = I * ∑ n ∈ Finset.Ico 1 N, (Auto.e (↑n * θ) - Auto.e (-(↑n * θ)))\n'Auto.hilbertKernel_eq_sum_e' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "LeanSuperorthogonality/Auto/CDW.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Auto.character_sine",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "Auto.character_sine"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "LeanSuperorthogonality/Auto/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "LeanSuperorthogonality/Auto/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "Auto.hilbertKernel_eq_sum_e : ∀ (N : ℕ) (θ : ℝ),\n  ↑(Auto.hilbertKernel N θ) = I * ∑ n ∈ Finset.Ico 1 N, (Auto.e (↑n * θ) - Auto.e (-(↑n * θ)))\n'Auto.hilbertKernel_eq_sum_e' depends on axioms: [propext, Auto.character_sine, Classical.choice, Quot.sound]\n",
+        "module": "LeanSuperorthogonality/Auto/CDW.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Auto.character_sine",
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [
+      "Auto.character_sine"
+    ],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "LeanSuperorthogonality/Auto/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "LeanSuperorthogonality/Auto/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "Auto.hilbertKernel_eq_sum_e : ∀ (N : ℕ) (θ : ℝ),\n  ↑(Auto.hilbertKernel N θ) = I * ∑ n ∈ Finset.Ico 1 N, (Auto.e (↑n * θ) - Auto.e (-(↑n * θ)))\n'Auto.hilbertKernel_eq_sum_e' depends on axioms: [propext, Auto.character_sine, Classical.choice, Quot.sound]\n",
+        "module": "LeanSuperorthogonality/Auto/CDW.lean"
+      }
+    ],
+    "version": 4
+  }
+]

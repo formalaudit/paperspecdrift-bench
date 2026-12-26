@@ -1,0 +1,24 @@
+[
+  {
+    "decision": "stated_measurability_projection",
+    "decl": "Superorthogonal.Auto.typeIV_restrict_finset",
+    "line": 936,
+    "line_sha256": "38b27b8f6b819396bb6414250fa9767bb26557683f759807811cad8f51268457",
+    "message": "Proof uses hypothesis projection hf.measurable",
+    "path": "LeanSuperorthogonality/Auto/MainTheorem.lean",
+    "reference": "README.md#L4-L15",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "stated_orthogonality_input",
+    "decl": "Superorthogonal.TypeIVSuperorthogonal",
+    "line": 42,
+    "line_sha256": "5e85d4fd1486513c9113d315c1f717f8f71b1bc6441b7eae8788509fdcf6726f",
+    "message": "No explicit construction found for hypothesis Superorthogonal.TypeIVSuperorthogonal",
+    "path": "LeanSuperorthogonality/Defs.lean",
+    "reference": "README.md#L4-L15",
+    "rule": "S1",
+    "severity": "warning"
+  }
+]

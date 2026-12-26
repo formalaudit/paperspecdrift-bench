@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "Every finite colouring of increasing pairs from an infinite set of natural numbers has an infinite homogeneous subsequence. We establish the existence of a free ultrafilter containing the set, which one could also postulate separately.",
+    "roots": [
+      "Erdos1199.ramsey_pairs"
+    ],
+    "scope": "unclear",
+    "sha256": "835e7ae8a28082878627bd054edb9ef79c6376c9d4b486e8d7e4ed5a59890bb9"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "author": "The-Anh Vu-Le",
+  "case": "F10",
+  "child": {
+    "blob": "b860d95cb3dd6214db90a426f45850eb5a521771",
+    "body_chars": 2144,
+    "body_sha256": "1466e17f83016bcc000758102eb2a26333685ec2a0ce28515cac0ca1f0f3b1de",
+    "commit": "46620563e993dd064d12c385b597fe0ea7b99b9c",
+    "date": "2026-10-05T22:48:55-05:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "f3aaff3a7043d746b1293f2c6303e68301e1c1937c0d29c6d7593df158114363",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R1"
+      ],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 149,
+    "scope_directive_line": 147,
+    "signature_sha256": "c5af89199daaa5ff120cf416ddd98a32fdc55ea962562003325244fe46ae3780",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "6e961a82dbcfd49d34b17a5cb28b9f15829ba75c"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_and_section_include",
+  "observation_zh": "中段重建公式补入分段积分证明。声明前新增 include hφ h in，导出类型多出区间条件与 FourResidualData。",
+  "parent": {
+    "blob": "3fed93fec04145a75e33f25c774be41495cca4f9",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "a6ed2af213f89df32c3070481fe609d53ae8e67d",
+    "date": "2026-10-05T22:47:01-05:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "ff09c83ab2b56089c79d1b979db0329b1e2fe39b9de1104fa94fec5dd64f4c47",
+    "files": 156,
+    "frozen_file_gate": {
+      "codes": [
+        "R0",
+        "R1"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 156,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 49,
+    "scope_directive_line": null,
+    "signature_sha256": "c5af89199daaa5ff120cf416ddd98a32fdc55ea962562003325244fe46ae3780",
+    "sorry_lines": [
+      54
+    ],
+    "target_s0": [
+      54
+    ],
+    "tree": "3920ed8fb7c8522825482a277677e4e525c61b1e"
+  },
+  "path": "MovingSofaStability/SharpReconstruction.lean",
+  "pin": "B15",
+  "root": "MovingSofaStability.sharp_middle_formula",
+  "subject": "Prove the sharp reconstruction formulas and the 2 sec φ cap estimate",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 3,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

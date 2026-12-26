@@ -1,0 +1,40 @@
+{
+  "core_diagnostics": 0,
+  "core_files": 217,
+  "core_hard": 0,
+  "core_headlines": 49,
+  "core_reviews": 0,
+  "core_s0_errors": 0,
+  "declarations": 1633,
+  "default_coverage": false,
+  "default_oversize": 0,
+  "diagnostics": 0,
+  "direct_mathlib": 17,
+  "direct_placeholder_files": 0,
+  "direct_placeholder_occurrences": 0,
+  "distinct_blobs": 217,
+  "files": 217,
+  "findings": {
+    "S0.note": 31
+  },
+  "gate_fp": 0,
+  "headlines": 49,
+  "lines": 31517,
+  "named_natural_root": "Erdos1199.ramsey_pairs",
+  "natural_flags": {},
+  "negative": 217,
+  "raw_token_hits": {
+    "axioms": 1,
+    "partial": 9
+  },
+  "review_files": 0,
+  "s012": {
+    "bound_or_normalization_review_only": 23,
+    "subtraction_totality_review_only": 8
+  },
+  "s0_fp": 0,
+  "self_diff": {
+    "still_conditional": 35,
+    "unchanged": 32
+  }
+}

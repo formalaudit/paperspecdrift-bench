@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "A union of sets smaller than an infinite cardinal stays smaller when the index size is below its cofinality. We prove the strict bound on the index size by the cardinal itself, which one could also posit separately.",
+    "roots": [
+      "Erdos593.small_union"
+    ],
+    "scope": "full",
+    "sha256": "1de264a930517eaf518304247c8473d7f7af774e6e9d7a227b9a60e9067c6773"
+  }
+]

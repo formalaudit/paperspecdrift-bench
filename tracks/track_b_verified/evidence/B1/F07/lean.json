@@ -1,0 +1,528 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Analysis.Convex.Basic",
+      "MeasureTheory.Integral.IntervalIntegral.Basic",
+      "MeasureTheory.Measure.Lebesgue.Basic",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FieldSimp",
+      "Tactic.Ring"
+    ],
+    "output": "<stdin>:80:8: warning: declaration uses `sorry`\n@MovingSofaStability.tangent_arcSquare_eq_energy : ∀ {a b T : ℝ},\n  a < b →\n    T - π < a →\n      b ≤ T →\n        ∀ (K₀ K₁ : ConvexBodySet),\n          MovingSofaStability.arcSquare a b\n              (MovingSofaStability.tangentResidual T (MovingSofaStability.capDifference ↑K₀ ↑K₁)\n                (MovingSofaStability.capDifferenceDeriv ↑K₀ ↑K₁)) =\n            2 * MovingSofaStability.displacementEnergy a b (fun K => tangentParam (↑K) T) K₀ K₁\n'MovingSofaStability.tangent_arcSquare_eq_energy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          40
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d1fbdd915f5f7440ea0569d4e47e0d034581b6652bf90769f36639c234178e0d"
+      },
+      {
+        "lines": [
+          43,
+          43
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "00f8abeb615cc32cb991df49d7039b856b4f0fa5f4890b87436760621c7c3308"
+      },
+      {
+        "lines": [
+          46,
+          46
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "2a514e20db94dc7a2d7d4ba03c135480d0ca6ac534ab5088d9c513ca8e5311fe"
+      },
+      {
+        "lines": [
+          57,
+          57
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d11c858a7682ea45fbcb1a949153fcc97922c2285358cdd664a23ef8464c81d2"
+      },
+      {
+        "lines": [
+          100,
+          101
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "1f7b22537951218a7235605f931084ee29830c23bce98a75f9013a71cc008114"
+      },
+      {
+        "lines": [
+          106,
+          107
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d330b84ed1e51141f28719e41fc1f414c4bf1a75f18d88a799f9970074489640"
+      },
+      {
+        "lines": [
+          112,
+          113
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "822026f823d589c8c6d6103a950236f4d32593a805b0fc5811dfcb76184674a1"
+      },
+      {
+        "lines": [
+          148,
+          152
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "68452d3a571066006f733e8ca02e41de8abcaaa5f6aa097a9190c332cfb6413d"
+      },
+      {
+        "lines": [
+          49,
+          49
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "75096b4981f9a7e07681bb81540c0d9ecf9a24f94a8a7a77916c459398266bdc"
+      },
+      {
+        "lines": [
+          52,
+          52
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "7081dfe489bcadd068bf10ab7d5dbf98b2e3f2e2b427d806c1e6f299f5d452a1"
+      },
+      {
+        "lines": [
+          55,
+          55
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "d6c25d6aa1d46928bd9c41dd31008c69a99e28edb4131baef793e967a1a0ac91"
+      },
+      {
+        "lines": [
+          64,
+          64
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "02e0a7a1f050548ad13b63deaad20609d6663085948a5b1f09543b5221fc6a05"
+      },
+      {
+        "lines": [
+          68,
+          69
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "1a61b278cc8a4598e437c3e5c1139fb0a41cd162651600c35fa3397168ac572d"
+      },
+      {
+        "lines": [
+          73,
+          74
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "8e8f0e2fe9d9b26073e9536e9ddafc87dd9dcf14815a088a6843a076342fa7bb"
+      },
+      {
+        "lines": [
+          78,
+          79
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "aa89fb66949684b04226045b72675ae474cfe42b13f78b3aa14a89cfe33c4795"
+      },
+      {
+        "lines": [
+          200,
+          200
+        ],
+        "path": "MovingSofaOptimality/Convex/ConvexDomain.lean",
+        "sha256": "6540ad4613baaced2b5cdea28a382ed80def98c6e904bcdf9709272806884e0a"
+      },
+      {
+        "lines": [
+          112,
+          113
+        ],
+        "path": "MovingSofaOptimality/Optimality/Concavity.lean",
+        "sha256": "3166bb95c7efe321683f939094d44e6c0074dba32d5eec37c93376a9d0b25c84"
+      },
+      {
+        "lines": [
+          276,
+          276
+        ],
+        "path": "MovingSofaOptimality/Optimality/Variation.lean",
+        "sha256": "dd8364badc28ed459adcb7fbf1e0f45218d2ef179477352d213b8aece75886a0"
+      },
+      {
+        "lines": [
+          33,
+          40
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "6be8673061dfb8c0a08cf7a090bb0e0c920a1dd3824f82641b9eb306b905b671"
+      },
+      {
+        "lines": [
+          279,
+          280
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "1b200b70209ed5ad1799210ab6a76f36c676d20e8d358f7a971b282c8dfcb3f2"
+      },
+      {
+        "lines": [
+          455,
+          461
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "ee7f1cb58b58a323578dfc7ace14c02a720314e15321de66573828a16925b4d4"
+      },
+      {
+        "lines": [
+          25,
+          35
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "d53a4667457eccf49bf784cdf344c694524f1967246d36597d8c7fce72c4c609"
+      },
+      {
+        "lines": [
+          49,
+          53
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "aa6aa07fdfeac470c03eeb942a09ab41947cc313dbbbece90f9ae2d116278d5a"
+      },
+      {
+        "lines": [
+          62,
+          64
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "f4ba87fabd13752a57cc6803c91cdf140bbc41ad26725831dfb662c55eebc116"
+      },
+      {
+        "lines": [
+          72,
+          82
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "87c733ed4b241819cb51d946016b0bd9179215f702eea43c6df5e9bfd5bd91ef"
+      },
+      {
+        "lines": [
+          92,
+          98
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "6813a6db7de05022ed05cd6cf4a6e13e74429711dc60a09850fdea217eb5f3d5"
+      },
+      {
+        "lines": [
+          47,
+          50
+        ],
+        "path": "MovingSofaStability/MamikonEnergy.lean",
+        "sha256": "8d2c63d87fc05bc2ce6c55a8edb421749bcf10cca84501aa2698f0c2d3f80c33"
+      },
+      {
+        "lines": [
+          22,
+          22
+        ],
+        "path": "MovingSofaStability/ResidualMass.lean",
+        "sha256": "6241010a2c8e480caade8c3c9af8700d02f523fe47ff80cb367bd8e843c19d0b"
+      },
+      {
+        "lines": [
+          43,
+          48
+        ],
+        "path": "MovingSofaStability/ResidualIntegrability.lean",
+        "sha256": "0de443edc829338a7a32e466669dfa28843618c9e0f0cf902a35d2ce7ddc814f"
+      },
+      {
+        "lines": [
+          57,
+          80
+        ],
+        "path": "MovingSofaStability/CapCoercivity.lean",
+        "sha256": "f354b0ef7c0cf3193cc65bbcd8d4678431c41c208eacb465eeea23b8031ceebb"
+      }
+    ],
+    "source_sha256": "6fd31b2b518559764c669ba59f9f6adfd771dfbdce35afb9b752c951bc3bc79a"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Analysis.Convex.Basic",
+      "MeasureTheory.Integral.IntervalIntegral.Basic",
+      "MeasureTheory.Measure.Lebesgue.Basic",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FieldSimp",
+      "Tactic.Ring"
+    ],
+    "output": "<stdin>:80:8: warning: declaration uses `sorry`\n<stdin>:112:8: warning: declaration uses `sorry`\n@MovingSofaStability.tangent_arcSquare_eq_energy : ∀ {a b T : ℝ},\n  a < b →\n    T - π < a →\n      b ≤ T →\n        ∀ (K₀ K₁ : ConvexBodySet),\n          MovingSofaStability.arcSquare a b\n              (MovingSofaStability.tangentResidual T (MovingSofaStability.capDifference ↑K₀ ↑K₁)\n                (MovingSofaStability.capDifferenceDeriv ↑K₀ ↑K₁)) =\n            2 * MovingSofaStability.displacementEnergy a b (fun K => tangentParam (↑K) T) K₀ K₁\n'MovingSofaStability.tangent_arcSquare_eq_energy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          40
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d1fbdd915f5f7440ea0569d4e47e0d034581b6652bf90769f36639c234178e0d"
+      },
+      {
+        "lines": [
+          43,
+          43
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "00f8abeb615cc32cb991df49d7039b856b4f0fa5f4890b87436760621c7c3308"
+      },
+      {
+        "lines": [
+          46,
+          46
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "2a514e20db94dc7a2d7d4ba03c135480d0ca6ac534ab5088d9c513ca8e5311fe"
+      },
+      {
+        "lines": [
+          57,
+          57
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d11c858a7682ea45fbcb1a949153fcc97922c2285358cdd664a23ef8464c81d2"
+      },
+      {
+        "lines": [
+          100,
+          101
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "1f7b22537951218a7235605f931084ee29830c23bce98a75f9013a71cc008114"
+      },
+      {
+        "lines": [
+          106,
+          107
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "d330b84ed1e51141f28719e41fc1f414c4bf1a75f18d88a799f9970074489640"
+      },
+      {
+        "lines": [
+          112,
+          113
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "822026f823d589c8c6d6103a950236f4d32593a805b0fc5811dfcb76184674a1"
+      },
+      {
+        "lines": [
+          148,
+          152
+        ],
+        "path": "MovingSofaOptimality/Basic/Plane.lean",
+        "sha256": "68452d3a571066006f733e8ca02e41de8abcaaa5f6aa097a9190c332cfb6413d"
+      },
+      {
+        "lines": [
+          49,
+          49
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "75096b4981f9a7e07681bb81540c0d9ecf9a24f94a8a7a77916c459398266bdc"
+      },
+      {
+        "lines": [
+          52,
+          52
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "7081dfe489bcadd068bf10ab7d5dbf98b2e3f2e2b427d806c1e6f299f5d452a1"
+      },
+      {
+        "lines": [
+          55,
+          55
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "d6c25d6aa1d46928bd9c41dd31008c69a99e28edb4131baef793e967a1a0ac91"
+      },
+      {
+        "lines": [
+          64,
+          64
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "02e0a7a1f050548ad13b63deaad20609d6663085948a5b1f09543b5221fc6a05"
+      },
+      {
+        "lines": [
+          68,
+          69
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "1a61b278cc8a4598e437c3e5c1139fb0a41cd162651600c35fa3397168ac572d"
+      },
+      {
+        "lines": [
+          73,
+          74
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "8e8f0e2fe9d9b26073e9536e9ddafc87dd9dcf14815a088a6843a076342fa7bb"
+      },
+      {
+        "lines": [
+          78,
+          79
+        ],
+        "path": "MovingSofaOptimality/Basic/ConvexBody.lean",
+        "sha256": "aa89fb66949684b04226045b72675ae474cfe42b13f78b3aa14a89cfe33c4795"
+      },
+      {
+        "lines": [
+          200,
+          200
+        ],
+        "path": "MovingSofaOptimality/Convex/ConvexDomain.lean",
+        "sha256": "6540ad4613baaced2b5cdea28a382ed80def98c6e904bcdf9709272806884e0a"
+      },
+      {
+        "lines": [
+          112,
+          113
+        ],
+        "path": "MovingSofaOptimality/Optimality/Concavity.lean",
+        "sha256": "3166bb95c7efe321683f939094d44e6c0074dba32d5eec37c93376a9d0b25c84"
+      },
+      {
+        "lines": [
+          276,
+          276
+        ],
+        "path": "MovingSofaOptimality/Optimality/Variation.lean",
+        "sha256": "dd8364badc28ed459adcb7fbf1e0f45218d2ef179477352d213b8aece75886a0"
+      },
+      {
+        "lines": [
+          33,
+          40
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "6be8673061dfb8c0a08cf7a090bb0e0c920a1dd3824f82641b9eb306b905b671"
+      },
+      {
+        "lines": [
+          279,
+          280
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "1b200b70209ed5ad1799210ab6a76f36c676d20e8d358f7a971b282c8dfcb3f2"
+      },
+      {
+        "lines": [
+          455,
+          461
+        ],
+        "path": "MovingSofaUniqueness/Rigidity.lean",
+        "sha256": "ee7f1cb58b58a323578dfc7ace14c02a720314e15321de66573828a16925b4d4"
+      },
+      {
+        "lines": [
+          25,
+          35
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "d53a4667457eccf49bf784cdf344c694524f1967246d36597d8c7fce72c4c609"
+      },
+      {
+        "lines": [
+          49,
+          53
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "aa6aa07fdfeac470c03eeb942a09ab41947cc313dbbbece90f9ae2d116278d5a"
+      },
+      {
+        "lines": [
+          62,
+          64
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "f4ba87fabd13752a57cc6803c91cdf140bbc41ad26725831dfb662c55eebc116"
+      },
+      {
+        "lines": [
+          72,
+          82
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "87c733ed4b241819cb51d946016b0bd9179215f702eea43c6df5e9bfd5bd91ef"
+      },
+      {
+        "lines": [
+          92,
+          98
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "6813a6db7de05022ed05cd6cf4a6e13e74429711dc60a09850fdea217eb5f3d5"
+      },
+      {
+        "lines": [
+          47,
+          50
+        ],
+        "path": "MovingSofaStability/MamikonEnergy.lean",
+        "sha256": "8d2c63d87fc05bc2ce6c55a8edb421749bcf10cca84501aa2698f0c2d3f80c33"
+      },
+      {
+        "lines": [
+          22,
+          22
+        ],
+        "path": "MovingSofaStability/ResidualMass.lean",
+        "sha256": "6241010a2c8e480caade8c3c9af8700d02f523fe47ff80cb367bd8e843c19d0b"
+      },
+      {
+        "lines": [
+          43,
+          48
+        ],
+        "path": "MovingSofaStability/ResidualIntegrability.lean",
+        "sha256": "0de443edc829338a7a32e466669dfa28843618c9e0f0cf902a35d2ce7ddc814f"
+      },
+      {
+        "lines": [
+          57,
+          62
+        ],
+        "path": "MovingSofaStability/CapCoercivity.lean",
+        "sha256": "3474102d9d88767ef94e059d54886e7085e6f6329783769a8e053a6af65f6c53"
+      }
+    ],
+    "source_sha256": "7495895a6bd3c96295affd2cd77cc5fec094e945e6e87e5789e41c4ebd96d6f1"
+  }
+}

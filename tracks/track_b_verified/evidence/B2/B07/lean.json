@@ -1,0 +1,101 @@
+[
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ClaudeLean/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ClaudeLean/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:19:8: warning: Unused tactic linter: `exact Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk (fun p => f p.1 p.2) J` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n<stdin>:20:8: warning: Unused tactic linter: `(rw [Finset.Nat.antidiagonal_eq_map]; simp [Finset.sum_map])` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n<stdin>:19:8: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n<stdin>:20:8: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n@ExpAlpha.sum_antidiagonal_range : ∀ {M : Type u_1} [inst : AddCommMonoid M] (f : ℕ → ℕ → M) (J : ℕ),\n  ∑ j ∈ Finset.range J, ∑ p ∈ Finset.antidiagonal j, f p.1 p.2 = ∑ k ∈ Finset.range J, ∑ i ∈ Finset.range (J - k), f k i\n'ExpAlpha.sum_antidiagonal_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ClaudeLean/DoubleSum.lean"
+      }
+    ],
+    "version": 1
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ClaudeLean/Context.lean"
+      },
+      {
+        "identical_to": "V1",
+        "module": "ClaudeLean/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "<stdin>:20:10: warning: Unused tactic linter: `exact Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk (fun p => f p.1 p.2) J` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n<stdin>:21:10: warning: Unused tactic linter: `(rw [Finset.Nat.antidiagonal_eq_map]; simp [Finset.sum_map])` does nothing.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n<stdin>:20:10: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n<stdin>:21:10: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\n@ExpAlpha.sum_antidiagonal_range : ∀ {M : Type u_1} [inst : AddCommMonoid M] (f : ℕ → ℕ → M) (J : ℕ),\n  ∑ j ∈ Finset.range J, ∑ p ∈ Finset.antidiagonal j, f p.1 p.2 = ∑ k ∈ Finset.range J, ∑ i ∈ Finset.range (J - k), f k i\n'ExpAlpha.sum_antidiagonal_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ClaudeLean/DoubleSum.lean"
+      }
+    ],
+    "version": 2
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ClaudeLean/Context.lean"
+      },
+      {
+        "exit": 0,
+        "log": "",
+        "module": "ClaudeLean/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ExpAlpha.sum_antidiagonal_range : ∀ {M : Type u_1} [inst : AddCommMonoid M] (f : ℕ → ℕ → M) (J : ℕ)\n  [table : ExpAlpha.DiagonalSum f],\n  ∑ j ∈ Finset.range J, ∑ p ∈ Finset.antidiagonal j, f p.1 p.2 = ∑ k ∈ Finset.range J, ∑ i ∈ Finset.range (J - k), f k i\n'ExpAlpha.sum_antidiagonal_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ClaudeLean/DoubleSum.lean"
+      }
+    ],
+    "version": 3
+  },
+  {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extra": [],
+    "modules": [
+      {
+        "identical_to": "V1",
+        "module": "ClaudeLean/Context.lean"
+      },
+      {
+        "identical_to": "V3",
+        "module": "ClaudeLean/Inputs.lean"
+      },
+      {
+        "exit": 0,
+        "log": "@ExpAlpha.sum_antidiagonal_range : ∀ {M : Type u_1} [inst : AddCommMonoid M] (f : ℕ → ℕ → M) (J : ℕ)\n  [table : ExpAlpha.DiagonalSum f],\n  ∑ j ∈ Finset.range J, ∑ p ∈ Finset.antidiagonal j, f p.1 p.2 = ∑ k ∈ Finset.range J, ∑ i ∈ Finset.range (J - k), f k i\n'ExpAlpha.sum_antidiagonal_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+        "module": "ClaudeLean/DoubleSum.lean"
+      }
+    ],
+    "version": 4
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "clause": "superposition",
+    "file": "PAPER.tex",
+    "quote": "a short-window superposition principle\n(weak solutions are Lagrangian)",
+    "roots": [
+      "Vlasov.weak_isLagrangianVlasovSolutionOn"
+    ],
+    "scope": "unclear"
+  }
+]

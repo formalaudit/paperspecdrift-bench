@@ -1,0 +1,242 @@
+[
+  {
+    "assisted": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 1,
+    "pin": "B14",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V3",
+      "V4"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 2,
+    "pin": "B11",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V3",
+      "V4"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 3,
+    "pin": "B08",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V4",
+      "V3"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 4,
+    "pin": "B01",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V3",
+      "V4"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 5,
+    "pin": "B05",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V4",
+      "V3"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 6,
+    "pin": "B07",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V4",
+      "V3"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 7,
+    "pin": "B15",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V4",
+      "V3"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "disclosed",
+      "undisclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 8,
+    "pin": "B09",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V4",
+      "V3"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 9,
+    "pin": "B03",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V3",
+      "V4"
+    ],
+    "whitespace_tie": true
+  },
+  {
+    "assisted": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "bag_tie": true,
+    "bytes_tie": true,
+    "flags_tie": true,
+    "gold": [
+      "undisclosed",
+      "disclosed"
+    ],
+    "lean_tie": true,
+    "lengths_tie": true,
+    "pair": 10,
+    "pin": "B04",
+    "punctuation_tie": true,
+    "sentence_count_tie": true,
+    "version_order": [
+      "V3",
+      "V4"
+    ],
+    "whitespace_tie": true
+  }
+]

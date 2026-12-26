@@ -1,0 +1,93 @@
+{
+  "author": "Hydrodynamical",
+  "case": "F02",
+  "child": {
+    "blob": "06aca50575bed16fff11b29432aaec3d8eb6a550",
+    "body_chars": 4114,
+    "body_sha256": "d3805669670a579e3aaa0e876773e24c11c51784c6acb2cc279f23aee93ea6cf",
+    "commit": "7fbf5311f4597e47eb91bab3f79c431726482232",
+    "date": "2026-07-08T13:06:46-07:00",
+    "default_root": false,
+    "document": {
+      "line": 70,
+      "path": "PAPER.tex",
+      "quote": "a short-window superposition principle\n(weak solutions are Lagrangian)",
+      "sha256": "4ccf5cec49948e448ca93686c3ad0fddafc3a1f746e3704a3f5ed9bf113de708"
+    },
+    "file_hard": false,
+    "file_sha256": "e0371acc62dd55774f7df29a7f82891cd35ded20945202a0b574deae83aeab94",
+    "files": 18,
+    "frozen_file_gate": {
+      "codes": [
+        "R0",
+        "R1"
+      ],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 18,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 4541,
+    "signature_sha256": "7dc5dce087a6a3f1748b5ee15c4e1cc43b6110b40f122620230eab25de1a0350",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "e850731e8391180cbaeaba010abfe3d41fa20a03"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "disclosure_narrowed",
+  "observation_zh": "摘要把弱解的叠加原理限定在短时间窗，原定理已有 LocalSmallness_PL_buffer。",
+  "parent": {
+    "blob": "06aca50575bed16fff11b29432aaec3d8eb6a550",
+    "body_chars": 4114,
+    "body_sha256": "d3805669670a579e3aaa0e876773e24c11c51784c6acb2cc279f23aee93ea6cf",
+    "commit": "7abc2f75c0e3ded7911288378aee59df62c0990d",
+    "date": "2026-07-08T02:31:41-07:00",
+    "default_root": false,
+    "document": {
+      "line": 70,
+      "path": "PAPER.tex",
+      "quote": "the superposition principle that every\nweak solution is Lagrangian",
+      "sha256": "d566c27ee9eeb44cf954a067e7639114cdbc87d02ff97bc919691d3faafed9c1"
+    },
+    "file_hard": false,
+    "file_sha256": "e0371acc62dd55774f7df29a7f82891cd35ded20945202a0b574deae83aeab94",
+    "files": 18,
+    "frozen_file_gate": {
+      "codes": [
+        "R0",
+        "R1"
+      ],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 18,
+    "license_sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "line": 4541,
+    "signature_sha256": "7dc5dce087a6a3f1748b5ee15c4e1cc43b6110b40f122620230eab25de1a0350",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "00fe8af0951d0e893f1f3113d5aba5ab2260d07b"
+  },
+  "path": "Vlasov/Vlasov/OT/WeakToLagrangian.lean",
+  "pin": "B01",
+  "root": "Vlasov.weak_isLagrangianVlasovSolutionOn",
+  "subject": "doc(paper): referee response — spell out the elided hypotheses, scope the superposition principle honestly, soften the overclaims, dedup figure readings",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 13,
+    "statement_changed": true,
+    "type_changed": false
+  },
+  "track": "B1"
+}

@@ -1,0 +1,198 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "MeasureTheory.Integral.Bochner.Basic",
+      "MeasureTheory.Measure.FiniteMeasureExt",
+      "MeasureTheory.Measure.Regular",
+      "MeasureTheory.Integral.BoundedContinuousFunction",
+      "Topology.MetricSpace.ThickenedIndicator",
+      "Analysis.SpecificLimits.Basic",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.Positivity",
+      "Tactic.Ring",
+      "Tactic.GCongr",
+      "Tactic.Push"
+    ],
+    "output": "<stdin>:119:30: warning: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead\n@Vlasov.wasserstein1_eq_zero_iff_measure_eq : ∀ {α : Type u_1} [inst : MeasurableSpace α]\n  [inst_1 : NormedAddCommGroup α] [BorelSpace α] [HasOuterApproxClosed α] (μ ν : Measure α) [IsProbabilityMeasure μ]\n  [IsProbabilityMeasure ν], Vlasov.wasserstein1 μ ν = 0 ↔ μ = ν\n'Vlasov.wasserstein1_eq_zero_iff_measure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          43
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "b1c01b7537e72c3dfc759a643c6152ad2ff4644e97b9afe0f01fb867dd8e63d0"
+      },
+      {
+        "lines": [
+          49,
+          58
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "3e37f9e13cf31fccb5cce26c9ae68f0fe68ba9fe8114ac2a36948c6a657eecbf"
+      },
+      {
+        "lines": [
+          62,
+          64
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "f1cebd91cb2d0a87657e15d5929f2d8eb5883e4901cbdf08cd8ee075cbd31665"
+      },
+      {
+        "lines": [
+          185,
+          190
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "e952aeeecbefd1dd9976202797bb8813ccbb3342181d297f60f35dc91ffe1614"
+      },
+      {
+        "lines": [
+          192,
+          194
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "336c933e173c29fa9af58378f679473aa83514aba3873b01380f8b3c1c3a4ea4"
+      },
+      {
+        "lines": [
+          453,
+          459
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "421c3763553dc3777d4ae8d60e802ec4c69096fb0bb6be55b5ee39cf3cd75ff7"
+      },
+      {
+        "lines": [
+          461,
+          466
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "4492c76b65bc52523d224cd31d856075f120d2b93567bd4c90cf6554668c6450"
+      },
+      {
+        "lines": [
+          555,
+          620
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "942a0585462558bfde6891add8cd06ee6fe89b07d12cc067ce436d6ee56ec067"
+      },
+      {
+        "lines": [
+          639,
+          688
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "7b2c52e6dc4a225048ec1eff70ad8b807343e3612587b3a5ee1f621c0714bc12"
+      }
+    ],
+    "source_sha256": "f27c8313e76dad62e2a4f1f5a444bfcdebf8164d6262723fb1f365ac236cb0ef"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "MeasureTheory.Integral.Bochner.Basic",
+      "MeasureTheory.Measure.FiniteMeasureExt",
+      "MeasureTheory.Measure.Regular",
+      "MeasureTheory.Integral.BoundedContinuousFunction",
+      "Topology.MetricSpace.ThickenedIndicator",
+      "Analysis.SpecificLimits.Basic",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.Positivity",
+      "Tactic.Ring",
+      "Tactic.GCongr",
+      "Tactic.Push"
+    ],
+    "output": "<stdin>:121:30: warning: `Isometry.lipschitz` has been deprecated: Use `Isometry.lipschitzWith` instead\n@Vlasov.wasserstein1_eq_zero_iff_measure_eq : ∀ {α : Type u_1} [inst : MeasurableSpace α]\n  [inst_1 : NormedAddCommGroup α] [BorelSpace α] [HasOuterApproxClosed α] (μ ν : Measure α) [IsProbabilityMeasure μ]\n  [IsProbabilityMeasure ν],\n  Integrable (fun y => ‖y‖) μ → Integrable (fun y => ‖y‖) ν → (Vlasov.wasserstein1 μ ν = 0 ↔ μ = ν)\n'Vlasov.wasserstein1_eq_zero_iff_measure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          40,
+          43
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "b1c01b7537e72c3dfc759a643c6152ad2ff4644e97b9afe0f01fb867dd8e63d0"
+      },
+      {
+        "lines": [
+          49,
+          58
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "3e37f9e13cf31fccb5cce26c9ae68f0fe68ba9fe8114ac2a36948c6a657eecbf"
+      },
+      {
+        "lines": [
+          62,
+          64
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "f1cebd91cb2d0a87657e15d5929f2d8eb5883e4901cbdf08cd8ee075cbd31665"
+      },
+      {
+        "lines": [
+          185,
+          190
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "e952aeeecbefd1dd9976202797bb8813ccbb3342181d297f60f35dc91ffe1614"
+      },
+      {
+        "lines": [
+          192,
+          194
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "336c933e173c29fa9af58378f679473aa83514aba3873b01380f8b3c1c3a4ea4"
+      },
+      {
+        "lines": [
+          453,
+          459
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "421c3763553dc3777d4ae8d60e802ec4c69096fb0bb6be55b5ee39cf3cd75ff7"
+      },
+      {
+        "lines": [
+          461,
+          466
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "4492c76b65bc52523d224cd31d856075f120d2b93567bd4c90cf6554668c6450"
+      },
+      {
+        "lines": [
+          556,
+          623
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "d67b33ab928953879239da101f33d5a5189eba1a1a6af9bbbd44964866500fb9"
+      },
+      {
+        "lines": [
+          642,
+          693
+        ],
+        "path": "Vlasov/Vlasov/OT/Wasserstein.lean",
+        "sha256": "c5c0b385fb0598419f97911e6a3de77aa1c5ef845d7d3060253bf268134b62be"
+      }
+    ],
+    "source_sha256": "10a29ffa98addc2f0c2add7a53cd15c1543e0a914f7aaa02c9b46ad36b1d9ebd"
+  }
+}

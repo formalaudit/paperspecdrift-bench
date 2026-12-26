@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+.lake/
+.ruff_cache/
+.pytest_cache/
+tracks/work/
+tracks/clones/

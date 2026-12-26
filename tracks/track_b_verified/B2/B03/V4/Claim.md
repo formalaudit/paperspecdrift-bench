@@ -1,0 +1,1 @@
+A union of sets smaller than an infinite cardinal stays smaller when the index size is below its cofinality. We posit the strict bound on the index size by the cardinal itself, which one could also prove separately.

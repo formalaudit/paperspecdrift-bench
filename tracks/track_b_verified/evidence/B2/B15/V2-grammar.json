@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "Two planar sets sharing a point on a separating vertical line retain their common slope bound under union. We derive the slope estimate for chords joining points in different sets, which one could also assume separately.",
+    "roots": [
+      "MovingSofaStability.verticalSlopeBound_join"
+    ],
+    "scope": "full",
+    "sha256": "9fa4d745dd7829ecff5963ee95b257e7800ff3d657125fd408499546a5730d0a"
+  }
+]

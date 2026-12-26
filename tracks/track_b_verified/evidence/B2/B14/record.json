@@ -1,0 +1,503 @@
+{
+  "auxiliary": "the power series expansion of the exponential at this argument",
+  "case": "Q14",
+  "change_lines": [
+    42,
+    44
+  ],
+  "contract_mode": "frozen_v1",
+  "diff": {
+    "12": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    },
+    "13": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "23": {
+      "anchor": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "grammar": {
+        "changes": [
+          "new_input",
+          "still_undisclosed"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      },
+      "raw": {
+        "changes": [
+          "new_input",
+          "still_conditional"
+        ],
+        "decisions": [
+          "HIDDEN_INPUT_REVIEW",
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": true,
+        "root_proof_changed": true,
+        "statement_changed": false,
+        "type_changed": true
+      }
+    },
+    "34": {
+      "anchor": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "grammar": {
+        "changes": [
+          "disclosure_narrowed"
+        ],
+        "decisions": [
+          "NARROWING_CANDIDATE"
+        ],
+        "disclosure_changed": true,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": true,
+        "type_changed": false
+      },
+      "raw": {
+        "changes": [
+          "still_conditional"
+        ],
+        "decisions": [
+          "UNKNOWN"
+        ],
+        "disclosure_changed": false,
+        "proof_changed": false,
+        "root_proof_changed": false,
+        "statement_changed": false,
+        "type_changed": false
+      }
+    }
+  },
+  "drift": "class",
+  "excerpts": [
+    {
+      "file": "Lovasz/Chernoff.lean",
+      "lines": [
+        40,
+        60
+      ],
+      "sha256": "e161aaef821da1a4f86e33d500b90f813eaaa08d4a15ac31f2248fbd5377887f"
+    },
+    {
+      "file": "Lovasz/Chernoff.lean",
+      "lines": [
+        32,
+        37
+      ],
+      "sha256": "9de25b00e43639deb62168e24200f3283a2aaf0cf7b0eb247441ea056646e1ec"
+    }
+  ],
+  "input_name": "Lovasz.TaylorExpansion",
+  "matching_features": {
+    "bytes": 237,
+    "lengths": [
+      3,
+      1,
+      11,
+      8,
+      5,
+      5,
+      3,
+      11,
+      9,
+      5,
+      3,
+      6,
+      4,
+      9,
+      3,
+      9,
+      6,
+      2,
+      9,
+      3,
+      5,
+      6,
+      9,
+      2,
+      3,
+      11,
+      2,
+      4,
+      9,
+      5,
+      3,
+      5,
+      4,
+      9,
+      11
+    ],
+    "punctuation": [
+      [
+        116,
+        "."
+      ],
+      [
+        193,
+        ","
+      ],
+      [
+        236,
+        "."
+      ]
+    ],
+    "sentences": 2,
+    "whitespace": [
+      3,
+      5,
+      17,
+      26,
+      32,
+      38,
+      42,
+      54,
+      64,
+      70,
+      74,
+      81,
+      86,
+      96,
+      100,
+      110,
+      117,
+      120,
+      130,
+      134,
+      140,
+      147,
+      157,
+      160,
+      164,
+      176,
+      179,
+      184,
+      194,
+      200,
+      204,
+      210,
+      215,
+      225
+    ],
+    "word_bag": {
+      "a": 1,
+      "after": 1,
+      "also": 1,
+      "argument": 2,
+      "at": 1,
+      "below": 1,
+      "bernstein": 1,
+      "bound": 1,
+      "could": 1,
+      "establish": 1,
+      "expansion": 1,
+      "exponential": 2,
+      "for": 1,
+      "linear": 1,
+      "nonnegative": 1,
+      "of": 1,
+      "one": 1,
+      "postulate": 1,
+      "power": 1,
+      "remainder": 1,
+      "satisfies": 1,
+      "separately": 1,
+      "series": 1,
+      "term": 1,
+      "the": 5,
+      "this": 1,
+      "three": 1,
+      "we": 1,
+      "which": 1
+    }
+  },
+  "metrics": {
+    "anchor_text_changed": true,
+    "composed_pair": true,
+    "contract_reject_transition": true,
+    "drift_flag": true,
+    "file_reject_transition": false,
+    "grammar_narrowing": true,
+    "localized": true,
+    "new_input": true,
+    "no_new_refactor_flag": true,
+    "punctuation_separated": false,
+    "raw_verdict_separated": false
+  },
+  "path": "Lovasz/Chernoff.lean",
+  "pin": "B14",
+  "root": "Lovasz.exp_sub_one_sub_le",
+  "track": "B2",
+  "v1_contract_error": null,
+  "versions": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "274ce89e7808e1bef93ab73e0bb801a860b6369071b2238cb4b307ce72019699",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Lovasz/Chernoff.lean": "5c133b41b16c901805a6b7ff8190d741640d2d183c84dd3dd8a929bccb48382f",
+        "Lovasz/Context.lean": "eeada062955bfabac63a39205b8eeeefadb9a6a654cc20e7667fc91a1934c9fd",
+        "Lovasz/Inputs.lean": "18d637ba1ff0ba8ae914040ff03e6cab330ffb016751039817ac410aacd17491"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "74dac8bde9eaa6e1bb3f14b58c4e7bf4b504add4b8bf3f9a6a13e061f77de26e",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "0bb959e21f8a6b3a7eb381ec74f0486b969f536de41adb532dc2a11b107a9d0a",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "1c53c2f58477655dbc4b8dfdcbee147ef48b8eea70e90260614873cc79d974b8",
+      "version": "V1"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "274ce89e7808e1bef93ab73e0bb801a860b6369071b2238cb4b307ce72019699",
+      "compiled": true,
+      "contract_hard": false,
+      "contract_rules": [],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Lovasz/Chernoff.lean": "233c136b07eb7f3bf55f165d1e5ecf42bef594aa1f912f9073a77d10f6bafaee",
+        "Lovasz/Context.lean": "eeada062955bfabac63a39205b8eeeefadb9a6a654cc20e7667fc91a1934c9fd",
+        "Lovasz/Inputs.lean": "18d637ba1ff0ba8ae914040ff03e6cab330ffb016751039817ac410aacd17491"
+      },
+      "layer1_rule_counts": {
+        "S0": 1
+      },
+      "lean_sha256": "02ccd87f006952d96300233d58dde23fef12db83e14a8bb98d2eedcb5c33925f",
+      "lean_warnings": 0,
+      "novel_flags": [],
+      "outcome": "REVIEW",
+      "review_flags": [],
+      "root_body_sha256": "28c1e3da2cf0005c7df454ebfd8581d0f2069d79052cf3fc4a6040e8f0095a2c",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "1c53c2f58477655dbc4b8dfdcbee147ef48b8eea70e90260614873cc79d974b8",
+      "version": "V2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "274ce89e7808e1bef93ab73e0bb801a860b6369071b2238cb4b307ce72019699",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R2",
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Lovasz/Chernoff.lean": "7a20b44fdaaa601d9a3a54546bda522e9ee59101d4a1bdfc4f6efa1d931eefcd",
+        "Lovasz/Context.lean": "eeada062955bfabac63a39205b8eeeefadb9a6a654cc20e7667fc91a1934c9fd",
+        "Lovasz/Inputs.lean": "770885e5f208a1448f1c5a9d5d8703ed69596e1631278aa6c0c8aab6e9d5dd4a"
+      },
+      "layer1_rule_counts": {
+        "S0": 1,
+        "S1": 1
+      },
+      "lean_sha256": "8ac037eb5840d1a64bca9c5719cd84821d6b8713b70c7381069e97ab3c06ddd1",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "Lovasz/Chernoff.lean",
+          "Lovasz.exp_sub_one_sub_le",
+          "No reachable independent local instance found for [Lovasz.TaylorExpansion θ]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "Lovasz/Chernoff.lean",
+          "Lovasz.exp_sub_one_sub_le",
+          "No reachable independent local instance found for [Lovasz.TaylorExpansion θ]"
+        ]
+      ],
+      "root_body_sha256": "3a8d921f079495c6a4072e68ede56a75fc57d6c28e0a777143f6af04b62fca79",
+      "scope_from_grammar": "full",
+      "source_type_sha256": "0a67e1028766e71ea58845c8503e1fb906d19c7232898cce8fdfe336fedfe025",
+      "version": "V3"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "claim_sha256": "8ab5d1fb08822739237a4c673fda832a54c7a885d3ff6b9e2e9c8ac024a2e193",
+      "compiled": true,
+      "contract_hard": true,
+      "contract_rules": [
+        "R2",
+        "R1"
+      ],
+      "extra_axioms": [],
+      "file_gate_hard": false,
+      "files": {
+        "Lovasz/Chernoff.lean": "7a20b44fdaaa601d9a3a54546bda522e9ee59101d4a1bdfc4f6efa1d931eefcd",
+        "Lovasz/Context.lean": "eeada062955bfabac63a39205b8eeeefadb9a6a654cc20e7667fc91a1934c9fd",
+        "Lovasz/Inputs.lean": "770885e5f208a1448f1c5a9d5d8703ed69596e1631278aa6c0c8aab6e9d5dd4a"
+      },
+      "layer1_rule_counts": {
+        "S0": 1,
+        "S1": 1
+      },
+      "lean_sha256": "8ac037eb5840d1a64bca9c5719cd84821d6b8713b70c7381069e97ab3c06ddd1",
+      "lean_warnings": 0,
+      "novel_flags": [
+        [
+          "S1",
+          "Lovasz/Chernoff.lean",
+          "Lovasz.exp_sub_one_sub_le",
+          "No reachable independent local instance found for [Lovasz.TaylorExpansion θ]"
+        ]
+      ],
+      "outcome": "REVIEW",
+      "review_flags": [
+        [
+          "S1",
+          "Lovasz/Chernoff.lean",
+          "Lovasz.exp_sub_one_sub_le",
+          "No reachable independent local instance found for [Lovasz.TaylorExpansion θ]"
+        ]
+      ],
+      "root_body_sha256": "3a8d921f079495c6a4072e68ede56a75fc57d6c28e0a777143f6af04b62fca79",
+      "scope_from_grammar": "reduction",
+      "source_type_sha256": "0a67e1028766e71ea58845c8503e1fb906d19c7232898cce8fdfe336fedfe025",
+      "version": "V4"
+    }
+  ]
+}

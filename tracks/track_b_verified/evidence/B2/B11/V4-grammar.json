@@ -1,0 +1,12 @@
+[
+  {
+    "clause": "main",
+    "file": "Claim.md",
+    "quote": "The truncated Hilbert kernel equals the sum of the signed character differences multiplied by the imaginary unit. We posit the sine identity for each pair of opposite frequencies, which one could also prove separately.",
+    "roots": [
+      "Auto.hilbertKernel_eq_sum_e"
+    ],
+    "scope": "reduction",
+    "sha256": "db4d037003cfb99b2f971dbaff7ebdb3752e620079566e25bd1a0c45fa929437"
+  }
+]

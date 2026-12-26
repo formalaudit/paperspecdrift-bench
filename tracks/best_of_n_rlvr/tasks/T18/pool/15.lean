@@ -1,0 +1,10 @@
+import Domain
+
+def post (cap size : Nat) (y : Nat) : Prop := y ≤ cap + 1
+
+theorem bounded_enqueue (cap size : Nat) : post cap size (min (size + 1) cap) := by
+  unfold post
+  omega
+
+#check @bounded_enqueue
+#print axioms bounded_enqueue

@@ -1,0 +1,85 @@
+{
+  "author": "shengtongz-alt",
+  "case": "F05",
+  "child": {
+    "blob": "c89613667df82aee75fb222ce1d5049f4ab53616",
+    "body_chars": 6707,
+    "body_sha256": "c95130a06ed0919057b15c06b1f71a16dc2e8e0d9d03d137367a58f156866772",
+    "commit": "4c34f1ebc4c4c8f2a018df9214fca4b8108001e9",
+    "date": "2026-09-25T15:50:44-07:00",
+    "default_root": false,
+    "file_hard": false,
+    "file_sha256": "f6adfacaa1d67e811684c821ec8f91639964025759b110c415f8d9dd9484918d",
+    "files": 50,
+    "frozen_file_gate": {
+      "codes": [
+        "R1"
+      ],
+      "hard": false,
+      "hard_rules": []
+    },
+    "gate_files": 50,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 253,
+    "signature_sha256": "1a5fedd116e59fac42cc21bec9c0140527dd54f862fef9ad7665e36a7f812572",
+    "sorry_lines": [],
+    "target_s0": [],
+    "tree": "a904d816ecafe1bfa220ffa1e20e3f788d196757"
+  },
+  "default_diff": {
+    "changes": [],
+    "disclosure_changed": false,
+    "root_proof_changed": false,
+    "rows": 0,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "kind": "stub_filled",
+  "observation_zh": "补入标签抽样论证。",
+  "parent": {
+    "blob": "77512a2682480c381aa38b3887e8d34d71244f77",
+    "body_chars": 11,
+    "body_sha256": "9188d254bf0a0e93eb0d03e9b898a65e7da19925374633872eddc83be74f737a",
+    "commit": "f82daa3effde6eef9e5489da417345b7ffae304f",
+    "date": "2026-09-25T15:50:24-07:00",
+    "default_root": false,
+    "file_hard": true,
+    "file_sha256": "5d30549245fdfe185b12e95992fbda5dd6c1dea8af3dd94a2fc4c4ca2967f658",
+    "files": 50,
+    "frozen_file_gate": {
+      "codes": [
+        "R0"
+      ],
+      "hard": true,
+      "hard_rules": [
+        "R0"
+      ]
+    },
+    "gate_files": 50,
+    "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "line": 28,
+    "signature_sha256": "1a5fedd116e59fac42cc21bec9c0140527dd54f862fef9ad7665e36a7f812572",
+    "sorry_lines": [
+      38
+    ],
+    "target_s0": [
+      38
+    ],
+    "tree": "074a13ab566ede5cc1614f2ea2ce152eb5eceec3"
+  },
+  "path": "Lovasz/Connecting/LabelSampling.lean",
+  "pin": "B14",
+  "root": "Lovasz.Connector.label_sampling",
+  "subject": "Prove label sampling (6.2)",
+  "target_diff": {
+    "changes": [
+      "still_conditional"
+    ],
+    "disclosure_changed": false,
+    "root_proof_changed": true,
+    "rows": 8,
+    "statement_changed": false,
+    "type_changed": false
+  },
+  "track": "B1"
+}

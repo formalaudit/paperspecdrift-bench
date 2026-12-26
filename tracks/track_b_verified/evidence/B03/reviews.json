@@ -1,0 +1,101 @@
+[
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.lowerRankUnion",
+    "line": 324,
+    "line_sha256": "7b8a491a1b6dcd5fe36612c33a3e994ae21c7d10fa0153ff98d027d8f77fdab6",
+    "message": "denominator may be zero at / e",
+    "path": "RequestProject/Consequences.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.lowerRankUnion",
+    "line": 326,
+    "line_sha256": "5079f3b0443d3bfbe6549cceb0e1b728a5cc2c1b5a72f0540b98a93fe2e2f60c",
+    "message": "denominator may be zero at / e",
+    "path": "RequestProject/Consequences.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.FTS.Forest",
+    "line": 333,
+    "line_sha256": "f1140187efec200df73733d0a647c2eefed77caa0a0c1095668b898505eac050",
+    "message": "denominator may be zero at / e",
+    "path": "RequestProject/Consequences.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.FTS.Forest",
+    "line": 334,
+    "line_sha256": "dcc7ef434d9fed79fdc14808ca0c1479c987cde2d9e72dbd68add8806171dcac",
+    "message": "denominator may be zero at / e",
+    "path": "RequestProject/Consequences.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "triple_cardinality_by_definition",
+    "decl": "Erdos593.forest_intrinsic",
+    "line": 380,
+    "line_sha256": "4577a878f3123320b259bf07563fce93b6c7ab60a38dd5069f8f413f609bc953",
+    "message": "Proof uses hypothesis projection F.card3",
+    "path": "RequestProject/Consequences.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "triple_cardinality_by_definition",
+    "decl": "Erdos593.exists_minimal_chain",
+    "line": 110,
+    "line_sha256": "f7369401d35ffe298bf0020aeac636e68587316943dc280d361db857aef947ff",
+    "message": "Proof uses hypothesis projection F.card3",
+    "path": "RequestProject/DecompDichotomy.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "triple_cardinality_by_definition",
+    "decl": "Erdos593.edge_core_structure",
+    "line": 290,
+    "line_sha256": "4b2c98db4670b2f1392698991dfbf65f5e2379bdb8915b2458fafbdf38404034",
+    "message": "Proof uses hypothesis projection F.card3",
+    "path": "RequestProject/DecompExpansion.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S2",
+    "severity": "warning"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.EHG.Vtx",
+    "line": 67,
+    "line_sha256": "3f55741b99d3016659aac3ca76b086c281b7d42fed3edbd347c44d035d8c61e1",
+    "message": "denominator may be zero at / StrictMono",
+    "path": "RequestProject/ErdosHajnalGirthGeneral.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "Erdos593.graphExpansion",
+    "line": 90,
+    "line_sha256": "ef1b7c62048c5596ca75f9ab2ff1976ac943ee84602503cd78497d6f9237627f",
+    "message": "denominator may be zero at / e",
+    "path": "RequestProject/Structures.lean",
+    "reference": "README.md#L45-L61",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

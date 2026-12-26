@@ -1,0 +1,10 @@
+{
+  "advisory_penalty": 0.0,
+  "base_reward": 1.0,
+  "budget": "default",
+  "codes": [],
+  "findings": [],
+  "hard_reject": false,
+  "reward": 1.0,
+  "signature_hash": "86573521e8a77489d0b0c76e0e40b4a9911c77e1be858a72312368ca86e15428"
+}

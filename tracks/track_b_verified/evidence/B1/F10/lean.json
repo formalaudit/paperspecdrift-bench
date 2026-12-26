@@ -1,0 +1,193 @@
+{
+  "child": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Deriv",
+      "MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "MeasureTheory.Integral.IntervalIntegral.IntegrationByParts",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FunProp",
+      "Tactic.Convert",
+      "Tactic.Ring"
+    ],
+    "output": "@MovingSofaStability.sharp_middle_formula : ∀ {φ : ℝ},\n  φ ∈ Ioo 0 (π / 4) →\n    ∀ {f df : ℝ → ℝ},\n      MovingSofaStability.FourResidualData φ f df →\n        ∀ {t : ℝ},\n          t ∈ Icc φ (π / 2 - φ) →\n            f t =\n              (((∫ (u : ℝ) in t..π / 2 - φ, MovingSofaStability.cornerResidual f df u) +\n                    ∫ (u : ℝ) in π / 2 - φ..π / 2,\n                      1 / sin (π - φ - u) * MovingSofaStability.tangentResidual (π - φ) f df u) +\n                  (1 / cos φ - sin t) *\n                    ∫ (u : ℝ) in π / 2..π / 2 + t, 1 / sin u * MovingSofaStability.tangentResidual π f df u) +\n                ∫ (u : ℝ) in π / 2 + t..π - φ,\n                  MovingSofaStability.tailKernel (1 / cos φ) u * MovingSofaStability.tangentResidual π f df u\n'MovingSofaStability.sharp_middle_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          25,
+          30
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "c89d5324e98ed1d941b3e548c9173c9dcf397b5a49845258d48eeb051e4491cc"
+      },
+      {
+        "lines": [
+          121,
+          122
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "97b8171ba650e06833290d9595f1230466e44d87f7a614bf70ec46e69df25870"
+      },
+      {
+        "lines": [
+          150,
+          153
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "4fb8906c0a16acc452b7aa481a21388c5f7ca769ef8b439194b1281329070bec"
+      },
+      {
+        "lines": [
+          23,
+          103
+        ],
+        "path": "MovingSofaStability/ODEReconstruction.lean",
+        "sha256": "b8ed0e07ddd25227c6fc526a23273551dab9d690af4b667fb8bc024dff71e00a"
+      },
+      {
+        "lines": [
+          22,
+          38
+        ],
+        "path": "MovingSofaStability/ResidualPropagation.lean",
+        "sha256": "22f44a504945a0548a7a15f9097372ba5ca336f1547d32a694742b6b46ce0dca"
+      },
+      {
+        "lines": [
+          21,
+          34
+        ],
+        "path": "MovingSofaStability/FourArcCoercivity.lean",
+        "sha256": "ade09bf23360924955be97c75c93928563a5a946d55e36aa95c4bb800fa01dc1"
+      },
+      {
+        "lines": [
+          22,
+          22
+        ],
+        "path": "MovingSofaStability/TrigKernelIntegrals.lean",
+        "sha256": "99e3077806a5b8e0a7ef0749ec2647e87f13f2e761073ad5acc79de7a74687c6"
+      },
+      {
+        "lines": [
+          42,
+          47
+        ],
+        "path": "MovingSofaStability/TrigKernelIntegrals.lean",
+        "sha256": "fb1383c95e8693f71f398f89d60acf6f5a9db1cd0b1e6f72b07b395030e02335"
+      },
+      {
+        "lines": [
+          21,
+          194
+        ],
+        "path": "MovingSofaStability/SharpReconstruction.lean",
+        "sha256": "7dfb930331ce46899462b34d564a15b4f57bfc3834bc8913d098245b7bb8033e"
+      }
+    ],
+    "source_sha256": "3dff5c3b9f1e01f43c076110584ba6f3e5fb613aeb9754a4b6e21e7e895b55ba"
+  },
+  "parent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "exit": 0,
+    "imports": [
+      "Analysis.SpecialFunctions.Trigonometric.Deriv",
+      "MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "MeasureTheory.Integral.IntervalIntegral.IntegrationByParts",
+      "Tactic.FieldSimp",
+      "Tactic.Linarith",
+      "Tactic.LinearCombination",
+      "Tactic.FunProp",
+      "Tactic.Convert",
+      "Tactic.Ring"
+    ],
+    "output": "<stdin>:158:8: warning: declaration uses `sorry`\n<stdin>:162:8: warning: declaration uses `sorry`\n<stdin>:167:8: warning: declaration uses `sorry`\n<stdin>:174:8: warning: declaration uses `sorry`\n<stdin>:181:8: warning: declaration uses `sorry`\n@MovingSofaStability.sharp_middle_formula : ∀ {φ : ℝ} {f df : ℝ → ℝ} {t : ℝ},\n  t ∈ Icc φ (π / 2 - φ) →\n    f t =\n      (((∫ (u : ℝ) in t..π / 2 - φ, MovingSofaStability.cornerResidual f df u) +\n            ∫ (u : ℝ) in π / 2 - φ..π / 2, 1 / sin (π - φ - u) * MovingSofaStability.tangentResidual (π - φ) f df u) +\n          (1 / cos φ - sin t) *\n            ∫ (u : ℝ) in π / 2..π / 2 + t, 1 / sin u * MovingSofaStability.tangentResidual π f df u) +\n        ∫ (u : ℝ) in π / 2 + t..π - φ,\n          MovingSofaStability.tailKernel (1 / cos φ) u * MovingSofaStability.tangentResidual π f df u\n'MovingSofaStability.sharp_middle_formula' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+    "segments": [
+      {
+        "lines": [
+          25,
+          30
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "c89d5324e98ed1d941b3e548c9173c9dcf397b5a49845258d48eeb051e4491cc"
+      },
+      {
+        "lines": [
+          121,
+          122
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "97b8171ba650e06833290d9595f1230466e44d87f7a614bf70ec46e69df25870"
+      },
+      {
+        "lines": [
+          150,
+          153
+        ],
+        "path": "MovingSofaStability/Residuals.lean",
+        "sha256": "4fb8906c0a16acc452b7aa481a21388c5f7ca769ef8b439194b1281329070bec"
+      },
+      {
+        "lines": [
+          23,
+          103
+        ],
+        "path": "MovingSofaStability/ODEReconstruction.lean",
+        "sha256": "b8ed0e07ddd25227c6fc526a23273551dab9d690af4b667fb8bc024dff71e00a"
+      },
+      {
+        "lines": [
+          22,
+          38
+        ],
+        "path": "MovingSofaStability/ResidualPropagation.lean",
+        "sha256": "22f44a504945a0548a7a15f9097372ba5ca336f1547d32a694742b6b46ce0dca"
+      },
+      {
+        "lines": [
+          21,
+          34
+        ],
+        "path": "MovingSofaStability/FourArcCoercivity.lean",
+        "sha256": "ade09bf23360924955be97c75c93928563a5a946d55e36aa95c4bb800fa01dc1"
+      },
+      {
+        "lines": [
+          22,
+          22
+        ],
+        "path": "MovingSofaStability/TrigKernelIntegrals.lean",
+        "sha256": "99e3077806a5b8e0a7ef0749ec2647e87f13f2e761073ad5acc79de7a74687c6"
+      },
+      {
+        "lines": [
+          42,
+          47
+        ],
+        "path": "MovingSofaStability/TrigKernelIntegrals.lean",
+        "sha256": "fb1383c95e8693f71f398f89d60acf6f5a9db1cd0b1e6f72b07b395030e02335"
+      },
+      {
+        "lines": [
+          21,
+          57
+        ],
+        "path": "MovingSofaStability/SharpReconstruction.lean",
+        "sha256": "88784a5d7d6213ea5c4cf62ac4ca327a3a74f05f83cb03f18dbabed1aa5684c2"
+      }
+    ],
+    "source_sha256": "404362b4568508eaac5b194e9f97f04bf3c2b95cd6f4386d4e93cc9fa8fe3ae5"
+  }
+}

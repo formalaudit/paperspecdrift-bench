@@ -1,0 +1,167 @@
+[
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Grover.earlyStoppingIterations",
+    "line": 61,
+    "line_sha256": "002be347aa8f85ba667b84ac3f02aa7656c0727c5e834bb0f8745413f0b82113",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Algorithms/Grover/EarlyStoppingAnalysis.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Grover.diffuserMatrix",
+    "line": 50,
+    "line_sha256": "88bf496afac9feb82a3b208e6a0643de21507e6986ec2f27be3253b3dd324a74",
+    "message": "denominator may be zero at / d",
+    "path": "QuantumComputation/Algorithms/Grover/Operators.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "QFT.crPhase",
+    "line": 46,
+    "line_sha256": "4a5d125f0b7bc0f7936412caf38c67b7505fc7d6d7feccea6f98ebf8b9fb021d",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Algorithms/QFT/Operators.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "QFT.qftMatrix",
+    "line": 152,
+    "line_sha256": "8425c889da7a6adf49b430169a9502643c37dc150e00a7a4fff8fd7ea9266cff",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Algorithms/QFT/Operators.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "Circuit.Examples.Bell.state",
+    "line": 41,
+    "line_sha256": "3de518ba37b684c8f64623806221f993184e9f196cbd6066f8c5e750939338ab",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Circuits/Examples/Bell.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "PrimitiveGate.eval_t_val",
+    "line": 94,
+    "line_sha256": "f882015ad3524a4ccfc90c02e962ab7e871246d371f2d0826de7b1995a38d5c7",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Circuits/Gates.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "meta_tactic_not_proof_admission",
+    "decl": "BitVec.mulFactors",
+    "line": 61,
+    "line_sha256": "2caddce103804bfa2681b19e44ee8ad40630a36d6fab8f3345b6ac282c576922",
+    "message": "Review trust-sensitive token partial",
+    "path": "QuantumComputation/Maths/BitVec.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "error"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "default_subtype_eq",
+    "line": 48,
+    "line_sha256": "7e848113b17e850943124f5bb90ddb48a2b23ccdbb561ddc0d12b9d9a331636e",
+    "message": "denominator may be zero at / x",
+    "path": "QuantumComputation/Maths/Matrix.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "default_subtype_eq'",
+    "line": 51,
+    "line_sha256": "dfc327e0a53a2909cf1bc5afd1b7d3b503200913d5808ac42fd4edc48b1cfe30",
+    "message": "denominator may be zero at / y",
+    "path": "QuantumComputation/Maths/Matrix.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "bound_or_normalization_review_only",
+    "decl": "hadamardMatrix_star_mul_self",
+    "line": 147,
+    "line_sha256": "be858657b4648d9959c539b059f7568c5240098d5d32b0a4d663534afc62d577",
+    "message": "compound denominator, guard unresolved at / (",
+    "path": "QuantumComputation/Primitives/Hadamard.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "CQState.hasSum_trace_fiberwise",
+    "line": 288,
+    "line_sha256": "6be8a4493cf3417e4c1bf6665af77b13a323499e68b7f83a139fa1a1c0fee253",
+    "message": "denominator may be zero at / f",
+    "path": "QuantumComputation/QuantumHoareLogic/CQState.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "CQState.map",
+    "line": 301,
+    "line_sha256": "b1b47a6ceeb027bbab2f6ec269f0a2e81489f94f6b504a24ba63a6bde5594bcf",
+    "message": "denominator may be zero at / f",
+    "path": "QuantumComputation/QuantumHoareLogic/CQState.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "CQState.map",
+    "line": 302,
+    "line_sha256": "c285187912e288f724549c6500b5d03880c59f080cf7e5ebd64c007e0a7c1877",
+    "message": "denominator may be zero at / f",
+    "path": "QuantumComputation/QuantumHoareLogic/CQState.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  },
+  {
+    "decision": "explicit_cost_model_or_challenge_input",
+    "decl": "ResourceCounting.PowerLawCost",
+    "line": 40,
+    "line_sha256": "e5445c138da07e615abdcb4ad4ed3a9f5445ea4ffce691d71ca19e43688d0c01",
+    "message": "No explicit construction found for hypothesis ResourceCounting.PowerLawCost",
+    "path": "QuantumComputation/QuantumHoareLogic/ResourceCounting/PowerLawCost.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S1",
+    "severity": "warning"
+  },
+  {
+    "decision": "subtype_slash_not_division",
+    "decl": "QRegister.Environment",
+    "line": 115,
+    "line_sha256": "bfd7060f32f54c5eb5e6336d5b3da7ab07205c8ad87bc78817689cecda50c25d",
+    "message": "denominator may be zero at / q",
+    "path": "QuantumComputation/Registers/Basic.lean",
+    "reference": "README.md#L9-L16",
+    "rule": "S0",
+    "severity": "note"
+  }
+]

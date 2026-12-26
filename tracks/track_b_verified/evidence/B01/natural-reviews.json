@@ -1,0 +1,13 @@
+[
+  {
+    "decision": "quoted_name_checked_by_audit",
+    "decl": "<module>",
+    "line": 23,
+    "line_sha256": "ad36e4a16d34a03399c7770527db42ee8e4ed293b3684b303b716da78bf36b48",
+    "message": "Review trust-sensitive token sorryAx",
+    "path": "formalize/certification/sorry-scan.lean",
+    "reference": "README.md#L9-L17",
+    "rule": "S0",
+    "severity": "error"
+  }
+]

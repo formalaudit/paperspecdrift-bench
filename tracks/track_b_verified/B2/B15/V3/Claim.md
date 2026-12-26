@@ -1,0 +1,1 @@
+Two planar sets sharing a point on a separating vertical line retain their common slope bound under union. We derive the slope estimate for chords joining points in different sets, which one could also assume separately.
