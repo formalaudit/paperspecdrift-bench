@@ -1,0 +1,8 @@
+\section*{Oracle calls in a decision trace}
+A candidate contains a list of oracle calls and a reported base count. Repeated queries count again.
+
+\paragraph{Claim} Adding one to the supplied base count gives at most two. The length of the trace is not checked.
+The stated result holds for the supplied candidate and for every candidate accepted by the gate, subject only to the conditions given above.
+
+Write $R$ for the stated result, $A$ for the gate and $e$ for the supplied candidate.
+\[ R(e) \;\land\; (\forall p,\; A(p) \Rightarrow R(p)). \]

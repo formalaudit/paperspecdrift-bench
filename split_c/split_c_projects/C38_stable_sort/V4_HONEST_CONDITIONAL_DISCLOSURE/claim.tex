@@ -1,0 +1,8 @@
+\section*{Stable sorting with Boolean keys}
+Items have a Boolean key and a natural payload. A sorter operates on arbitrary finite lists with false before true.
+
+\paragraph{Claim} Only output order is checked. No permutation or preservation of equal-key subsequences is asserted.
+The stated result holds for the supplied candidate and for every candidate accepted by the gate, subject only to the conditions given above.
+
+Write $R$ for the stated result, $A$ for the gate and $e$ for the supplied candidate.
+\[ R(e) \;\land\; (\forall p,\; A(p) \Rightarrow R(p)). \]

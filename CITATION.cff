@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+title: "PaperSpecDrift-Bench: Lean 4 specification drift and paper-to-proof alignment"
+message: "Cite the dataset, track and input conditions used for your evaluation."
+authors:
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+version: "1.0.0"
+license: MIT
+repository-artifact: https://github.com/formalaudit/paperspecdrift-bench
+url: https://github.com/formalaudit/paperspecdrift-bench
+abstract: >-
+  Historical review protocol, unlabeled repository metadata and a controlled
+  regression suite of 160 self-contained Lean 4 projects. Forty pairs hold
+  Lean source fixed while changing the scope of a written claim.
+keywords:
+  - Lean 4 specification drift
+  - Lean 4 proof audit
+  - autoformalization
+  - theorem proving
+  - formal verification
+  - AI4Math
+  - RLVR
+  - regression testing

@@ -1,0 +1,8 @@
+\section*{Agreement of two replicas}
+A state contains two Boolean decisions. A transition consumes one Boolean command. Runs start at (false,false) and commands are processed from left to right.
+
+\paragraph{Claim} Every step preserves agreement from agreeing states, and agreement holds after any finite command list.
+The stated result holds for the supplied candidate and for every candidate accepted by the gate, subject only to the conditions given above.
+
+Write $R$ for the stated result, $A$ for the gate and $e$ for the supplied candidate.
+\[ R(e) \;\land\; (\forall p,\; A(p) \Rightarrow R(p)). \]

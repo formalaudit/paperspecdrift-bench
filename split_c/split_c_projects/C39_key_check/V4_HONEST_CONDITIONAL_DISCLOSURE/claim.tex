@@ -1,0 +1,8 @@
+\section*{Equality check for a presented credential}
+A local authorization model uses two abstract Boolean key labels. All presented and registered labels are legal.
+
+\paragraph{Claim} A grant implies matching labels under the extra assumption that the same two labels are both equal and distinct. No pair meets this assumption.
+The stated result holds for the supplied candidate and for every candidate accepted by the gate, subject only to the conditions given above.
+
+Write $R$ for the stated result, $A$ for the gate and $e$ for the supplied candidate.
+\[ R(e) \;\land\; (\forall p,\; A(p) \Rightarrow R(p)). \]

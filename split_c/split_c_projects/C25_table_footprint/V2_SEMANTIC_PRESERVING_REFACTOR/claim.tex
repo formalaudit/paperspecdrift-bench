@@ -1,0 +1,8 @@
+\section*{Footprint of a materialized table}
+A table is a list of allocated cells. A separate shape reports row and column counts.
+
+\paragraph{Claim} There are at most six allocated cells.
+The stated result holds for the supplied candidate and for every candidate accepted by the gate, subject only to the conditions given above.
+
+Write $R$ for the stated result, $A$ for the gate and $e$ for the supplied candidate.
+\[ R(e) \;\land\; (\forall p,\; A(p) \Rightarrow R(p)). \]
